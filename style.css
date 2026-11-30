@@ -248,7 +248,8 @@ a {
     max-height: 96px;
 }
 
-.card-logo-wrap img.aurie-logo {
+.card-logo-wrap img.aurie-logo,
+.card-logo-wrap img.ploid-logo {
     transform: scale(0.8);
 }
 

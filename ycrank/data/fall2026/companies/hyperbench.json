@@ -45,9 +45,9 @@
   "consolidatedAvg": 32.56,
   "consolidatedRank": 164,
   "traction": {
-    "tractionRank": 195,
-    "tractionScore": 22,
-    "tractionReason": "Private beta announced, no disclosed users or revenue"
+    "tractionRank": 198,
+    "tractionScore": 20,
+    "tractionReason": "Private beta announced, participant count undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/hyperbench.md",

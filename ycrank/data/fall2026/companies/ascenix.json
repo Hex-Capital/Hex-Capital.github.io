@@ -44,9 +44,9 @@
   "consolidatedAvg": 35.56,
   "consolidatedRank": 109,
   "traction": {
-    "tractionRank": 30,
-    "tractionScore": 64,
-    "tractionReason": "55 live care facilities, monthly invoicing, named multi-site deployment"
+    "tractionRank": 28,
+    "tractionScore": 68,
+    "tractionReason": "55 live facilities, monthly billing model, Responsive Health deployment"
   },
   "paths": {
     "memo": "fall2026/memos/ascenix.md",

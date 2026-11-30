@@ -47,9 +47,9 @@
   "consolidatedAvg": 35.33,
   "consolidatedRank": 118,
   "traction": {
-    "tractionRank": 203,
-    "tractionScore": 18,
-    "tractionReason": "Published transformer lead-time quote, no disclosed orders"
+    "tractionRank": 207,
+    "tractionScore": 16,
+    "tractionReason": "Seven-week transformer quote advertised, orders undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/applied-kinetics.md",

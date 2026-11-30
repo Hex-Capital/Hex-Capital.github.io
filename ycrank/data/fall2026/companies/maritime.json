@@ -45,9 +45,9 @@
   "consolidatedAvg": 38.89,
   "consolidatedRank": 64,
   "traction": {
-    "tractionRank": 124,
-    "tractionScore": 48,
-    "tractionReason": "1,107 agents, 29 awake concurrently, live Keiki integration"
+    "tractionRank": 118,
+    "tractionScore": 51,
+    "tractionReason": "1,107 agents in September snapshot, live Keiki integration"
   },
   "paths": {
     "memo": "fall2026/memos/maritime.md",

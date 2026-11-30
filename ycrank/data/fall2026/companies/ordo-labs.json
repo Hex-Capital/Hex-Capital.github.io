@@ -46,9 +46,9 @@
   "consolidatedAvg": 41.78,
   "consolidatedRank": 34,
   "traction": {
-    "tractionRank": 42,
-    "tractionScore": 61,
-    "tractionReason": "Paid regulated-lab pilots in the US and Europe"
+    "tractionRank": 52,
+    "tractionScore": 60,
+    "tractionReason": "Paid pilots with regulated labs in the US and Europe"
   },
   "paths": {
     "memo": "fall2026/memos/ordo-labs.md",

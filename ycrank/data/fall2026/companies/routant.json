@@ -45,9 +45,9 @@
   "consolidatedAvg": 31.33,
   "consolidatedRank": 187,
   "traction": {
-    "tractionRank": 219,
-    "tractionScore": 12,
-    "tractionReason": "Public launch, no disclosed usage or revenue"
+    "tractionRank": 208,
+    "tractionScore": 16,
+    "tractionReason": "Public launch, customer usage undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/routant.md",

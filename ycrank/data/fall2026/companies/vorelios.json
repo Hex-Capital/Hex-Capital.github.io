@@ -44,9 +44,9 @@
   "consolidatedAvg": 36.22,
   "consolidatedRank": 97,
   "traction": {
-    "tractionRank": 214,
-    "tractionScore": 14,
-    "tractionReason": "Initial design runs demonstrated, no disclosed customer use"
+    "tractionRank": 231,
+    "tractionScore": 11,
+    "tractionReason": "Initial design runs, customer use undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/vorelios.md",

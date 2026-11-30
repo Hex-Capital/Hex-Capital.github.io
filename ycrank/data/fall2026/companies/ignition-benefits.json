@@ -45,9 +45,9 @@
   "consolidatedAvg": 32.33,
   "consolidatedRank": 170,
   "traction": {
-    "tractionRank": 45,
+    "tractionRank": 47,
     "tractionScore": 61,
-    "tractionReason": "Five named brokerage customers, carrier-paid commissions"
+    "tractionReason": "Five named brokerage customers, carrier-paid commission model"
   },
   "paths": {
     "memo": "fall2026/memos/ignition-benefits.md",

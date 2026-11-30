@@ -46,9 +46,9 @@
   "consolidatedAvg": 29.44,
   "consolidatedRank": 212,
   "traction": {
-    "tractionRank": 226,
-    "tractionScore": 10,
-    "tractionReason": "Public launch, no disclosed buyers or deployments"
+    "tractionRank": 219,
+    "tractionScore": 13,
+    "tractionReason": "November launch, sales and deployments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/caladh.md",

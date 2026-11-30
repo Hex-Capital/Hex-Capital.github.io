@@ -47,9 +47,9 @@
   "consolidatedAvg": 35.44,
   "consolidatedRank": 115,
   "traction": {
-    "tractionRank": 25,
-    "tractionScore": 66,
-    "tractionReason": "Reported 4× monthly revenue growth from undisclosed base, 30 partners"
+    "tractionRank": 21,
+    "tractionScore": 72,
+    "tractionReason": "Reported 4× monthly revenue growth, $1.4M pending compliance"
   },
   "paths": {
     "memo": "fall2026/memos/collar.md",

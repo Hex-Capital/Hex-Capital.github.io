@@ -47,9 +47,9 @@
   "consolidatedAvg": 32.33,
   "consolidatedRank": 167,
   "traction": {
-    "tractionRank": 170,
-    "tractionScore": 36,
-    "tractionReason": "Managed teams onboarding without fees, SDK has 46 stars"
+    "tractionRank": 164,
+    "tractionScore": 43,
+    "tractionReason": "Managed teams onboarding without fees, company revenue attribution unspecified"
   },
   "paths": {
     "memo": "fall2026/memos/acyclic.md",

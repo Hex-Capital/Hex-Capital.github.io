@@ -47,9 +47,9 @@
   "consolidatedAvg": 44,
   "consolidatedRank": 14,
   "traction": {
-    "tractionRank": 157,
-    "tractionScore": 42,
-    "tractionReason": "Unnamed teams report switching to Graphide CI"
+    "tractionRank": 155,
+    "tractionScore": 45,
+    "tractionReason": "Unnamed teams reported switching to Graphide CI"
   },
   "paths": {
     "memo": "fall2026/memos/graphide.md",

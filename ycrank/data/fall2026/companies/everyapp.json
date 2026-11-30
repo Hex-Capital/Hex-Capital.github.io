@@ -44,9 +44,9 @@
   "consolidatedAvg": 35.33,
   "consolidatedRank": 120,
   "traction": {
-    "tractionRank": 167,
-    "tractionScore": 39,
-    "tractionReason": "906 platform repository stars, managed-service adoption undisclosed"
+    "tractionRank": 172,
+    "tractionScore": 38,
+    "tractionReason": "906 stars for EveryApp platform, managed-service sales undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/everyapp.md",

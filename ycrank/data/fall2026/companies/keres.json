@@ -45,9 +45,9 @@
   "consolidatedAvg": 28.67,
   "consolidatedRank": 221,
   "traction": {
-    "tractionRank": 227,
-    "tractionScore": 9,
-    "tractionReason": "Product publicized, no disclosed orders or deployments"
+    "tractionRank": 236,
+    "tractionScore": 5,
+    "tractionReason": "Accelerator award, customer orders and revenue undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/keres.md",

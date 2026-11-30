@@ -45,9 +45,9 @@
   "consolidatedAvg": 33.33,
   "consolidatedRank": 148,
   "traction": {
-    "tractionRank": 129,
-    "tractionScore": 47,
-    "tractionReason": "Interline Hardware deployed replenishment workflows covering 60,000+ items"
+    "tractionRank": 124,
+    "tractionScore": 49,
+    "tractionReason": "Live distributor use at Interline Hardware, revenue undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/lark-2.md",

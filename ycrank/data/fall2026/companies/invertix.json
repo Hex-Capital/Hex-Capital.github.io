@@ -45,9 +45,9 @@
   "consolidatedAvg": 36.22,
   "consolidatedRank": 95,
   "traction": {
-    "tractionRank": 72,
+    "tractionRank": 81,
     "tractionScore": 56,
-    "tractionReason": "Approximately 2 GW covered by agents, named energy partners"
+    "tractionReason": "Agents cover roughly 2 GW, Altenia and Terna named"
   },
   "paths": {
     "memo": "fall2026/memos/invertix.md",

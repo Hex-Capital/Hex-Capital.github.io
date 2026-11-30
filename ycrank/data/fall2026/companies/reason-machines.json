@@ -45,9 +45,9 @@
   "consolidatedAvg": 40,
   "consolidatedRank": 45,
   "traction": {
-    "tractionRank": 67,
+    "tractionRank": 80,
     "tractionScore": 56,
-    "tractionReason": "20,000 users in four weeks, paid plans available"
+    "tractionReason": "20,000 users in four weeks, paid conversion undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/reason-machines.md",

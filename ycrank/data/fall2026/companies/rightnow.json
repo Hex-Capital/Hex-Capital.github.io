@@ -46,9 +46,9 @@
   "consolidatedAvg": 43.56,
   "consolidatedRank": 20,
   "traction": {
-    "tractionRank": 101,
-    "tractionScore": 51,
-    "tractionReason": "Named kernel-tool users, existing hosted API accounts and balances migrated"
+    "tractionRank": 113,
+    "tractionScore": 52,
+    "tractionReason": "Named kernel-tool users include NVIDIA and Modal, hosted API launched"
   },
   "paths": {
     "memo": "fall2026/memos/rightnow.md",

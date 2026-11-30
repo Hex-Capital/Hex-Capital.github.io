@@ -46,9 +46,9 @@
   "consolidatedAvg": 38,
   "consolidatedRank": 75,
   "traction": {
-    "tractionRank": 161,
-    "tractionScore": 41,
-    "tractionReason": "Unnamed design partners running local or unattended cloud agents"
+    "tractionRank": 166,
+    "tractionScore": 42,
+    "tractionReason": "Unnamed design partners running agents, revenue undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/stacktrace.md",

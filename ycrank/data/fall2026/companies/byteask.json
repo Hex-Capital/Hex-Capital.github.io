@@ -46,9 +46,9 @@
   "consolidatedAvg": 45.33,
   "consolidatedRank": 9,
   "traction": {
-    "tractionRank": 41,
-    "tractionScore": 61,
-    "tractionReason": "Existing paid CLI subscribers, reported weekly user doubling"
+    "tractionRank": 44,
+    "tractionScore": 62,
+    "tractionReason": "Existing paid CLI subscribers, reported weekly active-user doubling"
   },
   "paths": {
     "memo": "fall2026/memos/byteask.md",

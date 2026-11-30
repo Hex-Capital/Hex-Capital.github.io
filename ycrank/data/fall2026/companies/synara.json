@@ -46,9 +46,9 @@
   "consolidatedAvg": 32.33,
   "consolidatedRank": 171,
   "traction": {
-    "tractionRank": 222,
-    "tractionScore": 11,
-    "tractionReason": "Monitoring product announced, no disclosed deployments"
+    "tractionRank": 212,
+    "tractionScore": 15,
+    "tractionReason": "October monitoring launch, customer deployments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/synara.md",

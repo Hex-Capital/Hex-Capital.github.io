@@ -45,9 +45,9 @@
   "consolidatedAvg": 37.67,
   "consolidatedRank": 81,
   "traction": {
-    "tractionRank": 36,
-    "tractionScore": 63,
-    "tractionReason": "Ten ERP customers across four countries on monthly fee model"
+    "tractionRank": 34,
+    "tractionScore": 65,
+    "tractionReason": "10 ERP customers across four countries, monthly fee model"
   },
   "paths": {
     "memo": "fall2026/memos/sintropix.md",

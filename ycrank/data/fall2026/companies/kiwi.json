@@ -44,9 +44,9 @@
   "consolidatedAvg": 34.67,
   "consolidatedRank": 128,
   "traction": {
-    "tractionRank": 185,
-    "tractionScore": 27,
-    "tractionReason": "100+ discovery interviews, product adoption undisclosed"
+    "tractionRank": 186,
+    "tractionScore": 25,
+    "tractionReason": "100+ customer discovery conversations, paid pilots undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/kiwi.md",

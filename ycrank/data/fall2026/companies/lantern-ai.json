@@ -47,9 +47,9 @@
   "consolidatedAvg": 40.22,
   "consolidatedRank": 42,
   "traction": {
-    "tractionRank": 4,
-    "tractionScore": 94,
-    "tractionReason": "$1M enterprise recurring contracts, 30% monthly growth, 270% NDR"
+    "tractionRank": 3,
+    "tractionScore": 96,
+    "tractionReason": "$1M recurring enterprise contracts, 30% monthly growth"
   },
   "paths": {
     "memo": "fall2026/memos/lantern-ai.md",

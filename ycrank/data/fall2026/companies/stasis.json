@@ -46,9 +46,9 @@
   "consolidatedAvg": 31.44,
   "consolidatedRank": 186,
   "traction": {
-    "tractionRank": 192,
-    "tractionScore": 23,
-    "tractionReason": "$99 refundable glasses reservations open, reservation count undisclosed"
+    "tractionRank": 199,
+    "tractionScore": 19,
+    "tractionReason": "$99 refundable reservations opened, order count undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/stasis.md",

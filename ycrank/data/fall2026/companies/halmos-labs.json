@@ -47,9 +47,9 @@
   "consolidatedAvg": 32.33,
   "consolidatedRank": 169,
   "traction": {
-    "tractionRank": 182,
-    "tractionScore": 28,
-    "tractionReason": "Bioprocess simulation collaboration, current-product sales undisclosed"
+    "tractionRank": 184,
+    "tractionScore": 29,
+    "tractionReason": "Halmos Bio collaboration reported, customer deployments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/halmos-labs.md",

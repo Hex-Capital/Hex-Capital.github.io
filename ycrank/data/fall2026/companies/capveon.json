@@ -43,9 +43,9 @@
   "consolidatedAvg": 31.11,
   "consolidatedRank": 192,
   "traction": {
-    "tractionRank": 199,
-    "tractionScore": 19,
-    "tractionReason": "Current tender product launched, earlier workflow product reported customers"
+    "tractionRank": 188,
+    "tractionScore": 23,
+    "tractionReason": "Tender product covers 14 countries, paying customers reported for earlier offering"
   },
   "paths": {
     "memo": "fall2026/memos/capveon.md",

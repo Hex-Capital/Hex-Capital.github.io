@@ -43,11 +43,11 @@
     "EXIT": 42
   },
   "consolidatedAvg": 34,
-  "consolidatedRank": 138,
+  "consolidatedRank": 137,
   "traction": {
-    "tractionRank": 155,
-    "tractionScore": 43,
-    "tractionReason": "Early legal users reported, including a sub-hour contract turnaround"
+    "tractionRank": 120,
+    "tractionScore": 50,
+    "tractionReason": "Reports serving startups and enterprises, public preview free"
   },
   "paths": {
     "memo": "fall2026/memos/index-law.md",

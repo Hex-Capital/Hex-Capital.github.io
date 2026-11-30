@@ -45,8 +45,8 @@
   "consolidatedRank": 18,
   "traction": {
     "tractionRank": 6,
-    "tractionScore": 90,
-    "tractionReason": "$100K October revenue, 2,000+ parts shipped, repeat aerospace orders"
+    "tractionScore": 89,
+    "tractionReason": "$100K October revenue, 2,000+ parts shipped, repeat orders"
   },
   "paths": {
     "memo": "fall2026/memos/antropi-robotics.md",

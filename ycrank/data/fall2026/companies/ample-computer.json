@@ -46,9 +46,9 @@
   "consolidatedAvg": 41.11,
   "consolidatedRank": 37,
   "traction": {
-    "tractionRank": 68,
-    "tractionScore": 56,
-    "tractionReason": "5,000 users at public launch, two live customer storefront examples"
+    "tractionRank": 92,
+    "tractionScore": 54,
+    "tractionReason": "Over 4,000 users in 13 days, 5,000 at public launch"
   },
   "paths": {
     "memo": "fall2026/memos/ample-computer.md",

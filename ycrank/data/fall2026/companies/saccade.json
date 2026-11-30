@@ -47,9 +47,9 @@
   "consolidatedAvg": 29.22,
   "consolidatedRank": 215,
   "traction": {
-    "tractionRank": 163,
-    "tractionScore": 41,
-    "tractionReason": "Testing at San Francisco clinics, no paid adoption disclosed"
+    "tractionRank": 165,
+    "tractionScore": 42,
+    "tractionReason": "Clinic testing and study collaborations, paying customers undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/saccade.md",

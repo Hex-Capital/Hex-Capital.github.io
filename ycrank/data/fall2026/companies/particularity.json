@@ -43,9 +43,9 @@
   "consolidatedAvg": 30.56,
   "consolidatedRank": 197,
   "traction": {
-    "tractionRank": 220,
-    "tractionScore": 12,
-    "tractionReason": "Public launch, no disclosed regulator customers"
+    "tractionRank": 215,
+    "tractionScore": 15,
+    "tractionReason": "October launch, regulator deployments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/particularity.md",

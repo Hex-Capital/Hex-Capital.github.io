@@ -46,8 +46,8 @@
   "consolidatedRank": 168,
   "traction": {
     "tractionRank": 224,
-    "tractionScore": 10,
-    "tractionReason": "Launch announced, no disclosed employer customers or users"
+    "tractionScore": 12,
+    "tractionReason": "Public launch, employee or employer adoption undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/championeffect-inc.md",

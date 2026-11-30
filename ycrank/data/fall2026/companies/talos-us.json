@@ -47,9 +47,9 @@
   "consolidatedAvg": 31.67,
   "consolidatedRank": 182,
   "traction": {
-    "tractionRank": 84,
+    "tractionRank": 96,
     "tractionScore": 54,
-    "tractionReason": "Sensor deployments grew from 25+ to 40+ assets"
+    "tractionReason": "Deployed sensors across 40+ assets, up from 25+"
   },
   "paths": {
     "memo": "fall2026/memos/talos-us.md",

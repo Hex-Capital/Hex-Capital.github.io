@@ -45,9 +45,9 @@
   "consolidatedAvg": 38.11,
   "consolidatedRank": 73,
   "traction": {
-    "tractionRank": 44,
-    "tractionScore": 61,
-    "tractionReason": "AI labs buy its speech data, 8,204 monthly dataset downloads"
+    "tractionRank": 32,
+    "tractionScore": 66,
+    "tractionReason": "AI labs reportedly buy its data, 8,204 monthly dataset downloads"
   },
   "paths": {
     "memo": "fall2026/memos/the-agentic-data-co.md",

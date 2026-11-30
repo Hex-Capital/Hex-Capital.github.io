@@ -45,9 +45,9 @@
   "consolidatedAvg": 33.44,
   "consolidatedRank": 145,
   "traction": {
-    "tractionRank": 19,
-    "tractionScore": 69,
-    "tractionReason": "Commission revenue grew 4.4× in six months, 30+ startup clients"
+    "tractionRank": 18,
+    "tractionScore": 73,
+    "tractionReason": "Commission revenue grew 4.4× in six months, 30+ startups"
   },
   "paths": {
     "memo": "fall2026/memos/spine.md",

@@ -44,11 +44,11 @@
     "EXIT": 40
   },
   "consolidatedAvg": 33.89,
-  "consolidatedRank": 141,
+  "consolidatedRank": 140,
   "traction": {
-    "tractionRank": 40,
-    "tractionScore": 62,
-    "tractionReason": "Multiple live customers, monthly per-machine fees, 250+ field technicians"
+    "tractionRank": 50,
+    "tractionScore": 61,
+    "tractionReason": "Multiple live customers, 250+ field technicians, per-machine billing model"
   },
   "paths": {
     "memo": "fall2026/memos/mantle-machines.md",

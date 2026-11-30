@@ -45,9 +45,9 @@
   "consolidatedAvg": 39.33,
   "consolidatedRank": 56,
   "traction": {
-    "tractionRank": 96,
-    "tractionScore": 52,
-    "tractionReason": "10,000+ estimated iOS installs and 92 US ratings"
+    "tractionRank": 122,
+    "tractionScore": 50,
+    "tractionReason": "Estimated 10,000+ iOS installs, 92 U.S. App Store ratings"
   },
   "paths": {
     "memo": "fall2026/memos/quippy.md",

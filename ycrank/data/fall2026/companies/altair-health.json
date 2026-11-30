@@ -45,9 +45,9 @@
   "consolidatedAvg": 28.89,
   "consolidatedRank": 216,
   "traction": {
-    "tractionRank": 204,
-    "tractionScore": 17,
-    "tractionReason": "Earlier co-pilot clinic use, current billing product adoption undisclosed"
+    "tractionRank": 187,
+    "tractionScore": 24,
+    "tractionReason": "Current product lists free trial, clinic use was earlier copilot"
   },
   "paths": {
     "memo": "fall2026/memos/altair-health.md",

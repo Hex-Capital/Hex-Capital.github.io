@@ -45,9 +45,9 @@
   "consolidatedAvg": 39.22,
   "consolidatedRank": 57,
   "traction": {
-    "tractionRank": 43,
-    "tractionScore": 61,
-    "tractionReason": "Multiple paid pilots, sleeves shipping, signed manufacturer LOI"
+    "tractionRank": 42,
+    "tractionScore": 63,
+    "tractionReason": "Paid design-partner pilots, sleeve shipments, signed manufacturing LOI"
   },
   "paths": {
     "memo": "fall2026/memos/axonnic.md",

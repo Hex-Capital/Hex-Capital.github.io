@@ -44,9 +44,9 @@
   "consolidatedAvg": 28.78,
   "consolidatedRank": 219,
   "traction": {
-    "tractionRank": 201,
-    "tractionScore": 18,
-    "tractionReason": "Robot-station pilot bookings open, no disclosed bookings"
+    "tractionRank": 191,
+    "tractionScore": 22,
+    "tractionReason": "Robot-station pilot bookings open, completed bookings undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/kailash-labs.md",

@@ -46,9 +46,9 @@
   "consolidatedAvg": 33.89,
   "consolidatedRank": 142,
   "traction": {
-    "tractionRank": 91,
-    "tractionScore": 53,
-    "tractionReason": "$2B+ in project value monitored, six named construction organizations"
+    "tractionRank": 87,
+    "tractionScore": 55,
+    "tractionReason": "Monitored $2B+ in construction projects, named contractor logos"
   },
   "paths": {
     "memo": "fall2026/memos/telamont.md",

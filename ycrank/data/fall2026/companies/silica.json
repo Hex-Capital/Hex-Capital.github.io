@@ -45,9 +45,9 @@
   "consolidatedAvg": 36.44,
   "consolidatedRank": 92,
   "traction": {
-    "tractionRank": 83,
+    "tractionRank": 95,
     "tractionScore": 54,
-    "tractionReason": "60,000+ actuator units requested within one month of opening preorders"
+    "tractionReason": "60,000+ actuator units requested within one month"
   },
   "paths": {
     "memo": "fall2026/memos/silica.md",

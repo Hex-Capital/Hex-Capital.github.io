@@ -44,8 +44,8 @@
   "consolidatedRank": 66,
   "traction": {
     "tractionRank": 158,
-    "tractionScore": 42,
-    "tractionReason": "Named scoring integration with Music for Video AI"
+    "tractionScore": 44,
+    "tractionReason": "Music for Video AI identifies Taan as scoring provider"
   },
   "paths": {
     "memo": "fall2026/memos/taanai.md",

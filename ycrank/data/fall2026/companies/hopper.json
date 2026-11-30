@@ -44,9 +44,9 @@
   "consolidatedAvg": 42.22,
   "consolidatedRank": 31,
   "traction": {
-    "tractionRank": 62,
+    "tractionRank": 75,
     "tractionScore": 57,
-    "tractionReason": "10B+ tokens daily, one signed customer moved traffic into production"
+    "tractionReason": "One signed production customer, 10B daily tokens platform-wide"
   },
   "paths": {
     "memo": "fall2026/memos/hopper.md",

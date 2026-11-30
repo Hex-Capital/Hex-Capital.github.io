@@ -45,9 +45,9 @@
   "consolidatedAvg": 46.44,
   "consolidatedRank": 6,
   "traction": {
-    "tractionRank": 54,
+    "tractionRank": 60,
     "tractionScore": 59,
-    "tractionReason": "One million beta play hours, three-plus hours daily per active user"
+    "tractionReason": "1M beta play hours, 3+ hours daily per active user"
   },
   "paths": {
     "memo": "fall2026/memos/yam.md",

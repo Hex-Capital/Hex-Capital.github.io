@@ -46,9 +46,9 @@
   "consolidatedAvg": 31.89,
   "consolidatedRank": 178,
   "traction": {
-    "tractionRank": 115,
-    "tractionScore": 49,
-    "tractionReason": "Signed Trustboop LOI and first enterprise customer onboarding"
+    "tractionRank": 137,
+    "tractionScore": 47,
+    "tractionReason": "Signed Trustboop LOI, first enterprise customer onboarding"
   },
   "paths": {
     "memo": "fall2026/memos/fire-wallet.md",

@@ -45,9 +45,9 @@
   "consolidatedAvg": 35.78,
   "consolidatedRank": 105,
   "traction": {
-    "tractionRank": 162,
-    "tractionScore": 41,
-    "tractionReason": "500+ external simulated flight hours and one named user testimonial"
+    "tractionRank": 161,
+    "tractionScore": 44,
+    "tractionReason": "500+ external simulation hours and one named user testimonial"
   },
   "paths": {
     "memo": "fall2026/memos/uxduck.md",

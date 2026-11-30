@@ -47,9 +47,9 @@
   "consolidatedAvg": 34.78,
   "consolidatedRank": 126,
   "traction": {
-    "tractionRank": 218,
-    "tractionScore": 13,
-    "tractionReason": "Product launched, no disclosed inspection customers"
+    "tractionRank": 209,
+    "tractionScore": 15,
+    "tractionReason": "November product launch, customer pilots undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/hundred.md",

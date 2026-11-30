@@ -43,9 +43,9 @@
   "consolidatedAvg": 42.78,
   "consolidatedRank": 26,
   "traction": {
-    "tractionRank": 197,
-    "tractionScore": 20,
-    "tractionReason": "Self-serve launch with priced tiers, no disclosed usage"
+    "tractionRank": 195,
+    "tractionScore": 21,
+    "tractionReason": "Public self-serve launch, customer adoption undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/trylatent.md",

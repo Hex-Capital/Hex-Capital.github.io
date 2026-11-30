@@ -44,9 +44,9 @@
   "consolidatedAvg": 30.33,
   "consolidatedRank": 201,
   "traction": {
-    "tractionRank": 132,
+    "tractionRank": 139,
     "tractionScore": 47,
-    "tractionReason": "Outcome-priced pilot recovered over 70% of identified valid underpayments"
+    "tractionReason": "Reported pilot recoveries under outcome-based pricing, collections undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/cesara.md",

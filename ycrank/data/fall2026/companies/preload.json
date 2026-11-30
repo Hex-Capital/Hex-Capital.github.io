@@ -45,11 +45,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 29.89,
-  "consolidatedRank": 206,
+  "consolidatedRank": 205,
   "traction": {
-    "tractionRank": 208,
-    "tractionScore": 16,
-    "tractionReason": "Joint ProHand demonstration, no disclosed commercial deployment"
+    "tractionRank": 210,
+    "tractionScore": 15,
+    "tractionReason": "Proception demo, customer deployments and paid contracts undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/preload.md",

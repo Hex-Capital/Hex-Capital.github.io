@@ -46,9 +46,9 @@
   "consolidatedAvg": 35.67,
   "consolidatedRank": 107,
   "traction": {
-    "tractionRank": 92,
-    "tractionScore": 52,
-    "tractionReason": "$57K in freight booked in three weeks"
+    "tractionRank": 106,
+    "tractionScore": 53,
+    "tractionReason": "Booked $57K in freight in three weeks, fees undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/truemile.md",

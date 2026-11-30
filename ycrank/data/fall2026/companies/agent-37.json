@@ -46,9 +46,9 @@
   "consolidatedAvg": 44.44,
   "consolidatedRank": 11,
   "traction": {
-    "tractionRank": 50,
+    "tractionRank": 57,
     "tractionScore": 60,
-    "tractionReason": "250+ startups using current platform, reported $0.37 average sandbox spend"
+    "tractionReason": "Powers agents for 250+ startups, reported cloud customer spending"
   },
   "paths": {
     "memo": "fall2026/memos/agent-37.md",

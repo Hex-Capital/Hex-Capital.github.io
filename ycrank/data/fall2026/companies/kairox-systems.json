@@ -47,9 +47,9 @@
   "consolidatedAvg": 27.22,
   "consolidatedRank": 231,
   "traction": {
-    "tractionRank": 139,
+    "tractionRank": 154,
     "tractionScore": 45,
-    "tractionReason": "PitchBook lists revenue generation, with product revenue undisclosed"
+    "tractionReason": "PitchBook lists revenue generation, current-product sales unspecified"
   },
   "paths": {
     "memo": "fall2026/memos/kairox-systems.md",

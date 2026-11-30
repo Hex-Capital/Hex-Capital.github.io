@@ -47,9 +47,9 @@
   "consolidatedAvg": 29.56,
   "consolidatedRank": 211,
   "traction": {
-    "tractionRank": 191,
-    "tractionScore": 23,
-    "tractionReason": "$199 refundable handset reservations open, reservation count undisclosed"
+    "tractionRank": 200,
+    "tractionScore": 19,
+    "tractionReason": "$199 refundable reservations offered, order count undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/cyclon.md",

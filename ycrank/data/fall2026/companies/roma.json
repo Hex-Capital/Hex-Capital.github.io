@@ -44,9 +44,9 @@
   "consolidatedAvg": 36.33,
   "consolidatedRank": 94,
   "traction": {
-    "tractionRank": 135,
-    "tractionScore": 46,
-    "tractionReason": "Some users exceeded 100K tool calls, 35 U.S. ratings"
+    "tractionRank": 127,
+    "tractionScore": 49,
+    "tractionReason": "Some free users exceeded 100K tool calls each"
   },
   "paths": {
     "memo": "fall2026/memos/roma.md",

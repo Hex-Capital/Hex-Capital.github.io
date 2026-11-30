@@ -47,9 +47,9 @@
   "consolidatedAvg": 35.33,
   "consolidatedRank": 119,
   "traction": {
-    "tractionRank": 24,
-    "tractionScore": 66,
-    "tractionReason": "Sales reported, 70+ physicians on live cases, two agency contracts"
+    "tractionRank": 25,
+    "tractionScore": 70,
+    "tractionReason": "Two agencies under contract, 70+ physician experts using live cases"
   },
   "paths": {
     "memo": "fall2026/memos/elithia.md",

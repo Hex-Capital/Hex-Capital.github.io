@@ -47,9 +47,9 @@
   "consolidatedAvg": 42.22,
   "consolidatedRank": 32,
   "traction": {
-    "tractionRank": 47,
+    "tractionRank": 55,
     "tractionScore": 60,
-    "tractionReason": "Signed solar installation agreements, site deployments, booked pilots"
+    "tractionReason": "Signed solar installation agreements, live sites, pilots booked through March"
   },
   "paths": {
     "memo": "fall2026/memos/libra-robotics.md",

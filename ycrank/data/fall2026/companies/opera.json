@@ -47,9 +47,9 @@
   "consolidatedAvg": 30.78,
   "consolidatedRank": 195,
   "traction": {
-    "tractionRank": 130,
-    "tractionScore": 47,
-    "tractionReason": "Reported deployments with a sugar producer and services marketplace"
+    "tractionRank": 148,
+    "tractionScore": 46,
+    "tractionReason": "Reported projects with a sugar producer and services marketplace"
   },
   "paths": {
     "memo": "fall2026/memos/opera.md",

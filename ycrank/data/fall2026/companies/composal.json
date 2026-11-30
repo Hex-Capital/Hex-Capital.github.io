@@ -46,9 +46,9 @@
   "consolidatedAvg": 37.78,
   "consolidatedRank": 79,
   "traction": {
-    "tractionRank": 122,
-    "tractionScore": 48,
-    "tractionReason": "1,500+ bugs found in customer apps since mid-October"
+    "tractionRank": 112,
+    "tractionScore": 52,
+    "tractionReason": "Found 1,500+ bugs in customer apps since mid-October"
   },
   "paths": {
     "memo": "fall2026/memos/composal.md",

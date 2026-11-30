@@ -44,9 +44,9 @@
   "consolidatedAvg": 26.11,
   "consolidatedRank": 234,
   "traction": {
-    "tractionRank": 225,
-    "tractionScore": 10,
-    "tractionReason": "Public launch, no disclosed buyers or contracts"
+    "tractionRank": 228,
+    "tractionScore": 11,
+    "tractionReason": "Public launch, orders and revenue undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/polemos-industries.md",

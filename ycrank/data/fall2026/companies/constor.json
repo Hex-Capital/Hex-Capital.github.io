@@ -44,9 +44,9 @@
   "consolidatedAvg": 43.89,
   "consolidatedRank": 15,
   "traction": {
-    "tractionRank": 34,
-    "tractionScore": 63,
-    "tractionReason": "Five paying design partners, 12 paid preorders, about 15 contractors"
+    "tractionRank": 37,
+    "tractionScore": 64,
+    "tractionReason": "Five paying design partners, 12 paid preorders, 15 contractors bidding"
   },
   "paths": {
     "memo": "fall2026/memos/constor.md",

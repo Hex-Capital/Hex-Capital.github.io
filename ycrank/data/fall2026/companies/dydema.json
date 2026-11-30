@@ -47,9 +47,9 @@
   "consolidatedAvg": 30.22,
   "consolidatedRank": 202,
   "traction": {
-    "tractionRank": 234,
-    "tractionScore": 6,
-    "tractionReason": "Consumer prototype demonstrated, no disclosed orders"
+    "tractionRank": 225,
+    "tractionScore": 12,
+    "tractionReason": "Consumer prototype demonstrated, orders undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/dydema.md",

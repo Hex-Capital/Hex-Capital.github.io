@@ -44,9 +44,9 @@
   "consolidatedAvg": 36.11,
   "consolidatedRank": 98,
   "traction": {
-    "tractionRank": 141,
-    "tractionScore": 45,
-    "tractionReason": "Thousands of first-week signups for the free map"
+    "tractionRank": 156,
+    "tractionScore": 44,
+    "tractionReason": "Thousands of first-week signups for the free map app"
   },
   "paths": {
     "memo": "fall2026/memos/anywhere.md",

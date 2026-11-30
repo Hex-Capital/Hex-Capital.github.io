@@ -47,9 +47,9 @@
   "consolidatedAvg": 32.67,
   "consolidatedRank": 162,
   "traction": {
-    "tractionRank": 38,
-    "tractionScore": 62,
-    "tractionReason": "Fulfilling volume motor orders for a drone OEM"
+    "tractionRank": 54,
+    "tractionScore": 60,
+    "tractionReason": "Fulfilling volume orders for one drone OEM"
   },
   "paths": {
     "memo": "fall2026/memos/open-actuation.md",

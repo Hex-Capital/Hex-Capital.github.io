@@ -44,8 +44,8 @@
   "consolidatedRank": 114,
   "traction": {
     "tractionRank": 11,
-    "tractionScore": 76,
-    "tractionReason": "$240K reported ARR and multiple named sales-product customers"
+    "tractionScore": 77,
+    "tractionReason": "Sales product reported over $200K ARR in October"
   },
   "paths": {
     "memo": "fall2026/memos/clean.md",

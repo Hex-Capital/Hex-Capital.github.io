@@ -45,9 +45,9 @@
   "consolidatedAvg": 40.67,
   "consolidatedRank": 40,
   "traction": {
-    "tractionRank": 125,
-    "tractionScore": 48,
-    "tractionReason": "Named customer testimonials from TrashLab and Supermemory"
+    "tractionRank": 126,
+    "tractionScore": 49,
+    "tractionReason": "TrashLab and Supermemory testimonials, usage-based pricing"
   },
   "paths": {
     "memo": "fall2026/memos/vorflux.md",

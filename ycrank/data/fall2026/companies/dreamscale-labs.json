@@ -45,9 +45,9 @@
   "consolidatedAvg": 42.11,
   "consolidatedRank": 33,
   "traction": {
-    "tractionRank": 150,
-    "tractionScore": 44,
-    "tractionReason": "Joint robot evaluations with HUD and Actor Labs"
+    "tractionRank": 163,
+    "tractionScore": 43,
+    "tractionReason": "HUD research partnership and Actor Labs evaluation"
   },
   "paths": {
     "memo": "fall2026/memos/dreamscale-labs.md",

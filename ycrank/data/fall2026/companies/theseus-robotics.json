@@ -45,9 +45,9 @@
   "consolidatedAvg": 39.11,
   "consolidatedRank": 61,
   "traction": {
-    "tractionRank": 116,
-    "tractionScore": 49,
-    "tractionReason": "Two robots live in two stores, additional pilots planned"
+    "tractionRank": 110,
+    "tractionScore": 52,
+    "tractionReason": "Two robots live in two stores, further pilots lined up"
   },
   "paths": {
     "memo": "fall2026/memos/theseus-robotics.md",

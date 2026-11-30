@@ -43,11 +43,11 @@
     "EXIT": 41
   },
   "consolidatedAvg": 33.89,
-  "consolidatedRank": 140,
+  "consolidatedRank": 139,
   "traction": {
-    "tractionRank": 207,
-    "tractionScore": 16,
-    "tractionReason": "Internal robotics benchmarks, no disclosed customers"
+    "tractionRank": 216,
+    "tractionScore": 14,
+    "tractionReason": "Internal robot performance tests, customer adoption undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/hemlock.md",

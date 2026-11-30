@@ -46,9 +46,9 @@
   "consolidatedAvg": 30.44,
   "consolidatedRank": 199,
   "traction": {
-    "tractionRank": 113,
-    "tractionScore": 50,
-    "tractionReason": "Factory ERP deployed across six states, company-reported"
+    "tractionRank": 108,
+    "tractionScore": 52,
+    "tractionReason": "Factory ERP deployed across six states, paying count undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/organizely.md",

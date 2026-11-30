@@ -47,9 +47,9 @@
   "consolidatedAvg": 34.56,
   "consolidatedRank": 131,
   "traction": {
-    "tractionRank": 120,
+    "tractionRank": 130,
     "tractionScore": 48,
-    "tractionReason": "Direct work reported with unnamed frontier AI labs"
+    "tractionReason": "Reports direct work with unnamed frontier AI labs"
   },
   "paths": {
     "memo": "fall2026/memos/epsilab-com.md",

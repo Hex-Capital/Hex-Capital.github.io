@@ -47,9 +47,9 @@
   "consolidatedAvg": 29.56,
   "consolidatedRank": 210,
   "traction": {
-    "tractionRank": 209,
+    "tractionRank": 204,
     "tractionScore": 16,
-    "tractionReason": "Benchmarking launched, no disclosed users or contracts"
+    "tractionReason": "Benchmarking launch, customer adoption undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/asim-group.md",

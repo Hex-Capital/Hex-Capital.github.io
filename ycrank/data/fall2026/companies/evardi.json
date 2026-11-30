@@ -45,9 +45,9 @@
   "consolidatedAvg": 31.44,
   "consolidatedRank": 184,
   "traction": {
-    "tractionRank": 94,
+    "tractionRank": 109,
     "tractionScore": 52,
-    "tractionReason": "Utility deployments covering networks with 10M+ downstream customers"
+    "tractionReason": "Deployments at utilities serving 10M+ people, contracts undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/evardi.md",

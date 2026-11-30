@@ -47,9 +47,9 @@
   "consolidatedAvg": 35.44,
   "consolidatedRank": 117,
   "traction": {
-    "tractionRank": 131,
-    "tractionScore": 47,
-    "tractionReason": "Live Midwest solar deployment, model coverage across 11 utility territories"
+    "tractionRank": 135,
+    "tractionScore": 48,
+    "tractionReason": "Live Midwest solar deployment, coverage across 11 utility territories"
   },
   "paths": {
     "memo": "fall2026/memos/ryhla.md",

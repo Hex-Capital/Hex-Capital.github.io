@@ -45,9 +45,9 @@
   "consolidatedAvg": 46.56,
   "consolidatedRank": 5,
   "traction": {
-    "tractionRank": 12,
-    "tractionScore": 75,
-    "tractionReason": "1.5T+ tokens and 1,000+ inference customers, 40% reported weekly growth"
+    "tractionRank": 16,
+    "tractionScore": 74,
+    "tractionReason": "1,000+ inference customers, 1.5T tokens, 40% reported weekly growth"
   },
   "paths": {
     "memo": "fall2026/memos/isoquant.md",

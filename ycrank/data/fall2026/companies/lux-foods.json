@@ -47,9 +47,9 @@
   "consolidatedAvg": 28.67,
   "consolidatedRank": 222,
   "traction": {
-    "tractionRank": 232,
-    "tractionScore": 7,
-    "tractionReason": "First farm under development, no disclosed produce sales"
+    "tractionRank": 233,
+    "tractionScore": 8,
+    "tractionReason": "First farm under development, sales undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/lux-foods.md",

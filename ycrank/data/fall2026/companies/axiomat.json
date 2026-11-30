@@ -43,11 +43,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 29.67,
-  "consolidatedRank": 208,
+  "consolidatedRank": 207,
   "traction": {
-    "tractionRank": 198,
-    "tractionScore": 19,
-    "tractionReason": "Public launch, no disclosed customer adoption"
+    "tractionRank": 205,
+    "tractionScore": 16,
+    "tractionReason": "November public launch, customer or usage metrics undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/axiomat.md",

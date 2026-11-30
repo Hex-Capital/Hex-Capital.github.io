@@ -45,8 +45,8 @@
   "consolidatedAvg": 41.22,
   "consolidatedRank": 36,
   "traction": {
-    "tractionRank": 121,
-    "tractionScore": 48,
+    "tractionRank": 146,
+    "tractionScore": 46,
     "tractionReason": "Live inference integrations with Opper AI and RouterPlus"
   },
   "paths": {

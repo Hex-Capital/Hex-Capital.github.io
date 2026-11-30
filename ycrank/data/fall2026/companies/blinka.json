@@ -44,9 +44,9 @@
   "consolidatedAvg": 34.33,
   "consolidatedRank": 133,
   "traction": {
-    "tractionRank": 55,
+    "tractionRank": 59,
     "tractionScore": 59,
-    "tractionReason": "400+ businesses onboarded, $18M+ payment volume, fourfold customer growth"
+    "tractionReason": "400+ businesses onboarded in two months, $18M+ payments processed"
   },
   "paths": {
     "memo": "fall2026/memos/blinka.md",

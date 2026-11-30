@@ -1,0 +1,60 @@
+{
+  "slug": "ergodex-ai",
+  "name": "Ergodex AI",
+  "oneLiner": "Full-stack AI-native Agentic chip design",
+  "metadata": {
+    "website": "https://ergodex.ai",
+    "yc_page": "https://www.ycombinator.com/companies/ergodex-ai",
+    "batch": "Fall 2026 ([Y Combinator](https://www.ycombinator.com/companies/ergodex-ai))",
+    "industry": "B2B / B2B -> Engineering, Product and Design",
+    "team_size": "12",
+    "location": "San Francisco, CA, USA",
+    "tags": "Edge Computing Semiconductors, Hardware, Semiconductors",
+    "yc_partner": "Andrew Miklas",
+    "emails": "yugesh.kothari@gmail.com (CEO’s published résumé contact, [Yugesh Kothari](https://yugeshk.github.io/YugeshAjitKothari.pdf)), founders@ergodex.ai (general inquiries) and careers@ergodex.ai (recruiting, [Ergodex contact page](https://www.ergodex.ai/contact.html))"
+  },
+  "tags": [
+    "Edge Computing Semiconductors",
+    "Hardware",
+    "Semiconductors"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-11-30T18:08:33.128Z",
+  "evalScores": {
+    "agi": {
+      "score": 21,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 39,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 36,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 21,
+    "HG": 39,
+    "EXIT": 36
+  },
+  "consolidatedAvg": 29.67,
+  "consolidatedRank": 208,
+  "traction": {
+    "tractionRank": 177,
+    "tractionScore": 33,
+    "tractionReason": "SemiAnalysis research collaboration, no disclosed commercial orders"
+  },
+  "paths": {
+    "memo": "fall2026/memos/ergodex-ai.md",
+    "evals": {
+      "agi": "fall2026/evals/agi/ergodex-ai.md",
+      "hypergrowth": "fall2026/evals/hypergrowth/ergodex-ai.md",
+      "exit": "fall2026/evals/exit/ergodex-ai.md"
+    }
+  }
+}

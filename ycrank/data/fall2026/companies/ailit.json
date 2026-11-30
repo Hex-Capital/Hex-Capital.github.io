@@ -47,9 +47,9 @@
   "consolidatedAvg": 27.89,
   "consolidatedRank": 226,
   "traction": {
-    "tractionRank": 236,
-    "tractionScore": 4,
-    "tractionReason": "Full-scale prototype completed, no disclosed customer orders"
+    "tractionRank": 235,
+    "tractionScore": 6,
+    "tractionReason": "Full-scale rail prototype, Swedish entity reported zero FY2025 turnover"
   },
   "paths": {
     "memo": "fall2026/memos/ailit.md",

@@ -44,9 +44,9 @@
   "consolidatedAvg": 30.78,
   "consolidatedRank": 196,
   "traction": {
-    "tractionRank": 146,
-    "tractionScore": 44,
-    "tractionReason": "First test handsets delivered, 1,000+ inbound contacts"
+    "tractionRank": 143,
+    "tractionScore": 46,
+    "tractionReason": "1,000+ inbound contacts, first test handsets delivered"
   },
   "paths": {
     "memo": "fall2026/memos/ravenphone.md",

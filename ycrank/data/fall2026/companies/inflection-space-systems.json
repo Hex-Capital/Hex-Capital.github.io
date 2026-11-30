@@ -46,9 +46,9 @@
   "consolidatedAvg": 30.89,
   "consolidatedRank": 194,
   "traction": {
-    "tractionRank": 134,
-    "tractionScore": 46,
-    "tractionReason": "First launch booked for Q1 2028, payment undisclosed"
+    "tractionRank": 180,
+    "tractionScore": 32,
+    "tractionReason": "First launch booked for 2028, customer orders undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/inflection-space-systems.md",

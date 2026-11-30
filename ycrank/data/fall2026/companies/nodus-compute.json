@@ -40,9 +40,9 @@
   "consolidatedAvg": 42.33,
   "consolidatedRank": 27,
   "traction": {
-    "tractionRank": 85,
+    "tractionRank": 93,
     "tractionScore": 54,
-    "tractionReason": "200+ teams joined since October, seven named users"
+    "tractionReason": "200+ teams joined after October launch, UC Berkeley among users"
   },
   "paths": {
     "memo": "fall2026/memos/nodus-compute.md",

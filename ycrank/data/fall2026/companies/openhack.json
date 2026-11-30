@@ -45,9 +45,9 @@
   "consolidatedAvg": 39.22,
   "consolidatedRank": 58,
   "traction": {
-    "tractionRank": 137,
-    "tractionScore": 46,
-    "tractionReason": "Six named users and 444 open-source scanner stars"
+    "tractionRank": 131,
+    "tractionScore": 48,
+    "tractionReason": "Six named users at launch, 444 scanner stars"
   },
   "paths": {
     "memo": "fall2026/memos/openhack.md",

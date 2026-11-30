@@ -43,9 +43,9 @@
   "consolidatedAvg": 32.22,
   "consolidatedRank": 174,
   "traction": {
-    "tractionRank": 179,
-    "tractionScore": 31,
-    "tractionReason": "27+ fund houses empanelled, early access announced"
+    "tractionRank": 174,
+    "tractionScore": 36,
+    "tractionReason": "27+ fund houses empanelled, investor adoption undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/vouchwealth.md",

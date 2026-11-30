@@ -47,9 +47,9 @@
   "consolidatedAvg": 38,
   "consolidatedRank": 74,
   "traction": {
-    "tractionRank": 59,
-    "tractionScore": 58,
-    "tractionReason": "First batch shipped and sold out, 2,000+ preorders, two pilots"
+    "tractionRank": 43,
+    "tractionScore": 62,
+    "tractionReason": "First batch shipped and sold out, 2,000+ preorders"
   },
   "paths": {
     "memo": "fall2026/memos/antimattr.md",

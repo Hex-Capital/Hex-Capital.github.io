@@ -47,9 +47,9 @@
   "consolidatedAvg": 31.89,
   "consolidatedRank": 179,
   "traction": {
-    "tractionRank": 186,
-    "tractionScore": 26,
-    "tractionReason": "Five-plus Android downloads, no disclosed payment volume"
+    "tractionRank": 194,
+    "tractionScore": 21,
+    "tractionReason": "5+ Android downloads, payment activity undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/versine.md",

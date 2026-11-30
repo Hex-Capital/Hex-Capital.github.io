@@ -44,9 +44,9 @@
   "consolidatedAvg": 35.78,
   "consolidatedRank": 104,
   "traction": {
-    "tractionRank": 53,
+    "tractionRank": 58,
     "tractionScore": 59,
-    "tractionReason": "100,000+ creators, earlier beta users created 200,000+ files"
+    "tractionReason": "100,000+ creators, up from 75,000 users reported in September"
   },
   "paths": {
     "memo": "fall2026/memos/rivereditor.md",

@@ -45,9 +45,9 @@
   "consolidatedAvg": 32.78,
   "consolidatedRank": 160,
   "traction": {
-    "tractionRank": 18,
-    "tractionScore": 70,
-    "tractionReason": "80+ clients across three countries under fee-based tax services"
+    "tractionRank": 19,
+    "tractionScore": 73,
+    "tractionReason": "80+ tax clients across three countries within seven months"
   },
   "paths": {
     "memo": "fall2026/memos/claimkit.md",

@@ -46,9 +46,9 @@
   "consolidatedAvg": 47.67,
   "consolidatedRank": 2,
   "traction": {
-    "tractionRank": 143,
-    "tractionScore": 45,
-    "tractionReason": "Named usage at HJBL and Tilo, one additional reported pilot"
+    "tractionRank": 141,
+    "tractionScore": 47,
+    "tractionReason": "HJBL and Tilo testimonials, separate pilot reported"
   },
   "paths": {
     "memo": "fall2026/memos/rystic.md",

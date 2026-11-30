@@ -45,9 +45,9 @@
   "consolidatedAvg": 32.22,
   "consolidatedRank": 173,
   "traction": {
-    "tractionRank": 171,
-    "tractionScore": 35,
-    "tractionReason": "670 monthly benchmark downloads and one named calibration participant"
+    "tractionRank": 176,
+    "tractionScore": 34,
+    "tractionReason": "670 benchmark dataset downloads, GetASAP helped calibrate simulation"
   },
   "paths": {
     "memo": "fall2026/memos/oro-ai.md",

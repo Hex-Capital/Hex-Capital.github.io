@@ -47,9 +47,9 @@
   "consolidatedAvg": 38.44,
   "consolidatedRank": 69,
   "traction": {
-    "tractionRank": 178,
+    "tractionRank": 182,
     "tractionScore": 31,
-    "tractionReason": "28 Chrome users, three Firefox users, one dashboard example"
+    "tractionReason": "28 Chrome extension users, AI Foundry dashboard example"
   },
   "paths": {
     "memo": "fall2026/memos/spacesheep.md",

@@ -46,9 +46,9 @@
   "consolidatedAvg": 31.78,
   "consolidatedRank": 181,
   "traction": {
-    "tractionRank": 205,
-    "tractionScore": 17,
-    "tractionReason": "Third-party test-site demonstration, no disclosed sales"
+    "tractionRank": 218,
+    "tractionScore": 14,
+    "tractionReason": "Chula Vista field demo, customer orders undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/degla-inc.md",

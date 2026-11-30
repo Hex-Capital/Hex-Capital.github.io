@@ -46,9 +46,9 @@
   "consolidatedAvg": 39.11,
   "consolidatedRank": 60,
   "traction": {
-    "tractionRank": 61,
+    "tractionRank": 69,
     "tractionScore": 58,
-    "tractionReason": "Largest customer runs 3M daily conversations, multiple production testimonials"
+    "tractionReason": "Largest customer runs 3M daily conversations, inference markup zero"
   },
   "paths": {
     "memo": "fall2026/memos/routerplus.md",

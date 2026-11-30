@@ -45,9 +45,9 @@
   "consolidatedAvg": 28.78,
   "consolidatedRank": 218,
   "traction": {
-    "tractionRank": 221,
-    "tractionScore": 12,
-    "tractionReason": "Public launch, no disclosed banks or fintechs using product"
+    "tractionRank": 214,
+    "tractionScore": 15,
+    "tractionReason": "October compliance product launch, bank deployments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/hickory-and-company.md",

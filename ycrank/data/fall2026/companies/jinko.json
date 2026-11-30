@@ -44,9 +44,9 @@
   "consolidatedAvg": 41.33,
   "consolidatedRank": 35,
   "traction": {
-    "tractionRank": 102,
-    "tractionScore": 51,
-    "tractionReason": "Live bookings reported, named integrations, published 1% booking fee"
+    "tractionRank": 82,
+    "tractionScore": 56,
+    "tractionReason": "Live bookings reported, Exa integration, 1% booking fee model"
   },
   "paths": {
     "memo": "fall2026/memos/jinko.md",

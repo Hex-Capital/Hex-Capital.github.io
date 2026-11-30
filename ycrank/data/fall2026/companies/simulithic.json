@@ -45,9 +45,9 @@
   "consolidatedAvg": 39.56,
   "consolidatedRank": 51,
   "traction": {
-    "tractionRank": 118,
-    "tractionScore": 49,
-    "tractionReason": "Several live deployments, reported weekly doubling on unspecified metric"
+    "tractionRank": 123,
+    "tractionScore": 50,
+    "tractionReason": "Several live deployments, reported weekly growth metric unspecified"
   },
   "paths": {
     "memo": "fall2026/memos/simulithic.md",

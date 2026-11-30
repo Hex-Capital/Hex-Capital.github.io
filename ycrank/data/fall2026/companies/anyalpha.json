@@ -46,9 +46,9 @@
   "consolidatedAvg": 35.44,
   "consolidatedRank": 112,
   "traction": {
-    "tractionRank": 66,
-    "tractionScore": 57,
-    "tractionReason": "1,000+ active traders, $1M+ weekly trading volume, reported weekly doubling"
+    "tractionRank": 84,
+    "tractionScore": 55,
+    "tractionReason": "1,000+ active traders, $1M+ weekly trading volume"
   },
   "paths": {
     "memo": "fall2026/memos/anyalpha.md",

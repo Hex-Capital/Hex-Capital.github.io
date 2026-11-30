@@ -47,9 +47,9 @@
   "consolidatedAvg": 33,
   "consolidatedRank": 156,
   "traction": {
-    "tractionRank": 159,
-    "tractionScore": 42,
-    "tractionReason": "Reported on-site work with manufacturing operations teams"
+    "tractionRank": 167,
+    "tractionScore": 41,
+    "tractionReason": "Reports on-site factory work, pilot payments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/odin-robotics.md",

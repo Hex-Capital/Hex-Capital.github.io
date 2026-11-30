@@ -45,9 +45,9 @@
   "consolidatedAvg": 35.67,
   "consolidatedRank": 106,
   "traction": {
-    "tractionRank": 165,
-    "tractionScore": 39,
-    "tractionReason": "1,596 monthly dataset downloads, physical partner-site sandboxes planned"
+    "tractionRank": 169,
+    "tractionScore": 40,
+    "tractionReason": "1,596 monthly dataset downloads, partner-site training planned"
   },
   "paths": {
     "memo": "fall2026/memos/se3-labs.md",

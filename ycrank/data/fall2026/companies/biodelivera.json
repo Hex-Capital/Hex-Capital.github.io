@@ -48,8 +48,8 @@
   "consolidatedRank": 200,
   "traction": {
     "tractionRank": 237,
-    "tractionScore": 2,
-    "tractionReason": "Research-stage platform, no disclosed commercial partners or revenue"
+    "tractionScore": 4,
+    "tractionReason": "Preclinical results reported, commercial partnerships and sales undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/biodelivera.md",

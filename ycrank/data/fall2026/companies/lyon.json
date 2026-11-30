@@ -46,9 +46,9 @@
   "consolidatedAvg": 32,
   "consolidatedRank": 176,
   "traction": {
-    "tractionRank": 151,
-    "tractionScore": 44,
-    "tractionReason": "Fintech evaluation and reported work with an unnamed insurer"
+    "tractionRank": 138,
+    "tractionScore": 47,
+    "tractionReason": "Fintech benchmark using customer data, separate insurer engagement reported"
   },
   "paths": {
     "memo": "fall2026/memos/lyon.md",

@@ -45,9 +45,9 @@
   "consolidatedAvg": 27.78,
   "consolidatedRank": 228,
   "traction": {
-    "tractionRank": 37,
+    "tractionRank": 46,
     "tractionScore": 62,
-    "tractionReason": "$1.05M in leases closed in 22 days, landlord-paid brokerage model"
+    "tractionReason": "$1.05M closed lease value in 22 days, landlord-paid brokerage"
   },
   "paths": {
     "memo": "fall2026/memos/obia.md",

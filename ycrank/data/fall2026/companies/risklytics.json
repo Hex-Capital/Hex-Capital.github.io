@@ -47,9 +47,9 @@
   "consolidatedAvg": 35.11,
   "consolidatedRank": 122,
   "traction": {
-    "tractionRank": 93,
-    "tractionScore": 52,
-    "tractionReason": "Three businesses placed in one week, carrier-paid commission model"
+    "tractionRank": 48,
+    "tractionScore": 61,
+    "tractionReason": "Placed coverage for three previously denied businesses in one week"
   },
   "paths": {
     "memo": "fall2026/memos/risklytics.md",

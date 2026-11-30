@@ -42,9 +42,9 @@
   "consolidatedAvg": 33.11,
   "consolidatedRank": 154,
   "traction": {
-    "tractionRank": 210,
-    "tractionScore": 15,
-    "tractionReason": "Horizon demonstration released, no disclosed customer deployments"
+    "tractionRank": 220,
+    "tractionScore": 13,
+    "tractionReason": "Horizon demo released, external adoption undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/outworld-labs.md",

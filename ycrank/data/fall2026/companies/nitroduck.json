@@ -45,9 +45,9 @@
   "consolidatedAvg": 28.11,
   "consolidatedRank": 225,
   "traction": {
-    "tractionRank": 230,
-    "tractionScore": 8,
-    "tractionReason": "Crop-editing offering announced, no disclosed customers or pilots"
+    "tractionRank": 226,
+    "tractionScore": 12,
+    "tractionReason": "Crop-editing launch, grower trials or sales undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/nitroduck.md",

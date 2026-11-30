@@ -44,9 +44,9 @@
   "consolidatedAvg": 36,
   "consolidatedRank": 100,
   "traction": {
-    "tractionRank": 140,
+    "tractionRank": 152,
     "tractionScore": 45,
-    "tractionReason": "One reported pilot partner and a self-identified Faraday customer"
+    "tractionReason": "Faraday CEO identified himself as customer, one pilot reported"
   },
   "paths": {
     "memo": "fall2026/memos/openscaffold.md",

@@ -45,8 +45,8 @@
   "consolidatedAvg": 40.33,
   "consolidatedRank": 41,
   "traction": {
-    "tractionRank": 100,
-    "tractionScore": 51,
+    "tractionRank": 101,
+    "tractionScore": 53,
     "tractionReason": "10,611 weekly CLI downloads, one customer ran 200+ agents"
   },
   "paths": {

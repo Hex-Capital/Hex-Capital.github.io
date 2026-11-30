@@ -45,8 +45,8 @@
   "consolidatedAvg": 47.67,
   "consolidatedRank": 1,
   "traction": {
-    "tractionRank": 20,
-    "tractionScore": 69,
+    "tractionRank": 17,
+    "tractionScore": 73,
     "tractionReason": "Paying production customers, petabytes processed monthly, 50 TB deployment"
   },
   "paths": {

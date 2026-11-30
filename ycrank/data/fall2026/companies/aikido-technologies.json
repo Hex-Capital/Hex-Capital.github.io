@@ -46,9 +46,9 @@
   "consolidatedAvg": 37.33,
   "consolidatedRank": 82,
   "traction": {
-    "tractionRank": 183,
-    "tractionScore": 28,
-    "tractionReason": "Prospective GPU renters identified, contracts and payments undisclosed"
+    "tractionRank": 179,
+    "tractionScore": 32,
+    "tractionReason": "Prospective GPU renters reported, contracts and payment undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/aikido-technologies.md",

@@ -46,9 +46,9 @@
   "consolidatedAvg": 31.78,
   "consolidatedRank": 180,
   "traction": {
-    "tractionRank": 235,
-    "tractionScore": 5,
-    "tractionReason": "Cargo demonstrator flew 150+ miles, no disclosed customer commitments"
+    "tractionRank": 234,
+    "tractionScore": 8,
+    "tractionReason": "Cargo demonstrator flew 150+ autonomous miles, orders undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/aviern.md",

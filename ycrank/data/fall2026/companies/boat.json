@@ -44,9 +44,9 @@
   "consolidatedAvg": 47.11,
   "consolidatedRank": 3,
   "traction": {
-    "tractionRank": 3,
+    "tractionRank": 4,
     "tractionScore": 95,
-    "tractionReason": "$1M ARR, up fivefold in one month, 350+ paying users"
+    "tractionReason": "$1M ARR, up from $200K one month earlier"
   },
   "paths": {
     "memo": "fall2026/memos/boat.md",

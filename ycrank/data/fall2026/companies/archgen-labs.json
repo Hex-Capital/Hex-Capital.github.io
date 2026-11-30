@@ -46,8 +46,8 @@
   "consolidatedRank": 113,
   "traction": {
     "tractionRank": 103,
-    "tractionScore": 51,
-    "tractionReason": "Signed pilots and GlobalFoundries development, payment terms undisclosed"
+    "tractionScore": 53,
+    "tractionReason": "Signed pilots, GlobalFoundries development, payment terms undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/archgen-labs.md",

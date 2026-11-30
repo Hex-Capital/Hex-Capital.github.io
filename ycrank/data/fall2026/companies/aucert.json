@@ -47,9 +47,9 @@
   "consolidatedAvg": 34.56,
   "consolidatedRank": 130,
   "traction": {
-    "tractionRank": 194,
-    "tractionScore": 22,
-    "tractionReason": "Private beta with a free first scan"
+    "tractionRank": 197,
+    "tractionScore": 20,
+    "tractionReason": "Private beta, customer and usage counts undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/aucert.md",

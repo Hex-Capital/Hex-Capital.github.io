@@ -42,11 +42,11 @@
     "EXIT": 44
   },
   "consolidatedAvg": 34,
-  "consolidatedRank": 136,
+  "consolidatedRank": 135,
   "traction": {
-    "tractionRank": 46,
-    "tractionScore": 60,
-    "tractionReason": "Signed platform license in production, two named deployment testimonials"
+    "tractionRank": 71,
+    "tractionScore": 58,
+    "tractionReason": "First platform license in production, Confident Security deployment testimonial"
   },
   "paths": {
     "memo": "fall2026/memos/deepmark.md",

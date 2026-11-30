@@ -47,8 +47,8 @@
   "consolidatedRank": 158,
   "traction": {
     "tractionRank": 181,
-    "tractionScore": 29,
-    "tractionReason": "Customer deployments planned for January 2027"
+    "tractionScore": 31,
+    "tractionReason": "Customer deployments targeted for January 2027"
   },
   "paths": {
     "memo": "fall2026/memos/rodeo-robotics.md",

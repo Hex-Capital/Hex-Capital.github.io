@@ -47,9 +47,9 @@
   "consolidatedAvg": 35.11,
   "consolidatedRank": 123,
   "traction": {
-    "tractionRank": 107,
-    "tractionScore": 50,
-    "tractionReason": "Producing CNC parts for Bay Area hardware companies"
+    "tractionRank": 88,
+    "tractionScore": 55,
+    "tractionReason": "Producing parts for Bay Area hardware companies under per-job pricing"
   },
   "paths": {
     "memo": "fall2026/memos/twentyfour26.md",

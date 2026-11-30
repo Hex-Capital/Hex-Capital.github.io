@@ -44,9 +44,9 @@
   "consolidatedAvg": 38.44,
   "consolidatedRank": 70,
   "traction": {
-    "tractionRank": 75,
-    "tractionScore": 55,
-    "tractionReason": "One paying engine manufacturer and 1.3 GW under letters of intent"
+    "tractionRank": 70,
+    "tractionScore": 58,
+    "tractionReason": "One paying engine manufacturer, 1.3 GW under LOIs"
   },
   "paths": {
     "memo": "fall2026/memos/viraj-aero.md",

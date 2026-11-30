@@ -47,9 +47,9 @@
   "consolidatedAvg": 42.78,
   "consolidatedRank": 25,
   "traction": {
-    "tractionRank": 80,
-    "tractionScore": 54,
-    "tractionReason": "1.5M+ simulation runs, 70% weekly run growth, first satellite customer"
+    "tractionRank": 83,
+    "tractionScore": 56,
+    "tractionReason": "1.5M runs, 70% average weekly run growth, first satellite customer"
   },
   "paths": {
     "memo": "fall2026/memos/simantic.md",

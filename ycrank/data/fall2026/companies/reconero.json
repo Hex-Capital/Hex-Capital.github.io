@@ -46,9 +46,9 @@
   "consolidatedAvg": 25.44,
   "consolidatedRank": 236,
   "traction": {
-    "tractionRank": 174,
-    "tractionScore": 34,
-    "tractionReason": "Several police units tested the earlier beta, current adoption undisclosed"
+    "tractionRank": 185,
+    "tractionScore": 26,
+    "tractionReason": "100+ officer interviews, unit beta tests for earlier product"
   },
   "paths": {
     "memo": "fall2026/memos/reconero.md",

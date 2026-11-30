@@ -48,8 +48,8 @@
   "consolidatedRank": 163,
   "traction": {
     "tractionRank": 147,
-    "tractionScore": 44,
-    "tractionReason": "Two reported client engagements, beta billing disabled"
+    "tractionScore": 46,
+    "tractionReason": "Two unnamed client engagements, beta software billing disabled"
   },
   "paths": {
     "memo": "fall2026/memos/primordiant.md",

@@ -47,9 +47,9 @@
   "consolidatedAvg": 34.56,
   "consolidatedRank": 132,
   "traction": {
-    "tractionRank": 217,
-    "tractionScore": 13,
-    "tractionReason": "Bench testing reported, no disclosed customer deployments"
+    "tractionRank": 229,
+    "tractionScore": 11,
+    "tractionReason": "Company bench tests, customer deployments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/shepherd-robotics.md",

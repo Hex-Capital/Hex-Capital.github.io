@@ -46,9 +46,9 @@
   "consolidatedAvg": 42.22,
   "consolidatedRank": 30,
   "traction": {
-    "tractionRank": 166,
-    "tractionScore": 39,
-    "tractionReason": "Original repository has 121K stars, current paid adoption undisclosed"
+    "tractionRank": 94,
+    "tractionScore": 54,
+    "tractionReason": "Original open-source project reports 10M+ downloads, paid tiers launched"
   },
   "paths": {
     "memo": "fall2026/memos/caveman.md",

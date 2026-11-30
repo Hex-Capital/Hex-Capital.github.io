@@ -45,9 +45,9 @@
   "consolidatedAvg": 28.56,
   "consolidatedRank": 224,
   "traction": {
-    "tractionRank": 229,
-    "tractionScore": 8,
-    "tractionReason": "Six public tasksets, no disclosed users or customers"
+    "tractionRank": 203,
+    "tractionScore": 17,
+    "tractionReason": "Six public tasksets, external adoption undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/metalcraft.md",

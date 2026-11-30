@@ -47,9 +47,9 @@
   "consolidatedAvg": 36.67,
   "consolidatedRank": 87,
   "traction": {
-    "tractionRank": 213,
+    "tractionRank": 217,
     "tractionScore": 14,
-    "tractionReason": "Published reasoning benchmarks, no disclosed lab customers"
+    "tractionReason": "Published model benchmarks, customer adoption undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/reific.md",

@@ -45,9 +45,9 @@
   "consolidatedAvg": 44.44,
   "consolidatedRank": 12,
   "traction": {
-    "tractionRank": 27,
-    "tractionScore": 65,
-    "tractionReason": "Paying production customers, insurer pilots, $5M+ in claims processed"
+    "tractionRank": 22,
+    "tractionScore": 71,
+    "tractionReason": "Paying production customers and pilots across carriers, MGAs, TPAs"
   },
   "paths": {
     "memo": "fall2026/memos/hesper-ai.md",

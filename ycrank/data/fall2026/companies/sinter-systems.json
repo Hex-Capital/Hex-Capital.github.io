@@ -45,9 +45,9 @@
   "consolidatedAvg": 32.11,
   "consolidatedRank": 175,
   "traction": {
-    "tractionRank": 74,
-    "tractionScore": 55,
-    "tractionReason": "500+ kg produced with customers in first month, prepaid prototype quotes"
+    "tractionRank": 49,
+    "tractionScore": 61,
+    "tractionReason": "Produced over 500 kg with customers in its first month"
   },
   "paths": {
     "memo": "fall2026/memos/sinter-systems.md",

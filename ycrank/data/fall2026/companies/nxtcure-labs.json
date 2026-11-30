@@ -44,9 +44,9 @@
   "consolidatedAvg": 27,
   "consolidatedRank": 232,
   "traction": {
-    "tractionRank": 233,
-    "tractionScore": 6,
-    "tractionReason": "Current GalenOps product demonstrated, no disclosed customers"
+    "tractionRank": 227,
+    "tractionScore": 12,
+    "tractionReason": "Current platform offers synthetic demo, current customers undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/nxtcure-labs.md",

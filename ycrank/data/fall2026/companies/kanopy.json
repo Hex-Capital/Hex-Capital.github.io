@@ -44,9 +44,9 @@
   "consolidatedAvg": 36.56,
   "consolidatedRank": 89,
   "traction": {
-    "tractionRank": 76,
-    "tractionScore": 55,
-    "tractionReason": "Six LOIs or service agreements, 3,093 miles mapped, ACRT integration"
+    "tractionRank": 77,
+    "tractionScore": 57,
+    "tractionReason": "Six LOIs or master agreements, 3,093 miles mapped, ACRT integration"
   },
   "paths": {
     "memo": "fall2026/memos/kanopy.md",

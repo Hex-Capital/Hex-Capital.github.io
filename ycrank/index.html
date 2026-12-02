@@ -195,7 +195,7 @@
                 @click="sortBy('avg')" title="Average thesis score">Avg<span x-show="sortCol === 'avg'" x-text="sortDir === 1 ? '\u25B2' : '\u25BC'" class="text-xs ml-0.5"></span>
               </th>
               <th class="px-1.5 py-1 text-center text-claude-gray cursor-pointer hover:text-claude-orange w-14 border border-claude-border whitespace-nowrap"
-                @click="sortBy('teamSize')">Team Size<span x-show="sortCol === 'teamSize'" x-text="sortDir === 1 ? '\u25B2' : '\u25BC'" class="text-xs ml-0.5"></span>
+                @click="sortBy('hires')" title="Team size minus founders listed in the memo">Hires<span x-show="sortCol === 'hires'" x-text="sortDir === 1 ? '\u25B2' : '\u25BC'" class="text-xs ml-0.5"></span>
               </th>
               <th class="px-1.5 py-1 text-center text-claude-gray cursor-pointer hover:text-claude-orange w-24 border border-claude-border whitespace-nowrap"
                 @click="sortBy('revenue')">Slide ARR<span x-show="sortCol === 'revenue'" x-text="sortDir === 1 ? '\u25B2' : '\u25BC'" class="text-xs ml-0.5"></span>
@@ -234,7 +234,7 @@
                   :class="avgColor(row.avg)"
                   x-text="row.avg != null ? row.avg.toFixed(2) : '-'"></td>
                 <td class="px-1.5 py-1 text-center tabular-nums text-claude-dim border border-claude-border"
-                  x-text="row.teamSize != null ? row.teamSize : '-'"></td>
+                  x-text="row.hires ?? '-'"></td>
                 <td class="px-1.5 py-1 text-center tabular-nums text-claude-dim border border-claude-border"
                   x-text="formatRevenue(row.revenue, row.hasSlide)"></td>
                 <td class="px-1 py-1 text-center tabular-nums font-medium border border-claude-border"
@@ -303,7 +303,7 @@
                 <template x-if="expandedCompanySlug === row.slug">
                   <div class="mobile-company-details" :class="{ 'has-watchlist': !staticMode }">
                     <dl class="mobile-company-facts">
-                      <div><dt>Team</dt><dd x-text="row.teamSize ?? '–'"></dd></div>
+                      <div><dt>Hires</dt><dd x-text="row.hires ?? '–'"></dd></div>
                       <div><dt>YC partner</dt><dd x-text="row.ycPartner || '–'"></dd></div>
                       <div><dt>ARR</dt><dd x-text="reportedArr(row.tractionReason) || '–'"></dd></div>
                       <div><dt>Memo Date</dt><dd x-text="row.memoDate ? formatMemoDate(row.memoDate) : '–'"></dd></div>

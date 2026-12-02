@@ -3,6 +3,7 @@
   "name": "Palisade",
   "oneLiner": "AI that finds and fixes OS-level vulnerabilities across device fleets",
   "metadata": {
+    "website": "",
     "yc_page": "https://www.ycombinator.com/companies/palisade-2",
     "batch": "Summer 2026",
     "industry": "B2B / B2B -> Security",

@@ -520,9 +520,10 @@ function app() {
         } else if (col === 'revenue') {
           va = a.revenue != null ? a.revenue : -1;
           vb = b.revenue != null ? b.revenue : -1;
-        } else if (col === 'teamSize') {
-          va = a.teamSize != null ? a.teamSize : -1;
-          vb = b.teamSize != null ? b.teamSize : -1;
+        } else if (col === 'hires') {
+          va = a.hires;
+          vb = b.hires;
+          if (va == null || vb == null) return Number(va == null) - Number(vb == null);
         } else if (col === 'memoDate') {
           va = a.memoDate || '';
           vb = b.memoDate || '';

@@ -44,9 +44,9 @@
   "consolidatedAvg": 36.22,
   "consolidatedRank": 96,
   "traction": {
-    "tractionRank": 85,
-    "tractionScore": 55,
-    "tractionReason": "10,000+ users and 30+ enterprises using the free app"
+    "tractionRank": 75,
+    "tractionScore": 54,
+    "tractionReason": "10,000+ users and reported adoption at 30+ enterprises"
   },
   "paths": {
     "memo": "fall2026/memos/sentient-os.md",

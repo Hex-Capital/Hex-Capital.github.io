@@ -45,11 +45,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 34.56,
-  "consolidatedRank": 130,
+  "consolidatedRank": 129,
   "traction": {
-    "tractionRank": 197,
-    "tractionScore": 20,
-    "tractionReason": "Private beta, customer and usage counts undisclosed"
+    "tractionRank": 191,
+    "tractionScore": 29,
+    "tractionReason": "Private beta and free first scan, with customer count undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/aucert.md",

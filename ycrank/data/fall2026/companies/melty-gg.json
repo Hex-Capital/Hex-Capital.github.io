@@ -42,11 +42,11 @@
     "EXIT": 38
   },
   "consolidatedAvg": 30.44,
-  "consolidatedRank": 198,
+  "consolidatedRank": 197,
   "traction": {
-    "tractionRank": 74,
-    "tractionScore": 57,
-    "tractionReason": "170,000 Mashups players, custom Gym tasks for unnamed teams"
+    "tractionRank": 149,
+    "tractionScore": 38,
+    "tractionReason": "Building custom Gym training tasks with unnamed teams"
   },
   "paths": {
     "memo": "fall2026/memos/melty-gg.md",

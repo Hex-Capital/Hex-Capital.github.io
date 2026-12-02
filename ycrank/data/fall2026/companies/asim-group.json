@@ -45,11 +45,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 29.56,
-  "consolidatedRank": 210,
+  "consolidatedRank": 209,
   "traction": {
-    "tractionRank": 204,
-    "tractionScore": 16,
-    "tractionReason": "Benchmarking launch, customer adoption undisclosed"
+    "tractionRank": 201,
+    "tractionScore": 22,
+    "tractionReason": "Benchmarking product launched, with 51 X followers and adoption undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/asim-group.md",

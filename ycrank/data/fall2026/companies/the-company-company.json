@@ -40,9 +40,9 @@
   "consolidatedAvg": 38.56,
   "consolidatedRank": 68,
   "traction": {
-    "tractionRank": 142,
-    "tractionScore": 47,
-    "tractionReason": "One named customer reports months of use, subscription beta open"
+    "tractionRank": 138,
+    "tractionScore": 39,
+    "tractionReason": "One named customer reported several months of use"
   },
   "paths": {
     "memo": "fall2026/memos/the-company-company.md",

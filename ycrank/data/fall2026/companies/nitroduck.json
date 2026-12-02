@@ -43,11 +43,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 28.11,
-  "consolidatedRank": 225,
+  "consolidatedRank": 224,
   "traction": {
-    "tractionRank": 226,
-    "tractionScore": 12,
-    "tractionReason": "Crop-editing launch, grower trials or sales undisclosed"
+    "tractionRank": 195,
+    "tractionScore": 27,
+    "tractionReason": "Public launch and 1,133 LinkedIn followers, with customer adoption undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/nitroduck.md",

@@ -47,9 +47,9 @@
   "consolidatedAvg": 37.11,
   "consolidatedRank": 84,
   "traction": {
-    "tractionRank": 100,
-    "tractionScore": 53,
-    "tractionReason": "35K weekly npm downloads, dealership usage reported"
+    "tractionRank": 88,
+    "tractionScore": 52,
+    "tractionReason": "35K weekly package downloads and reported use by car dealerships"
   },
   "paths": {
     "memo": "fall2026/memos/pomerado.md",

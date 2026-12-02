@@ -43,11 +43,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 33.11,
-  "consolidatedRank": 153,
+  "consolidatedRank": 152,
   "traction": {
-    "tractionRank": 133,
-    "tractionScore": 48,
-    "tractionReason": "73% weekly user growth reported, base and revenue undisclosed"
+    "tractionRank": 147,
+    "tractionScore": 39,
+    "tractionReason": "One early customer example and 73% weekly user growth from undisclosed baseline"
   },
   "paths": {
     "memo": "fall2026/memos/neomatter.md",

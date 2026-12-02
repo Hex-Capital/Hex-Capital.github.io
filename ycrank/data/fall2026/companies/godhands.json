@@ -45,11 +45,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 33.33,
-  "consolidatedRank": 147,
+  "consolidatedRank": 146,
   "traction": {
-    "tractionRank": 140,
-    "tractionScore": 47,
-    "tractionReason": "Current-product testimonials for support escalation and financial close"
+    "tractionRank": 148,
+    "tractionScore": 38,
+    "tractionReason": "Two anonymized customer testimonials for the current workflow product"
   },
   "paths": {
     "memo": "fall2026/memos/godhands.md",

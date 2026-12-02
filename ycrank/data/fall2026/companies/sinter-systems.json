@@ -43,11 +43,11 @@
     "EXIT": 38
   },
   "consolidatedAvg": 32.11,
-  "consolidatedRank": 175,
+  "consolidatedRank": 174,
   "traction": {
-    "tractionRank": 49,
-    "tractionScore": 61,
-    "tractionReason": "Produced over 500 kg with customers in its first month"
+    "tractionRank": 85,
+    "tractionScore": 53,
+    "tractionReason": "Produced 500+ kilograms of parts with customers in one month"
   },
   "paths": {
     "memo": "fall2026/memos/sinter-systems.md",

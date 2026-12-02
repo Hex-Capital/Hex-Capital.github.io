@@ -45,11 +45,11 @@
     "EXIT": 42
   },
   "consolidatedAvg": 32.67,
-  "consolidatedRank": 162,
+  "consolidatedRank": 161,
   "traction": {
-    "tractionRank": 54,
-    "tractionScore": 60,
-    "tractionReason": "Fulfilling volume orders for one drone OEM"
+    "tractionRank": 42,
+    "tractionScore": 62,
+    "tractionReason": "Fulfilling volume orders for an unnamed OEM"
   },
   "paths": {
     "memo": "fall2026/memos/open-actuation.md",

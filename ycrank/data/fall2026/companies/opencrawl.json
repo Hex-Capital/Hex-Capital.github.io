@@ -46,9 +46,9 @@
   "consolidatedAvg": 35.56,
   "consolidatedRank": 111,
   "traction": {
-    "tractionRank": 178,
-    "tractionScore": 33,
-    "tractionReason": "CTO reports onboarding, open-source repository has 57 stars"
+    "tractionRank": 164,
+    "tractionScore": 37,
+    "tractionReason": "CTO reported onboarding and core repository had 57 stars"
   },
   "paths": {
     "memo": "fall2026/memos/opencrawl.md",

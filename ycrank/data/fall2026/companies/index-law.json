@@ -43,11 +43,11 @@
     "EXIT": 42
   },
   "consolidatedAvg": 34,
-  "consolidatedRank": 137,
+  "consolidatedRank": 136,
   "traction": {
-    "tractionRank": 120,
-    "tractionScore": 50,
-    "tractionReason": "Reports serving startups and enterprises, public preview free"
+    "tractionRank": 133,
+    "tractionScore": 39,
+    "tractionReason": "Free research preview and reported customer contract turnaround"
   },
   "paths": {
     "memo": "fall2026/memos/index-law.md",

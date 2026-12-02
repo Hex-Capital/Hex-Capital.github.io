@@ -1,0 +1,60 @@
+{
+  "slug": "nutation-research",
+  "name": "Nutation Research",
+  "oneLiner": "Embodied super-intelligence that learns and behaves like humans",
+  "metadata": {
+    "website": "https://www.nutationresearch.com/",
+    "yc_page": "https://www.ycombinator.com/companies/nutation-research",
+    "batch": "Fall 2026 ([Y Combinator](https://www.ycombinator.com/companies/nutation-research))",
+    "industry": "Industrials / Industrials -> Manufacturing and Robotics",
+    "team_size": "2",
+    "location": "San Francisco, CA, USA",
+    "tags": "Sports Tech, Robotics, AR",
+    "yc_partner": "David Lieb",
+    "emails": "No public data found"
+  },
+  "tags": [
+    "Sports Tech",
+    "Robotics",
+    "AR"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-02T16:05:47.453Z",
+  "evalScores": {
+    "agi": {
+      "score": 20,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 35,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 36,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 20,
+    "HG": 35,
+    "EXIT": 36
+  },
+  "consolidatedAvg": 28.11,
+  "consolidatedRank": 225,
+  "traction": {
+    "tractionRank": 227,
+    "tractionScore": 13,
+    "tractionReason": "Company-reported robotics benchmarks, with commercial deployments undisclosed"
+  },
+  "paths": {
+    "memo": "fall2026/memos/nutation-research.md",
+    "evals": {
+      "agi": "fall2026/evals/agi/nutation-research.md",
+      "hypergrowth": "fall2026/evals/hypergrowth/nutation-research.md",
+      "exit": "fall2026/evals/exit/nutation-research.md"
+    }
+  }
+}

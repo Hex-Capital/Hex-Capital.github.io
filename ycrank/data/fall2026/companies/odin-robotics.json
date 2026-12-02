@@ -45,11 +45,11 @@
     "EXIT": 40
   },
   "consolidatedAvg": 33,
-  "consolidatedRank": 156,
+  "consolidatedRank": 155,
   "traction": {
-    "tractionRank": 167,
-    "tractionScore": 41,
-    "tractionReason": "Reports on-site factory work, pilot payments undisclosed"
+    "tractionRank": 154,
+    "tractionScore": 38,
+    "tractionReason": "Founder reports on-site factory work with manufacturing teams"
   },
   "paths": {
     "memo": "fall2026/memos/odin-robotics.md",

@@ -45,11 +45,11 @@
     "EXIT": 44
   },
   "consolidatedAvg": 40.22,
-  "consolidatedRank": 42,
+  "consolidatedRank": 43,
   "traction": {
     "tractionRank": 3,
     "tractionScore": 96,
-    "tractionReason": "$1M recurring enterprise contracts, 30% monthly growth"
+    "tractionReason": "$1M enterprise ARR, 30% monthly growth, $80K Lantern People run rate"
   },
   "paths": {
     "memo": "fall2026/memos/lantern-ai.md",

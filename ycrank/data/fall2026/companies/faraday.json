@@ -45,11 +45,11 @@
     "EXIT": 38
   },
   "consolidatedAvg": 34.33,
-  "consolidatedRank": 134,
+  "consolidatedRank": 133,
   "traction": {
-    "tractionRank": 157,
-    "tractionScore": 44,
-    "tractionReason": "One unnamed customer deployment reported"
+    "tractionRank": 132,
+    "tractionScore": 40,
+    "tractionReason": "One founder-reported industrial customer deployment"
   },
   "paths": {
     "memo": "fall2026/memos/faraday.md",

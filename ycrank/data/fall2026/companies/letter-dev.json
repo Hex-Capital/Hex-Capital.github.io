@@ -45,9 +45,9 @@
   "consolidatedAvg": 39.67,
   "consolidatedRank": 49,
   "traction": {
-    "tractionRank": 33,
-    "tractionScore": 66,
-    "tractionReason": "100+ Letterpress customers reported, thousands of pull requests"
+    "tractionRank": 53,
+    "tractionScore": 59,
+    "tractionReason": "100+ Letterpress customers and thousands of pull requests, paid count undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/letter-dev.md",

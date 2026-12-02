@@ -42,11 +42,11 @@
     "EXIT": 40
   },
   "consolidatedAvg": 30.33,
-  "consolidatedRank": 201,
+  "consolidatedRank": 200,
   "traction": {
-    "tractionRank": 139,
-    "tractionScore": 47,
-    "tractionReason": "Reported pilot recoveries under outcome-based pricing, collections undisclosed"
+    "tractionRank": 110,
+    "tractionScore": 48,
+    "tractionReason": "Outcome-priced hospital pilot recovered over 70% of identified valid underpayments"
   },
   "paths": {
     "memo": "fall2026/memos/cesara.md",

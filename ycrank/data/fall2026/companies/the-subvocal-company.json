@@ -45,9 +45,9 @@
   "consolidatedAvg": 39.56,
   "consolidatedRank": 53,
   "traction": {
-    "tractionRank": 65,
+    "tractionRank": 56,
     "tractionScore": 58,
-    "tractionReason": "Roughly 750 paid preorders, $150K in refundable deposits"
+    "tractionReason": "About 750 paid preorders and $150K in refundable deposits"
   },
   "paths": {
     "memo": "fall2026/memos/the-subvocal-company.md",

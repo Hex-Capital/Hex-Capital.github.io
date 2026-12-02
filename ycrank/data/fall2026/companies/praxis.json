@@ -43,11 +43,11 @@
     "EXIT": 38
   },
   "consolidatedAvg": 31.22,
-  "consolidatedRank": 190,
+  "consolidatedRank": 189,
   "traction": {
-    "tractionRank": 125,
-    "tractionScore": 49,
-    "tractionReason": "Live at U.S. law firms, unnamed corporate-law partner testimonial"
+    "tractionRank": 119,
+    "tractionScore": 45,
+    "tractionReason": "Live at US law firms, with a partner testimonial"
   },
   "paths": {
     "memo": "fall2026/memos/praxis.md",

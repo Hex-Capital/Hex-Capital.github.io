@@ -42,11 +42,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 30,
-  "consolidatedRank": 204,
+  "consolidatedRank": 203,
   "traction": {
-    "tractionRank": 213,
-    "tractionScore": 15,
-    "tractionReason": "November robotics launch, customer deployments undisclosed"
+    "tractionRank": 198,
+    "tractionScore": 24,
+    "tractionReason": "Public launch and 78 X followers, with customer deployments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/nines.md",

@@ -43,11 +43,11 @@
     "EXIT": 46
   },
   "consolidatedAvg": 40,
-  "consolidatedRank": 44,
+  "consolidatedRank": 45,
   "traction": {
-    "tractionRank": 66,
-    "tractionScore": 58,
-    "tractionReason": "2.16M TUI installs, 51.6K GitHub stars, Cloud waitlist"
+    "tractionRank": 82,
+    "tractionScore": 54,
+    "tractionReason": "2.16M reported terminal installs and 3.1K desktop repository stars"
   },
   "paths": {
     "memo": "fall2026/memos/herdr.md",

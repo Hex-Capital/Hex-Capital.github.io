@@ -47,9 +47,9 @@
   "consolidatedAvg": 38.89,
   "consolidatedRank": 62,
   "traction": {
-    "tractionRank": 189,
-    "tractionScore": 23,
-    "tractionReason": "13 Databench GitHub stars, paying customers undisclosed"
+    "tractionRank": 193,
+    "tractionScore": 28,
+    "tractionReason": "Databench repository had 13 stars, with paid adoption undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/alkera-ai.md",

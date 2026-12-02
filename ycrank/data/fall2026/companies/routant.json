@@ -43,11 +43,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 31.33,
-  "consolidatedRank": 187,
+  "consolidatedRank": 186,
   "traction": {
-    "tractionRank": 208,
-    "tractionScore": 16,
-    "tractionReason": "Public launch, customer usage undisclosed"
+    "tractionRank": 203,
+    "tractionScore": 21,
+    "tractionReason": "Public launch drew nine votes, with deployments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/routant.md",

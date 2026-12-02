@@ -45,11 +45,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 29.78,
-  "consolidatedRank": 206,
+  "consolidatedRank": 205,
   "traction": {
-    "tractionRank": 196,
-    "tractionScore": 20,
-    "tractionReason": "At-home test waitlist, signup count undisclosed"
+    "tractionRank": 178,
+    "tractionScore": 34,
+    "tractionReason": "Helios Test waitlist open, signup count undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/helios-intelligence.md",

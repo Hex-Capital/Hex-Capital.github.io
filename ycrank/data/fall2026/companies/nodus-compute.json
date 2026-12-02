@@ -38,11 +38,11 @@
     "EXIT": 41
   },
   "consolidatedAvg": 42.33,
-  "consolidatedRank": 27,
+  "consolidatedRank": 28,
   "traction": {
-    "tractionRank": 93,
+    "tractionRank": 79,
     "tractionScore": 54,
-    "tractionReason": "200+ teams joined after October launch, UC Berkeley among users"
+    "tractionReason": "200+ teams joined since October, including UC Berkeley and VoiceStudio"
   },
   "paths": {
     "memo": "fall2026/memos/nodus-compute.md",

@@ -47,9 +47,9 @@
   "consolidatedAvg": 38.11,
   "consolidatedRank": 72,
   "traction": {
-    "tractionRank": 151,
-    "tractionScore": 45,
-    "tractionReason": "One design-partner example, 63,052 agent turns reported"
+    "tractionRank": 155,
+    "tractionScore": 38,
+    "tractionReason": "63,052 reported agent turns and one design-partner example"
   },
   "paths": {
     "memo": "fall2026/memos/mirrors.md",

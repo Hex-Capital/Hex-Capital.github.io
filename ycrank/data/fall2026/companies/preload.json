@@ -45,11 +45,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 29.89,
-  "consolidatedRank": 205,
+  "consolidatedRank": 204,
   "traction": {
-    "tractionRank": 210,
-    "tractionScore": 15,
-    "tractionReason": "Proception demo, customer deployments and paid contracts undisclosed"
+    "tractionRank": 183,
+    "tractionScore": 32,
+    "tractionReason": "Joint Proception demonstration, with commercial deployments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/preload.md",

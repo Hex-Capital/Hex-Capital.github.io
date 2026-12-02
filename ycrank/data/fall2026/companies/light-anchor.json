@@ -46,9 +46,9 @@
   "consolidatedAvg": 38.33,
   "consolidatedRank": 71,
   "traction": {
-    "tractionRank": 90,
-    "tractionScore": 54,
-    "tractionReason": "10 agent-run brands, named Anuko case study"
+    "tractionRank": 91,
+    "tractionScore": 51,
+    "tractionReason": "10 agent-run brands and a named Anuko case study"
   },
   "paths": {
     "memo": "fall2026/memos/light-anchor.md",

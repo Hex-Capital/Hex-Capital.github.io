@@ -41,11 +41,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 32.44,
-  "consolidatedRank": 166,
+  "consolidatedRank": 165,
   "traction": {
-    "tractionRank": 129,
-    "tractionScore": 48,
-    "tractionReason": "Reports current product used by frontier labs and medical developers"
+    "tractionRank": 153,
+    "tractionScore": 38,
+    "tractionReason": "Reported use by frontier labs, with names and counts undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/archangel-health.md",

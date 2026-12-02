@@ -44,9 +44,9 @@
   "consolidatedAvg": 26.56,
   "consolidatedRank": 233,
   "traction": {
-    "tractionRank": 206,
-    "tractionScore": 16,
-    "tractionReason": "November 17 launch, customer deployments undisclosed"
+    "tractionRank": 230,
+    "tractionScore": 11,
+    "tractionReason": "Public launch, with paying customers and deployments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/contourholdings.md",

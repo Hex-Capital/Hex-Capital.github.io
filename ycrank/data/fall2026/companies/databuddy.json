@@ -45,11 +45,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 43.11,
-  "consolidatedRank": 23,
+  "consolidatedRank": 24,
   "traction": {
-    "tractionRank": 26,
-    "tractionScore": 69,
-    "tractionReason": "Stripe-linked $3,345 company-wide MRR, 38 active subscriptions"
+    "tractionRank": 59,
+    "tractionScore": 57,
+    "tractionReason": "3,000+ businesses served, with subscription revenue reported only company-wide"
   },
   "paths": {
     "memo": "fall2026/memos/databuddy.md",

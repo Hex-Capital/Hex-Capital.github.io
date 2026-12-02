@@ -43,11 +43,11 @@
     "EXIT": 44
   },
   "consolidatedAvg": 43.89,
-  "consolidatedRank": 16,
+  "consolidatedRank": 17,
   "traction": {
-    "tractionRank": 36,
-    "tractionScore": 65,
-    "tractionReason": "100K+ machines weekly, Lindy, YC, and 50+ other teams"
+    "tractionRank": 54,
+    "tractionScore": 59,
+    "tractionReason": "50+ teams and 48M customer sandbox-minutes over 12 weeks"
   },
   "paths": {
     "memo": "fall2026/memos/superserve.md",

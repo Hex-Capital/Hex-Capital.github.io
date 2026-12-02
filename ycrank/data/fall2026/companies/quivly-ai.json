@@ -43,11 +43,11 @@
     "EXIT": 44
   },
   "consolidatedAvg": 44.56,
-  "consolidatedRank": 10,
+  "consolidatedRank": 11,
   "traction": {
-    "tractionRank": 45,
-    "tractionScore": 62,
-    "tractionReason": "Six named customers, downstream accounts grew from 10,000+ to 18,000+"
+    "tractionRank": 52,
+    "tractionScore": 59,
+    "tractionReason": "Six named customers and 18,000+ downstream accounts managed"
   },
   "paths": {
     "memo": "fall2026/memos/quivly-ai.md",

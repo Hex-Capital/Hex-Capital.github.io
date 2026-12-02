@@ -45,11 +45,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 30.22,
-  "consolidatedRank": 202,
+  "consolidatedRank": 201,
   "traction": {
-    "tractionRank": 225,
-    "tractionScore": 12,
-    "tractionReason": "Consumer prototype demonstrated, orders undisclosed"
+    "tractionRank": 213,
+    "tractionScore": 18,
+    "tractionReason": "Consumer prototype demonstrated, with current product users undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/dydema.md",

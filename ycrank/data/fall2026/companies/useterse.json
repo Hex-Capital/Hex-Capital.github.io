@@ -45,9 +45,9 @@
   "consolidatedAvg": 39.78,
   "consolidatedRank": 47,
   "traction": {
-    "tractionRank": 128,
-    "tractionScore": 49,
-    "tractionReason": "1.4M requests in one day, Munito demo"
+    "tractionRank": 158,
+    "tractionScore": 37,
+    "tractionReason": "1.4M requests on one day and a Munito demonstration"
   },
   "paths": {
     "memo": "fall2026/memos/useterse.md",

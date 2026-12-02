@@ -45,9 +45,9 @@
   "consolidatedAvg": 38.56,
   "consolidatedRank": 67,
   "traction": {
-    "tractionRank": 159,
-    "tractionScore": 44,
-    "tractionReason": "Founder reports unnamed teams shipped boards using Resin"
+    "tractionRank": 144,
+    "tractionScore": 39,
+    "tractionReason": "Unnamed teams reportedly used Resin to ship boards"
   },
   "paths": {
     "memo": "fall2026/memos/resin-technologies.md",

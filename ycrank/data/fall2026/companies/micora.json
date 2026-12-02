@@ -43,11 +43,11 @@
     "EXIT": 43
   },
   "consolidatedAvg": 33.67,
-  "consolidatedRank": 143,
+  "consolidatedRank": 142,
   "traction": {
-    "tractionRank": 97,
-    "tractionScore": 54,
-    "tractionReason": "Pacific island and manufacturing-site deployments underway"
+    "tractionRank": 104,
+    "tractionScore": 49,
+    "tractionReason": "Initial microgrid deployments underway at island and manufacturing sites"
   },
   "paths": {
     "memo": "fall2026/memos/micora.md",

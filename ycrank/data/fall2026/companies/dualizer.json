@@ -45,11 +45,11 @@
     "EXIT": 42
   },
   "consolidatedAvg": 34,
-  "consolidatedRank": 136,
+  "consolidatedRank": 135,
   "traction": {
-    "tractionRank": 107,
-    "tractionScore": 52,
-    "tractionReason": "Several active industry pilots, payment terms undisclosed"
+    "tractionRank": 100,
+    "tractionScore": 49,
+    "tractionReason": "Several active industrial pilots, with payment terms undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/dualizer.md",

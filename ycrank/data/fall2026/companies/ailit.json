@@ -48,8 +48,8 @@
   "consolidatedRank": 226,
   "traction": {
     "tractionRank": 235,
-    "tractionScore": 6,
-    "tractionReason": "Full-scale rail prototype, Swedish entity reported zero FY2025 turnover"
+    "tractionScore": 4,
+    "tractionReason": "Full-scale rail prototype awaiting commissioning, with zero reported FY2025 turnover"
   },
   "paths": {
     "memo": "fall2026/memos/ailit.md",

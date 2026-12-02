@@ -45,9 +45,9 @@
   "consolidatedAvg": 37.78,
   "consolidatedRank": 80,
   "traction": {
-    "tractionRank": 35,
-    "tractionScore": 65,
-    "tractionReason": "Founder reported closing clients, company claims thousands of businesses use it"
+    "tractionRank": 48,
+    "tractionScore": 60,
+    "tractionReason": "Thousands of companies reported using Ploid, with founder-reported client wins"
   },
   "paths": {
     "memo": "fall2026/memos/ploid.md",

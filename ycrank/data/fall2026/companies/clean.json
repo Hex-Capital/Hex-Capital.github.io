@@ -43,9 +43,9 @@
   "consolidatedAvg": 35.44,
   "consolidatedRank": 114,
   "traction": {
-    "tractionRank": 11,
-    "tractionScore": 77,
-    "tractionReason": "Sales product reported over $200K ARR in October"
+    "tractionRank": 13,
+    "tractionScore": 74,
+    "tractionReason": "$240K founder-reported ARR for the sales intelligence product"
   },
   "paths": {
     "memo": "fall2026/memos/clean.md",

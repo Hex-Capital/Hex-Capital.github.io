@@ -43,11 +43,11 @@
     "EXIT": 49
   },
   "consolidatedAvg": 43.67,
-  "consolidatedRank": 19,
+  "consolidatedRank": 20,
   "traction": {
-    "tractionRank": 20,
+    "tractionRank": 18,
     "tractionScore": 72,
-    "tractionReason": "Mid-six-figure contracted ARR in four weeks, paid pilots"
+    "tractionReason": "Mid-six-figure contracted ARR in four weeks, with paid pilots"
   },
   "paths": {
     "memo": "fall2026/memos/gradon.md",

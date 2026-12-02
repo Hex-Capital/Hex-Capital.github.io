@@ -45,11 +45,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 29.22,
-  "consolidatedRank": 215,
+  "consolidatedRank": 214,
   "traction": {
-    "tractionRank": 165,
-    "tractionScore": 42,
-    "tractionReason": "Clinic testing and study collaborations, paying customers undisclosed"
+    "tractionRank": 167,
+    "tractionScore": 36,
+    "tractionReason": "Clinic testing and research collaborations, with paying customers undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/saccade.md",

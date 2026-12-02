@@ -43,11 +43,11 @@
     "EXIT": 41
   },
   "consolidatedAvg": 32.56,
-  "consolidatedRank": 164,
+  "consolidatedRank": 163,
   "traction": {
-    "tractionRank": 198,
-    "tractionScore": 20,
-    "tractionReason": "Private beta announced, participant count undisclosed"
+    "tractionRank": 192,
+    "tractionScore": 29,
+    "tractionReason": "Private beta announced, with participant count undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/hyperbench.md",

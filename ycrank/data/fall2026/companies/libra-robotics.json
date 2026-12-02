@@ -45,11 +45,11 @@
     "EXIT": 43
   },
   "consolidatedAvg": 42.22,
-  "consolidatedRank": 32,
+  "consolidatedRank": 33,
   "traction": {
-    "tractionRank": 55,
-    "tractionScore": 60,
-    "tractionReason": "Signed solar installation agreements, live sites, pilots booked through March"
+    "tractionRank": 41,
+    "tractionScore": 62,
+    "tractionReason": "Live solar deployments and signed installation agreements"
   },
   "paths": {
     "memo": "fall2026/memos/libra-robotics.md",

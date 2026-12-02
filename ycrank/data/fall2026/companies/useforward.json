@@ -43,11 +43,11 @@
     "EXIT": 47
   },
   "consolidatedAvg": 35,
-  "consolidatedRank": 124,
+  "consolidatedRank": 123,
   "traction": {
-    "tractionRank": 12,
-    "tractionScore": 76,
-    "tractionReason": "$180K reported annualized revenue, 100 funds signed fee agreements"
+    "tractionRank": 14,
+    "tractionScore": 74,
+    "tractionReason": "$180K reported annualized revenue and 100 signed fund fee agreements"
   },
   "paths": {
     "memo": "fall2026/memos/useforward.md",

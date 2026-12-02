@@ -44,11 +44,11 @@
     "EXIT": 40
   },
   "consolidatedAvg": 44.44,
-  "consolidatedRank": 11,
+  "consolidatedRank": 12,
   "traction": {
-    "tractionRank": 57,
-    "tractionScore": 60,
-    "tractionReason": "Powers agents for 250+ startups, reported cloud customer spending"
+    "tractionRank": 35,
+    "tractionScore": 63,
+    "tractionReason": "250+ startups using the current platform, with reported cloud customer spend"
   },
   "paths": {
     "memo": "fall2026/memos/agent-37.md",

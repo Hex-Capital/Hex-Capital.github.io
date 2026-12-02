@@ -41,11 +41,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 32.22,
-  "consolidatedRank": 174,
+  "consolidatedRank": 173,
   "traction": {
-    "tractionRank": 174,
-    "tractionScore": 36,
-    "tractionReason": "27+ fund houses empanelled, investor adoption undisclosed"
+    "tractionRank": 177,
+    "tractionScore": 34,
+    "tractionReason": "27+ fund houses empanelled, client adoption undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/vouchwealth.md",

@@ -43,11 +43,11 @@
     "EXIT": 41
   },
   "consolidatedAvg": 42.11,
-  "consolidatedRank": 33,
+  "consolidatedRank": 34,
   "traction": {
-    "tractionRank": 163,
-    "tractionScore": 43,
-    "tractionReason": "HUD research partnership and Actor Labs evaluation"
+    "tractionRank": 166,
+    "tractionScore": 36,
+    "tractionReason": "HUD research partnership and joint Actor Labs evaluation"
   },
   "paths": {
     "memo": "fall2026/memos/dreamscale-labs.md",

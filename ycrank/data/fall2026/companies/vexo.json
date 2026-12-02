@@ -45,11 +45,11 @@
     "EXIT": 43
   },
   "consolidatedAvg": 32.78,
-  "consolidatedRank": 161,
+  "consolidatedRank": 160,
   "traction": {
-    "tractionRank": 153,
-    "tractionScore": 45,
-    "tractionReason": "Band prototypes distributed to preorder customers, quantities undisclosed"
+    "tractionRank": 136,
+    "tractionScore": 39,
+    "tractionReason": "Band prototypes reached preorder customers, with quantity undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/vexo.md",

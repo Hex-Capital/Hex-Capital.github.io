@@ -45,11 +45,11 @@
     "EXIT": 43
   },
   "consolidatedAvg": 34.56,
-  "consolidatedRank": 131,
+  "consolidatedRank": 130,
   "traction": {
-    "tractionRank": 130,
-    "tractionScore": 48,
-    "tractionReason": "Reports direct work with unnamed frontier AI labs"
+    "tractionRank": 150,
+    "tractionScore": 38,
+    "tractionReason": "Reported frontier lab engagements, with scope and terms undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/epsilab-com.md",

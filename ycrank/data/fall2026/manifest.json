@@ -57,9 +57,9 @@
         "EXIT": "ObsessionDB’s strongest route to holder liquidity is a strategic sale to a managed-database vendor."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 17,
-      "tractionScore": 73,
-      "tractionReason": "Paying production customers, petabytes processed monthly, 50 TB deployment"
+      "tractionRank": 19,
+      "tractionScore": 71,
+      "tractionReason": "Paying production customers, petabytes processed monthly, and a 50 TB deployment"
     },
     {
       "rank": 2,
@@ -100,9 +100,9 @@
         "EXIT": "The strongest supported route is a strategic sale to a CI or developer-tools platform that lacks stateful, multi-service testing."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 141,
-      "tractionScore": 47,
-      "tractionReason": "HJBL and Tilo testimonials, separate pilot reported"
+      "tractionRank": 117,
+      "tractionScore": 46,
+      "tractionReason": "Named simulator deployments at HJBL and Tilo"
     },
     {
       "rank": 3,
@@ -143,7 +143,7 @@
       "memoDate": "2026-11-18",
       "tractionRank": 4,
       "tractionScore": 95,
-      "tractionReason": "$1M ARR, up from $200K one month earlier"
+      "tractionReason": "$1M ARR, up fivefold in one month, 350+ paying users"
     },
     {
       "rank": 4,
@@ -186,7 +186,7 @@
       "memoDate": "2026-11-17",
       "tractionRank": 9,
       "tractionScore": 83,
-      "tractionReason": "Quarterly revenue more than doubled, 65+ enterprise marketing teams"
+      "tractionReason": "Quarterly revenue more than doubled, with 65+ enterprise teams"
     },
     {
       "rank": 5,
@@ -226,9 +226,9 @@
         "EXIT": "A strategic acquisition by an inference platform such as Baseten is Isoquant’s strongest route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 16,
-      "tractionScore": 74,
-      "tractionReason": "1,000+ inference customers, 1.5T tokens, 40% reported weekly growth"
+      "tractionRank": 11,
+      "tractionScore": 77,
+      "tractionReason": "1,000+ inference customers, 1.5T tokens served, and reported 40% weekly growth"
     },
     {
       "rank": 6,
@@ -268,9 +268,9 @@
         "EXIT": "Yam’s strongest exit route is a strategic sale to a romance-game publisher or an AI roleplay platform."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 60,
-      "tractionScore": 59,
-      "tractionReason": "1M beta play hours, 3+ hours daily per active user"
+      "tractionRank": 66,
+      "tractionScore": 56,
+      "tractionReason": "1M beta play hours and 3+ hours daily per active user"
     },
     {
       "rank": 7,
@@ -310,7 +310,7 @@
       "memoDate": "2026-11-17",
       "tractionRank": 1,
       "tractionScore": 100,
-      "tractionReason": "$9M–$11M+ reported revenue in 4.5 months, six lab customers"
+      "tractionReason": "Over $9M in realized revenue in 4.5 months, six lab customers"
     },
     {
       "rank": 8,
@@ -393,12 +393,54 @@
         "EXIT": "ByteAsk’s strongest exit path is a strategic acquisition by an engineering platform such as Harness."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 44,
-      "tractionScore": 62,
-      "tractionReason": "Existing paid CLI subscribers, reported weekly active-user doubling"
+      "tractionRank": 33,
+      "tractionScore": 64,
+      "tractionReason": "Existing paid CLI subscribers and named Nodus and Zith deployments"
     },
     {
       "rank": 10,
+      "name": "Folsom AI",
+      "slug": "folsom-ai",
+      "scores": {
+        "AGI": 25,
+        "HG": 66,
+        "EXIT": 51
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Pass",
+        "HG": "Invest",
+        "EXIT": "Neutral"
+      },
+      "avg": 44.56,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": 2,
+      "ycPartner": "Aaron Epstein",
+      "oneLiner": "Folsom is world's most effective agent on cost per task",
+      "industry": "B2B / B2B -> Productivity",
+      "location": "San Francisco, CA, USA",
+      "tags": [
+        "Developer Tools",
+        "Enterprise Software",
+        "Cloud Computing"
+      ],
+      "scoreTips": {
+        "AGI": "Folsom has a plausible, weakly supported building-blocks path in model inference for repository-level coding agents.",
+        "HG": "Assuming strong product-market fit with engineering teams, Folsom has a credible path to serving the same buyer across markets.",
+        "EXIT": "A strategic acquisition by a coding-agent platform is the strongest supported exit."
+      },
+      "memoDate": "2026-12-02",
+      "tractionRank": 60,
+      "tractionScore": 57,
+      "tractionReason": "20,000 Reason users in four weeks and 300 active customer Slack channels"
+    },
+    {
+      "rank": 11,
       "name": "Quivly AI",
       "slug": "quivly-ai",
       "scores": {
@@ -435,12 +477,12 @@
         "EXIT": "Quivly’s strongest exit path is a strategic sale to a customer-success platform seeking faster implementation for usage-priced software customers."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 45,
-      "tractionScore": 62,
-      "tractionReason": "Six named customers, downstream accounts grew from 10,000+ to 18,000+"
+      "tractionRank": 52,
+      "tractionScore": 59,
+      "tractionReason": "Six named customers and 18,000+ downstream accounts managed"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Agent 37",
       "slug": "agent-37",
       "scores": {
@@ -478,12 +520,12 @@
         "EXIT": "A strategic acquisition is Agent 37’s strongest supported route to holder liquidity."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 57,
-      "tractionScore": 60,
-      "tractionReason": "Powers agents for 250+ startups, reported cloud customer spending"
+      "tractionRank": 35,
+      "tractionScore": 63,
+      "tractionReason": "250+ startups using the current platform, with reported cloud customer spend"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Hesper AI",
       "slug": "hesper-ai",
       "scores": {
@@ -521,11 +563,11 @@
       },
       "memoDate": "2026-11-17",
       "tractionRank": 22,
-      "tractionScore": 71,
-      "tractionReason": "Paying production customers and pilots across carriers, MGAs, TPAs"
+      "tractionScore": 68,
+      "tractionReason": "Paying production customers and active pilots across insurance buyers"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Elimentary",
       "slug": "elimentary",
       "scores": {
@@ -563,12 +605,12 @@
         "EXIT": "Strategic acquisition by a fund administrator or credit servicer is Elimentary’s strongest route to liquidity."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 38,
-      "tractionScore": 64,
-      "tractionReason": "Multi-year TresVista partnership with live workflows, 25+ production agents"
+      "tractionRank": 46,
+      "tractionScore": 60,
+      "tractionReason": "Multi-year TresVista partnership and 25+ production agents"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Graphide",
       "slug": "graphide",
       "scores": {
@@ -607,12 +649,12 @@
         "EXIT": "The strongest route is a strategic acquisition by a CI runner vendor such as Blacksmith."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 155,
-      "tractionScore": 45,
+      "tractionRank": 146,
+      "tractionScore": 39,
       "tractionReason": "Unnamed teams reported switching to Graphide CI"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Constor",
       "slug": "constor",
       "scores": {
@@ -649,12 +691,12 @@
         "EXIT": "A strategic sale to an estimating software platform is Constor’s strongest route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 37,
-      "tractionScore": 64,
-      "tractionReason": "Five paying design partners, 12 paid preorders, 15 contractors bidding"
+      "tractionRank": 30,
+      "tractionScore": 65,
+      "tractionReason": "Five paying design partners and 12 paid preorders"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "Superserve",
       "slug": "superserve",
       "scores": {
@@ -691,12 +733,12 @@
         "EXIT": "The strongest route is a strategic sale to an inference platform that wants to bundle model serving with persistent execution for long-running agents."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 36,
-      "tractionScore": 65,
-      "tractionReason": "100K+ machines weekly, Lindy, YC, and 50+ other teams"
+      "tractionRank": 54,
+      "tractionScore": 59,
+      "tractionReason": "50+ teams and 48M customer sandbox-minutes over 12 weeks"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Orgo",
       "slug": "orgo",
       "scores": {
@@ -733,12 +775,12 @@
         "EXIT": "Orgo’s strongest exit route is a strategic sale to an agent infrastructure provider."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 30,
-      "tractionScore": 67,
-      "tractionReason": "1,000+ teams, thousands of production desktops, reported revenue generation"
+      "tractionRank": 31,
+      "tractionScore": 64,
+      "tractionReason": "1,000+ teams, thousands of production desktops, and reported revenue generation"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "Antropi Robotics",
       "slug": "antropi-robotics",
       "scores": {
@@ -776,10 +818,10 @@
       "memoDate": "2026-11-17",
       "tractionRank": 6,
       "tractionScore": 89,
-      "tractionReason": "$100K October revenue, 2,000+ parts shipped, repeat orders"
+      "tractionReason": "$100K October revenue, repeat orders, and 2,000+ parts shipped"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "Gradon",
       "slug": "gradon",
       "scores": {
@@ -816,12 +858,12 @@
         "EXIT": "The strongest route is a strategic acquisition by an AEC software platform such as Autodesk."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 20,
+      "tractionRank": 18,
       "tractionScore": 72,
-      "tractionReason": "Mid-six-figure contracted ARR in four weeks, paid pilots"
+      "tractionReason": "Mid-six-figure contracted ARR in four weeks, with paid pilots"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "RightNow",
       "slug": "rightnow",
       "scores": {
@@ -859,12 +901,12 @@
         "EXIT": "The strongest route is a strategic acquisition by a GPU vendor."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 113,
-      "tractionScore": 52,
-      "tractionReason": "Named kernel-tool users include NVIDIA and Modal, hosted API launched"
+      "tractionRank": 95,
+      "tractionScore": 50,
+      "tractionReason": "Named kernel-tool adopters and hosted API carrying over existing balances"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "Kairos Health",
       "slug": "kairos-health",
       "scores": {
@@ -901,12 +943,12 @@
         "EXIT": "The strongest route is a strategic sale to a dental practice-management platform."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 24,
+      "tractionRank": 20,
       "tractionScore": 70,
-      "tractionReason": "$4K+ MRR, 13 paying practices, 16 live locations"
+      "tractionReason": "$4K+ MRR, equivalent to $48K+ annually, and 13 paying practices"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Summer Engine",
       "slug": "summer-engine",
       "scores": {
@@ -942,12 +984,12 @@
         "EXIT": "Summer Engine’s strongest route is a strategic sale to a game-creation or distribution platform."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 14,
-      "tractionScore": 74,
-      "tractionReason": "Revenue grew 40% in 30 days, 60,000+ organic users"
+      "tractionRank": 12,
+      "tractionScore": 75,
+      "tractionReason": "Revenue grew 40% over 30 days, with 60,000+ organic users"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Databuddy",
       "slug": "databuddy",
       "scores": {
@@ -986,12 +1028,12 @@
         "EXIT": "A strategic sale to an analytics vendor is Databuddy’s strongest supported exit route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 26,
-      "tractionScore": 69,
-      "tractionReason": "Stripe-linked $3,345 company-wide MRR, 38 active subscriptions"
+      "tractionRank": 59,
+      "tractionScore": 57,
+      "tractionReason": "3,000+ businesses served, with subscription revenue reported only company-wide"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Agent Relay",
       "slug": "agent-relay",
       "scores": {
@@ -1029,12 +1071,12 @@
         "EXIT": "A strategic acquisition by a coding-platform operator is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 114,
-      "tractionScore": 52,
-      "tractionReason": "Pomerado exchanged 38,000+ messages, 3,907 weekly CLI downloads"
+      "tractionRank": 90,
+      "tractionScore": 51,
+      "tractionReason": "Pomerado exchanged 38,000+ messages and CLI reached 3,907 weekly downloads"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "Simantic",
       "slug": "simantic",
       "scores": {
@@ -1073,12 +1115,12 @@
         "EXIT": "Simantic’s strongest exit route is a strategic acquisition by an embedded development-tool vendor."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 83,
-      "tractionScore": 56,
-      "tractionReason": "1.5M runs, 70% average weekly run growth, first satellite customer"
+      "tractionRank": 80,
+      "tractionScore": 54,
+      "tractionReason": "1.5M simulation runs and a first satellite customer"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "Latent",
       "slug": "trylatent",
       "scores": {
@@ -1113,12 +1155,12 @@
         "EXIT": "Strategic acquisition is Latent’s strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 195,
-      "tractionScore": 21,
-      "tractionReason": "Public self-serve launch, customer adoption undisclosed"
+      "tractionRank": 199,
+      "tractionScore": 23,
+      "tractionReason": "Self-serve product launched, with customer uptake undisclosed"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "Nodus Compute",
       "slug": "nodus-compute",
       "scores": {
@@ -1151,12 +1193,12 @@
         "EXIT": "A strategic sale to a GPU infrastructure provider such as Runpod is the strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 93,
+      "tractionRank": 79,
       "tractionScore": 54,
-      "tractionReason": "200+ teams joined after October launch, UC Berkeley among users"
+      "tractionReason": "200+ teams joined since October, including UC Berkeley and VoiceStudio"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "Plover Labs",
       "slug": "plover-labs",
       "scores": {
@@ -1196,11 +1238,11 @@
       },
       "memoDate": "2026-11-17",
       "tractionRank": 7,
-      "tractionScore": 88,
-      "tractionReason": "Five-figure monthly contracts with Envoy and Fieldguide"
+      "tractionScore": 87,
+      "tractionReason": "Envoy and Fieldguide on five-figure monthly contracts"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "Tilion",
       "slug": "tilion",
       "scores": {
@@ -1236,12 +1278,12 @@
         "EXIT": "A strategic acquisition by an agent platform is Tilion’s strongest plausible exit route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 61,
-      "tractionScore": 59,
-      "tractionReason": "100,000 Fortress installs, engineers at 170+ companies, millions of daily operations"
+      "tractionRank": 71,
+      "tractionScore": 55,
+      "tractionReason": "100,000 Fortress installs and engineers at 170+ companies"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "Caveman",
       "slug": "caveman",
       "scores": {
@@ -1279,12 +1321,12 @@
         "EXIT": "The strongest route is a strategic sale to a coding-agent platform or AI gateway vendor."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 94,
-      "tractionScore": 54,
-      "tractionReason": "Original open-source project reports 10M+ downloads, paid tiers launched"
+      "tractionRank": 175,
+      "tractionScore": 34,
+      "tractionReason": "Code and Cloud launched, with current paid adoption undisclosed"
     },
     {
-      "rank": 31,
+      "rank": 32,
       "name": "Hopper",
       "slug": "hopper",
       "scores": {
@@ -1320,12 +1362,12 @@
         "EXIT": "Hopper’s strongest exit route is a strategic acquisition by a managed inference or voice infrastructure provider."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 75,
-      "tractionScore": 57,
-      "tractionReason": "One signed production customer, 10B daily tokens platform-wide"
+      "tractionRank": 72,
+      "tractionScore": 55,
+      "tractionReason": "10B daily platform tokens and one signed production customer"
     },
     {
-      "rank": 32,
+      "rank": 33,
       "name": "Libra Robotics",
       "slug": "libra-robotics",
       "scores": {
@@ -1364,12 +1406,12 @@
         "EXIT": "A strategic acquisition by a solar equipment supplier is Libra’s strongest supported exit route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 55,
-      "tractionScore": 60,
-      "tractionReason": "Signed solar installation agreements, live sites, pilots booked through March"
+      "tractionRank": 41,
+      "tractionScore": 62,
+      "tractionReason": "Live solar deployments and signed installation agreements"
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "Dreamscale Labs",
       "slug": "dreamscale-labs",
       "scores": {
@@ -1406,12 +1448,12 @@
         "EXIT": "The strongest exit path is a strategic sale to a GPU cloud platform."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 163,
-      "tractionScore": 43,
-      "tractionReason": "HUD research partnership and Actor Labs evaluation"
+      "tractionRank": 166,
+      "tractionScore": 36,
+      "tractionReason": "HUD research partnership and joint Actor Labs evaluation"
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "Ordo Labs",
       "slug": "ordo-labs",
       "scores": {
@@ -1449,12 +1491,12 @@
         "EXIT": "Ordo’s strongest exit route is a strategic sale to an established lab software vendor."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 52,
-      "tractionScore": 60,
+      "tractionRank": 39,
+      "tractionScore": 62,
       "tractionReason": "Paid pilots with regulated labs in the US and Europe"
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "Jinko",
       "slug": "jinko",
       "scores": {
@@ -1490,12 +1532,12 @@
         "EXIT": "A strategic sale to a travel distributor is Jinko’s best-supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 82,
-      "tractionScore": 56,
-      "tractionReason": "Live bookings reported, Exa integration, 1% booking fee model"
+      "tractionRank": 102,
+      "tractionScore": 49,
+      "tractionReason": "Live Exa integration and a customer testimonial confirming live bookings"
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "Munito AI",
       "slug": "munito-ai",
       "scores": {
@@ -1532,12 +1574,12 @@
         "EXIT": "Strategic acquisition is Munito’s strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 146,
-      "tractionScore": 46,
+      "tractionRank": 94,
+      "tractionScore": 50,
       "tractionReason": "Live inference integrations with Opper AI and RouterPlus"
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "Ample Computer",
       "slug": "ample-computer",
       "scores": {
@@ -1575,12 +1617,12 @@
         "EXIT": "A strategic sale to a hosting platform such as Railway or Render is Ample’s strongest plausible route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 92,
+      "tractionRank": 81,
       "tractionScore": 54,
-      "tractionReason": "Over 4,000 users in 13 days, 5,000 at public launch"
+      "tractionReason": "5,000 users at public launch and two live application examples"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "Confetti",
       "slug": "confetti",
       "scores": {
@@ -1619,12 +1661,12 @@
         "EXIT": "A strategic sale to a print-fulfillment marketplace is the strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 183,
-      "tractionScore": 30,
-      "tractionReason": "36 public design pages, 70 Discord members"
+      "tractionRank": 173,
+      "tractionScore": 35,
+      "tractionReason": "36 public design pages and 70 Discord members"
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "0.security",
       "slug": "0security",
       "scores": {
@@ -1663,12 +1705,12 @@
         "EXIT": "The strongest route is a strategic sale to an application-security vendor seeking to serve customers that require air-gapped deployment."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 116,
-      "tractionScore": 51,
-      "tractionReason": "EY partnership, Swiss defense department engagement, 1.4K GitHub stars"
+      "tractionRank": 83,
+      "tractionScore": 54,
+      "tractionReason": "1.4K GitHub stars and reported EY and Swiss defense engagements"
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "Vorflux",
       "slug": "vorflux",
       "scores": {
@@ -1706,12 +1748,12 @@
         "EXIT": "A strategic sale to a developer-tools platform is Vorflux’s strongest route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 126,
-      "tractionScore": 49,
-      "tractionReason": "TrashLab and Supermemory testimonials, usage-based pricing"
+      "tractionRank": 98,
+      "tractionScore": 50,
+      "tractionReason": "Named customer testimonials from TrashLab and Supermemory"
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "Boxes.dev",
       "slug": "boxesdev",
       "scores": {
@@ -1748,12 +1790,12 @@
         "EXIT": "A strategic sale to a developer-workspace platform is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 101,
-      "tractionScore": 53,
-      "tractionReason": "10,611 weekly CLI downloads, one customer ran 200+ agents"
+      "tractionRank": 89,
+      "tractionScore": 52,
+      "tractionReason": "10,611 weekly CLI downloads and one customer running 200+ agents"
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "Lantern AI",
       "slug": "lantern-ai",
       "scores": {
@@ -1794,10 +1836,10 @@
       "memoDate": "2026-11-18",
       "tractionRank": 3,
       "tractionScore": 96,
-      "tractionReason": "$1M recurring enterprise contracts, 30% monthly growth"
+      "tractionReason": "$1M enterprise ARR, 30% monthly growth, $80K Lantern People run rate"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "Vyra",
       "slug": "vyra",
       "scores": {
@@ -1836,12 +1878,12 @@
         "EXIT": "A strategic acquisition by a video-editing platform is Vyra’s strongest route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 73,
-      "tractionScore": 57,
-      "tractionReason": "Reports 40M+ edited-content views, creator counter shows 104,982"
+      "tractionRank": 129,
+      "tractionScore": 42,
+      "tractionReason": "Reported 40M+ edited-content views and a named customer testimonial"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "herdr",
       "slug": "herdr",
       "scores": {
@@ -1878,51 +1920,9 @@
         "EXIT": "A strategic acquisition is the strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 66,
-      "tractionScore": 58,
-      "tractionReason": "2.16M TUI installs, 51.6K GitHub stars, Cloud waitlist"
-    },
-    {
-      "rank": 45,
-      "name": "Reason Machines",
-      "slug": "reason-machines",
-      "scores": {
-        "AGI": 18,
-        "HG": 66,
-        "EXIT": 42
-      },
-      "scoreMaxima": {
-        "AGI": 150,
-        "HG": 100,
-        "EXIT": 100
-      },
-      "tiers": {
-        "AGI": "Strong Pass",
-        "HG": "Invest",
-        "EXIT": "Pass"
-      },
-      "avg": 40,
-      "revenue": null,
-      "hasSlide": false,
-      "teamSize": 2,
-      "ycPartner": "Aaron Epstein",
-      "oneLiner": "Reason is world's most effective agent on cost per task",
-      "industry": "B2B / B2B -> Productivity",
-      "location": "San Francisco, CA, USA",
-      "tags": [
-        "Developer Tools",
-        "Enterprise Software",
-        "Cloud Computing"
-      ],
-      "scoreTips": {
-        "AGI": "**Building blocks of superintelligence.** Reason targets inference consumption in multi-step repository tasks.",
-        "HG": "Assuming strong product-market fit with software teams, Reason’s path to global growth is to run the same recurring repository work across markets.",
-        "EXIT": "The strongest route is a strategic sale to a developer-tools platform that could use Reason’s harness to lower the cost of running coding agents ac..."
-      },
-      "memoDate": "2026-11-18",
-      "tractionRank": 80,
-      "tractionScore": 56,
-      "tractionReason": "20,000 users in four weeks, paid conversion undisclosed"
+      "tractionRank": 82,
+      "tractionScore": 54,
+      "tractionReason": "2.16M reported terminal installs and 3.1K desktop repository stars"
     },
     {
       "rank": 46,
@@ -1964,9 +1964,9 @@
         "EXIT": "A strategic acquisition by an agent-observability platform is Papaya’s strongest exit route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 31,
+      "tractionRank": 27,
       "tractionScore": 66,
-      "tractionReason": "First paying customers, 1.1M+ conversations analyzed"
+      "tractionReason": "First paying customers and 1.1M+ conversations analyzed"
     },
     {
       "rank": 47,
@@ -2006,9 +2006,9 @@
         "EXIT": "A strategic sale to a developer infrastructure platform is Terse’s strongest exit path."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 128,
-      "tractionScore": 49,
-      "tractionReason": "1.4M requests in one day, Munito demo"
+      "tractionRank": 158,
+      "tractionScore": 37,
+      "tractionReason": "1.4M requests on one day and a Munito demonstration"
     },
     {
       "rank": 48,
@@ -2048,9 +2048,9 @@
         "EXIT": "Strategic acquisition is Verdun’s strongest liquidity route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 162,
-      "tractionScore": 44,
-      "tractionReason": "Customer-site monitoring shown, paid deployments undisclosed"
+      "tractionRank": 134,
+      "tractionScore": 39,
+      "tractionReason": "Customer-site monitoring shown, with paid deployments undisclosed"
     },
     {
       "rank": 49,
@@ -2090,9 +2090,9 @@
         "EXIT": "Letter’s strongest supported route is a strategic acquisition by an AI-search measurement platform such as Peec AI."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 33,
-      "tractionScore": 66,
-      "tractionReason": "100+ Letterpress customers reported, thousands of pull requests"
+      "tractionRank": 53,
+      "tractionScore": 59,
+      "tractionReason": "100+ Letterpress customers and thousands of pull requests, paid count undisclosed"
     },
     {
       "rank": 50,
@@ -2133,9 +2133,9 @@
         "EXIT": "Strategic acquisition is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 91,
-      "tractionScore": 54,
-      "tractionReason": "1,000 meetings booked on current platform, named customer case"
+      "tractionRank": 103,
+      "tractionScore": 49,
+      "tractionReason": "Current platform reported 1,000 meetings booked and a named customer"
     },
     {
       "rank": 51,
@@ -2175,9 +2175,9 @@
         "EXIT": "A strategic acquisition by a testing platform such as BrowserStack is the strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 123,
-      "tractionScore": 50,
-      "tractionReason": "Several live deployments, reported weekly growth metric unspecified"
+      "tractionRank": 105,
+      "tractionScore": 48,
+      "tractionReason": "Several live QA deployments and reported weekly growth on an unspecified metric"
     },
     {
       "rank": 52,
@@ -2218,9 +2218,9 @@
         "EXIT": "A strategic sale to a process-mining or automation platform is Sona8’s strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 78,
-      "tractionScore": 57,
-      "tractionReason": "One top-three consultancy signed, 10,000+ interviews completed"
+      "tractionRank": 49,
+      "tractionScore": 60,
+      "tractionReason": "Signed a top-three consultancy and completed 10,000+ employee interviews"
     },
     {
       "rank": 53,
@@ -2260,9 +2260,9 @@
         "EXIT": "Strategic acquisition is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 65,
+      "tractionRank": 56,
       "tractionScore": 58,
-      "tractionReason": "Roughly 750 paid preorders, $150K in refundable deposits"
+      "tractionReason": "About 750 paid preorders and $150K in refundable deposits"
     },
     {
       "rank": 54,
@@ -2302,9 +2302,9 @@
         "EXIT": "A strategic acquisition by a website builder such as Wix is Theo’s strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 51,
-      "tractionScore": 61,
-      "tractionReason": "One reviewer reports paying roughly $69 monthly, 10,000+ builds"
+      "tractionRank": 74,
+      "tractionScore": 55,
+      "tractionReason": "10,000+ site builds and one reviewer reporting roughly $69 monthly"
     },
     {
       "rank": 55,
@@ -2345,9 +2345,9 @@
         "EXIT": "The strongest exit path is a strategic sale to a device-testing or agent-infrastructure platform."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 117,
-      "tractionScore": 51,
-      "tractionReason": "5.1K stars, 522 forks, priced cloud service with revenue undisclosed"
+      "tractionRank": 109,
+      "tractionScore": 48,
+      "tractionReason": "5.1K GitHub stars and 522 forks, with cloud sales undisclosed"
     },
     {
       "rank": 56,
@@ -2387,9 +2387,9 @@
         "EXIT": "Quippy’s strongest path to holder liquidity is a strategic sale to a learning or coaching platform."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 122,
-      "tractionScore": 50,
-      "tractionReason": "Estimated 10,000+ iOS installs, 92 U.S. App Store ratings"
+      "tractionRank": 99,
+      "tractionScore": 49,
+      "tractionReason": "Estimated 10,000+ iOS installs and 92 US ratings"
     },
     {
       "rank": 57,
@@ -2429,9 +2429,9 @@
         "EXIT": "A strategic sale to a dexterous-robotics vendor or factory automation integrator is Axonnic’s strongest route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 42,
-      "tractionScore": 63,
-      "tractionReason": "Paid design-partner pilots, sleeve shipments, signed manufacturing LOI"
+      "tractionRank": 38,
+      "tractionScore": 62,
+      "tractionReason": "Initial paid pilots, sleeve shipments, and a signed manufacturer LOI"
     },
     {
       "rank": 58,
@@ -2471,9 +2471,9 @@
         "EXIT": "OpenHack’s strongest supported route is a strategic sale to an application-security platform."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 131,
-      "tractionScore": 48,
-      "tractionReason": "Six named users at launch, 444 scanner stars"
+      "tractionRank": 125,
+      "tractionScore": 44,
+      "tractionReason": "Six named launch users and 444 scanner repository stars"
     },
     {
       "rank": 59,
@@ -2513,9 +2513,9 @@
         "EXIT": "A strategic acquisition by an AI lab is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 39,
-      "tractionScore": 64,
-      "tractionReason": "$100K in signed contracts, separate $200K coding-data LOI"
+      "tractionRank": 40,
+      "tractionScore": 62,
+      "tractionReason": "$100K in signed formalization contracts and a separate $200K LOI"
     },
     {
       "rank": 60,
@@ -2556,9 +2556,9 @@
         "EXIT": "A strategic sale to an inference infrastructure provider or gateway is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 69,
-      "tractionScore": 58,
-      "tractionReason": "Largest customer runs 3M daily conversations, inference markup zero"
+      "tractionRank": 63,
+      "tractionScore": 57,
+      "tractionReason": "Largest customer runs 3M daily agent conversations, revenue undisclosed"
     },
     {
       "rank": 61,
@@ -2598,9 +2598,9 @@
         "EXIT": "Strategic acquisition by a retail automation vendor is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 110,
-      "tractionScore": 52,
-      "tractionReason": "Two robots live in two stores, further pilots lined up"
+      "tractionRank": 121,
+      "tractionScore": 45,
+      "tractionReason": "Two robots live in two stores, further pilots planned"
     },
     {
       "rank": 62,
@@ -2642,9 +2642,9 @@
         "EXIT": "A strategic acquisition by a data platform is Alkera’s strongest exit route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 189,
-      "tractionScore": 23,
-      "tractionReason": "13 Databench GitHub stars, paying customers undisclosed"
+      "tractionRank": 193,
+      "tractionScore": 28,
+      "tractionReason": "Databench repository had 13 stars, with paid adoption undisclosed"
     },
     {
       "rank": 63,
@@ -2683,9 +2683,9 @@
         "EXIT": "The strongest route is a strategic acquisition by an established financial-crime software vendor."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 89,
-      "tractionScore": 54,
-      "tractionReason": "IG and Shopmonkey case studies, 64 monthly Shopmonkey research jobs"
+      "tractionRank": 137,
+      "tractionScore": 39,
+      "tractionReason": "Shopmonkey ran 64 Deep Research jobs in 30 days"
     },
     {
       "rank": 64,
@@ -2725,9 +2725,9 @@
         "EXIT": "The strongest route is a strategic acquisition by a cloud or sandbox platform looking to add managed hosting for per-customer agent fleets."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 118,
-      "tractionScore": 51,
-      "tractionReason": "1,107 agents in September snapshot, live Keiki integration"
+      "tractionRank": 131,
+      "tractionScore": 42,
+      "tractionReason": "1,107 agents reported, 29 concurrently awake, and live Keiki integration"
     },
     {
       "rank": 65,
@@ -2769,7 +2769,7 @@
       "memoDate": "2026-11-17",
       "tractionRank": 8,
       "tractionScore": 85,
-      "tractionReason": "$50K October revenue, 900,000+ customer-app sessions"
+      "tractionReason": "$50K October revenue and 900,000+ customer-app sessions"
     },
     {
       "rank": 66,
@@ -2807,9 +2807,9 @@
         "EXIT": "The strongest route is a strategic sale to a video-editing or video-creation platform."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 158,
-      "tractionScore": 44,
-      "tractionReason": "Music for Video AI identifies Taan as scoring provider"
+      "tractionRank": 157,
+      "tractionScore": 38,
+      "tractionReason": "One named scoring integration with Music for Video AI"
     },
     {
       "rank": 67,
@@ -2849,9 +2849,9 @@
         "EXIT": "A strategic sale to an established electronic design automation vendor is Resin’s strongest exit route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 159,
-      "tractionScore": 44,
-      "tractionReason": "Founder reports unnamed teams shipped boards using Resin"
+      "tractionRank": 144,
+      "tractionScore": 39,
+      "tractionReason": "Unnamed teams reportedly used Resin to ship boards"
     },
     {
       "rank": 68,
@@ -2887,9 +2887,9 @@
         "EXIT": "A strategic acquisition by an agent automation platform such as Gumloop is the strongest plausible route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 142,
-      "tractionScore": 47,
-      "tractionReason": "One named customer reports months of use, subscription beta open"
+      "tractionRank": 138,
+      "tractionScore": 39,
+      "tractionReason": "One named customer reported several months of use"
     },
     {
       "rank": 69,
@@ -2931,9 +2931,9 @@
         "EXIT": "Spacesheep’s strongest plausible liquidity route is a strategic sale to a collaboration software vendor."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 182,
-      "tractionScore": 31,
-      "tractionReason": "28 Chrome extension users, AI Foundry dashboard example"
+      "tractionRank": 174,
+      "tractionScore": 35,
+      "tractionReason": "28 Chrome extension users and three Firefox extension users"
     },
     {
       "rank": 70,
@@ -2974,9 +2974,9 @@
         "EXIT": "The strongest route is a strategic sale to a turbine OEM or packager."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 70,
-      "tractionScore": 58,
-      "tractionReason": "One paying engine manufacturer, 1.3 GW under LOIs"
+      "tractionRank": 69,
+      "tractionScore": 56,
+      "tractionReason": "One paying engine manufacturer and 1.3 GW under LOIs"
     },
     {
       "rank": 71,
@@ -3017,9 +3017,9 @@
         "EXIT": "A strategic sale to a consumer-brand portfolio operator is Light Anchor’s strongest supported exit route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 90,
-      "tractionScore": 54,
-      "tractionReason": "10 agent-run brands, named Anuko case study"
+      "tractionRank": 91,
+      "tractionScore": 51,
+      "tractionReason": "10 agent-run brands and a named Anuko case study"
     },
     {
       "rank": 72,
@@ -3061,9 +3061,9 @@
         "EXIT": "Strategic acquisition by an AI gateway or agent tooling platform is the strongest route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 151,
-      "tractionScore": 45,
-      "tractionReason": "One design-partner example, 63,052 agent turns reported"
+      "tractionRank": 155,
+      "tractionScore": 38,
+      "tractionReason": "63,052 reported agent turns and one design-partner example"
     },
     {
       "rank": 73,
@@ -3104,8 +3104,8 @@
       },
       "memoDate": "2026-11-17",
       "tractionRank": 32,
-      "tractionScore": 66,
-      "tractionReason": "AI labs reportedly buy its data, 8,204 monthly dataset downloads"
+      "tractionScore": 64,
+      "tractionReason": "AI labs reportedly buy its speech data, amounts undisclosed"
     },
     {
       "rank": 74,
@@ -3147,9 +3147,9 @@
         "EXIT": "The strongest route is a strategic sale to an industrial workflow platform that could use Mnemosyne to reduce failed voice commands during hands-fr..."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 43,
-      "tractionScore": 62,
-      "tractionReason": "First batch shipped and sold out, 2,000+ preorders"
+      "tractionRank": 36,
+      "tractionScore": 63,
+      "tractionReason": "First hardware batch shipped and sold out, with 2,000+ preorders"
     },
     {
       "rank": 75,
@@ -3190,9 +3190,9 @@
         "EXIT": "A strategic acquisition by an enterprise agent-security vendor is the strongest route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 166,
-      "tractionScore": 42,
-      "tractionReason": "Unnamed design partners running agents, revenue undisclosed"
+      "tractionRank": 156,
+      "tractionScore": 38,
+      "tractionReason": "Unnamed design partners running local or unattended cloud agents"
     },
     {
       "rank": 76,
@@ -3233,8 +3233,8 @@
       },
       "memoDate": "2026-11-18",
       "tractionRank": 170,
-      "tractionScore": 39,
-      "tractionReason": "1.6K stars for research preview, 266 Discord members"
+      "tractionScore": 36,
+      "tractionReason": "1.6K Vork repository stars and 266 Discord members"
     },
     {
       "rank": 77,
@@ -3273,9 +3273,9 @@
         "EXIT": "A strategic acquisition by a clinical data software vendor is Sutrix’s strongest supported exit path."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 10,
-      "tractionScore": 81,
-      "tractionReason": "$150K+ before software release, paying teams at 10+ institutions"
+      "tractionRank": 15,
+      "tractionScore": 73,
+      "tractionReason": "Paying research teams across 10+ institutions"
     },
     {
       "rank": 78,
@@ -3316,9 +3316,9 @@
         "EXIT": "The strongest supported route is a strategic sale to a reliability platform such as Gremlin."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 23,
-      "tractionScore": 71,
-      "tractionReason": "Paying customers reported, nearly all longer engagements expanded"
+      "tractionRank": 24,
+      "tractionScore": 67,
+      "tractionReason": "Paying customers with reported expansion across teams or projects"
     },
     {
       "rank": 79,
@@ -3359,9 +3359,9 @@
         "EXIT": "The strongest route is a strategic acquisition of Verify by a coding-agent platform."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 112,
-      "tractionScore": 52,
-      "tractionReason": "Found 1,500+ bugs in customer apps since mid-October"
+      "tractionRank": 120,
+      "tractionScore": 45,
+      "tractionReason": "More than 1,500 bugs found in customer apps since mid-October"
     },
     {
       "rank": 80,
@@ -3401,9 +3401,9 @@
         "EXIT": "Ploid’s strongest exit path is a strategic acquisition by a sales or recruiting platform."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 35,
-      "tractionScore": 65,
-      "tractionReason": "Founder reported closing clients, company claims thousands of businesses use it"
+      "tractionRank": 48,
+      "tractionScore": 60,
+      "tractionReason": "Thousands of companies reported using Ploid, with founder-reported client wins"
     },
     {
       "rank": 81,
@@ -3444,8 +3444,8 @@
       },
       "memoDate": "2026-11-17",
       "tractionRank": 34,
-      "tractionScore": 65,
-      "tractionReason": "10 ERP customers across four countries, monthly fee model"
+      "tractionScore": 63,
+      "tractionReason": "10 ERP customers across four countries on a monthly-fee model"
     },
     {
       "rank": 82,
@@ -3486,9 +3486,9 @@
         "EXIT": "A strategic acquisition is Aikido’s strongest supported exit route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 179,
-      "tractionScore": 32,
-      "tractionReason": "Prospective GPU renters reported, contracts and payment undisclosed"
+      "tractionRank": 176,
+      "tractionScore": 34,
+      "tractionReason": "Prospective GPU renters reported, with signed contracts undisclosed"
     },
     {
       "rank": 83,
@@ -3528,9 +3528,9 @@
         "EXIT": "A strategic sale to a veterinary diagnostics platform is Canos’s strongest exit route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 115,
-      "tractionScore": 52,
-      "tractionReason": "10 clinics and mobile vets onboarding, 150+ show signups"
+      "tractionRank": 128,
+      "tractionScore": 43,
+      "tractionReason": "Ten veterinary providers onboarding and 150+ trade-show signups"
     },
     {
       "rank": 84,
@@ -3572,9 +3572,9 @@
         "EXIT": "Pomerado’s strongest exit route is a strategic acquisition by a browser infrastructure or agent-workflow platform such as Browserbase."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 100,
-      "tractionScore": 53,
-      "tractionReason": "35K weekly npm downloads, dealership usage reported"
+      "tractionRank": 88,
+      "tractionScore": 52,
+      "tractionReason": "35K weekly package downloads and reported use by car dealerships"
     },
     {
       "rank": 85,
@@ -3614,9 +3614,9 @@
         "EXIT": "Audora’s strongest exit route is a strategic sale to a reading or audiobook platform."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 102,
-      "tractionScore": 53,
-      "tractionReason": "10,000 waitlisted readers and authors, paid conversion undisclosed"
+      "tractionRank": 108,
+      "tractionScore": 48,
+      "tractionReason": "10,000 readers and authors on the launch waitlist"
     },
     {
       "rank": 86,
@@ -3656,9 +3656,9 @@
         "EXIT": "Hue’s strongest exit route is a strategic sale to an agent observability or testing platform."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 99,
-      "tractionScore": 53,
-      "tractionReason": "69K weekly SDK downloads, paid adoption undisclosed"
+      "tractionRank": 123,
+      "tractionScore": 44,
+      "tractionReason": "69K weekly SDK downloads, with paying customer count undisclosed"
     },
     {
       "rank": 87,
@@ -3700,9 +3700,9 @@
         "EXIT": "A strategic acquisition is Reific’s strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 217,
-      "tractionScore": 14,
-      "tractionReason": "Published model benchmarks, customer adoption undisclosed"
+      "tractionRank": 228,
+      "tractionScore": 12,
+      "tractionReason": "Public task benchmark, with external adoption undisclosed"
     },
     {
       "rank": 88,
@@ -3741,9 +3741,9 @@
         "EXIT": "The strongest route is a strategic sale to a paid-media agency that manages campaigns across several platforms."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 41,
-      "tractionScore": 63,
-      "tractionReason": "30 companies live at launch, $50-per-demo pricing"
+      "tractionRank": 67,
+      "tractionScore": 56,
+      "tractionReason": "30 companies live at launch, with paying customer count undisclosed"
     },
     {
       "rank": 89,
@@ -3782,9 +3782,9 @@
         "EXIT": "A strategic acquisition is Kanopy’s strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 77,
-      "tractionScore": 57,
-      "tractionReason": "Six LOIs or master agreements, 3,093 miles mapped, ACRT integration"
+      "tractionRank": 84,
+      "tractionScore": 53,
+      "tractionReason": "Six LOIs or MSAs, 3,093 miles mapped, and ACRT integration"
     },
     {
       "rank": 90,
@@ -3827,8 +3827,8 @@
       },
       "memoDate": "2026-11-17",
       "tractionRank": 5,
-      "tractionScore": 93,
-      "tractionReason": "YC profile reports $421,815 realized revenue in one month"
+      "tractionScore": 94,
+      "tractionReason": "$421,815 in realized revenue in one month"
     },
     {
       "rank": 91,
@@ -3869,9 +3869,9 @@
         "EXIT": "A strategic acquisition by a managed-inference operator is the strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 150,
-      "tractionScore": 45,
-      "tractionReason": "Unnamed inference-platform agreements, first go-live undisclosed"
+      "tractionRank": 161,
+      "tractionScore": 37,
+      "tractionReason": "Reported agreements with unnamed inference platforms, deployment status undisclosed"
     },
     {
       "rank": 92,
@@ -3911,9 +3911,9 @@
         "EXIT": "Silica’s strongest route to liquidity is a strategic acquisition by an actuator supplier such as ROBOTIS."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 95,
-      "tractionScore": 54,
-      "tractionReason": "60,000+ actuator units requested within one month"
+      "tractionRank": 111,
+      "tractionScore": 47,
+      "tractionReason": "60,000+ actuator units requested, with payments undisclosed"
     },
     {
       "rank": 93,
@@ -3953,9 +3953,9 @@
         "EXIT": "Strategic acquisition by an observability or incident-response platform is Limnion’s strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 173,
-      "tractionScore": 37,
-      "tractionReason": "854 GitHub stars for Siglake, commercial adoption undisclosed"
+      "tractionRank": 168,
+      "tractionScore": 36,
+      "tractionReason": "854 Siglake repository stars and 11 forks"
     },
     {
       "rank": 94,
@@ -3995,9 +3995,9 @@
         "EXIT": "Roma’s strongest supported exit route is a strategic acquisition by a productivity suite."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 127,
-      "tractionScore": 49,
-      "tractionReason": "Some free users exceeded 100K tool calls each"
+      "tractionRank": 152,
+      "tractionScore": 38,
+      "tractionReason": "Some Roma 2.0 users connected 10+ agents"
     },
     {
       "rank": 95,
@@ -4037,9 +4037,9 @@
         "EXIT": "Strategic acquisition by a large solar operator is Invertix’s strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 81,
+      "tractionRank": 65,
       "tractionScore": 56,
-      "tractionReason": "Agents cover roughly 2 GW, Altenia and Terna named"
+      "tractionReason": "About 2 GW of assets covered by agents, with named partners"
     },
     {
       "rank": 96,
@@ -4078,9 +4078,9 @@
         "EXIT": "A strategic acquisition by a desktop productivity vendor is the strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 85,
-      "tractionScore": 55,
-      "tractionReason": "10,000+ users and 30+ enterprises using the free app"
+      "tractionRank": 75,
+      "tractionScore": 54,
+      "tractionReason": "10,000+ users and reported adoption at 30+ enterprises"
     },
     {
       "rank": 97,
@@ -4119,9 +4119,9 @@
         "EXIT": "A strategic sale to an engineering simulation platform is Vorelios’s strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 231,
-      "tractionScore": 11,
-      "tractionReason": "Initial design runs, customer use undisclosed"
+      "tractionRank": 229,
+      "tractionScore": 12,
+      "tractionReason": "Internal autonomous design runs, with customer use undisclosed"
     },
     {
       "rank": 98,
@@ -4160,7 +4160,7 @@
         "EXIT": "Anywhere’s strongest liquidity route is a strategic sale to a consumer social platform."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 156,
+      "tractionRank": 126,
       "tractionScore": 44,
       "tractionReason": "Thousands of first-week signups for the free map app"
     },
@@ -4203,9 +4203,9 @@
         "EXIT": "The strongest supported route is a strategic sale to an agent-sandbox provider such as E2B or Daytona."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 230,
-      "tractionScore": 11,
-      "tractionReason": "Internal scale tests, single-digit repository stars"
+      "tractionRank": 206,
+      "tractionScore": 20,
+      "tractionReason": "Four stars across two repositories, with external usage undisclosed"
     },
     {
       "rank": 100,
@@ -4244,9 +4244,9 @@
         "EXIT": "A strategic acquisition is OpenScaffold’s strongest supported exit route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 152,
-      "tractionScore": 45,
-      "tractionReason": "Faraday CEO identified himself as customer, one pilot reported"
+      "tractionRank": 140,
+      "tractionScore": 39,
+      "tractionReason": "Faraday CEO identified himself as a customer, plus an unnamed pilot"
     },
     {
       "rank": 101,
@@ -4284,9 +4284,9 @@
         "EXIT": "The strongest route is a strategic sale to a warehouse automation vendor seeking to add mixed-item returns, kitting, and packing to its existing of..."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 201,
-      "tractionScore": 18,
-      "tractionReason": "Trade-show packing demo, customer deployments undisclosed"
+      "tractionRank": 220,
+      "tractionScore": 16,
+      "tractionReason": "Trade-show robot demonstration, with live customer deployments undisclosed"
     },
     {
       "rank": 102,
@@ -4329,8 +4329,8 @@
       },
       "memoDate": "2026-11-18",
       "tractionRank": 222,
-      "tractionScore": 13,
-      "tractionReason": "FrontierEE benchmark launched, commercial engagements undisclosed"
+      "tractionScore": 15,
+      "tractionReason": "FrontierEE benchmark launched, with external customers undisclosed"
     },
     {
       "rank": 103,
@@ -4370,9 +4370,9 @@
         "EXIT": "A strategic acquisition by Orbital is the strongest exit route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 63,
-      "tractionScore": 58,
-      "tractionReason": "Signed Orbital LOI worth up to $20M, Lyra integration study"
+      "tractionRank": 50,
+      "tractionScore": 60,
+      "tractionReason": "Signed Orbital LOI worth up to $20M"
     },
     {
       "rank": 104,
@@ -4412,8 +4412,8 @@
       },
       "memoDate": "2026-11-18",
       "tractionRank": 58,
-      "tractionScore": 59,
-      "tractionReason": "100,000+ creators, up from 75,000 users reported in September"
+      "tractionScore": 58,
+      "tractionReason": "100,000+ creators reported, up from 75,000 users in September"
     },
     {
       "rank": 105,
@@ -4453,9 +4453,9 @@
         "EXIT": "The strongest exit route is a strategic acquisition by a drone software vendor."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 161,
-      "tractionScore": 44,
-      "tractionReason": "500+ external simulation hours and one named user testimonial"
+      "tractionRank": 141,
+      "tractionScore": 39,
+      "tractionReason": "500+ external simulation hours and one team-use testimonial"
     },
     {
       "rank": 106,
@@ -4495,9 +4495,9 @@
         "EXIT": "A strategic acquisition by a robot model developer is the strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 169,
-      "tractionScore": 40,
-      "tractionReason": "1,596 monthly dataset downloads, partner-site training planned"
+      "tractionRank": 165,
+      "tractionScore": 37,
+      "tractionReason": "1,596 monthly dataset downloads and planned partner-site sandboxes"
     },
     {
       "rank": 107,
@@ -4538,9 +4538,9 @@
         "EXIT": "A strategic acquisition by a carrier or virtual carrier is TrueMile’s strongest route to holder liquidity."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 106,
-      "tractionScore": 53,
-      "tractionReason": "Booked $57K in freight in three weeks, fees undisclosed"
+      "tractionRank": 112,
+      "tractionScore": 47,
+      "tractionReason": "$57K in freight booked in three weeks, own revenue undisclosed"
     },
     {
       "rank": 108,
@@ -4580,9 +4580,9 @@
         "EXIT": "A strategic sale to an insurance analytics platform is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 76,
-      "tractionScore": 57,
-      "tractionReason": "Signed largest insurance customer to date, deal value undisclosed"
+      "tractionRank": 86,
+      "tractionScore": 53,
+      "tractionReason": "Signed an insurance customer, with AXA and Die Mobiliar listed"
     },
     {
       "rank": 109,
@@ -4621,9 +4621,9 @@
         "EXIT": "A strategic sale to a senior-care software platform is Ascenix’s strongest route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 28,
-      "tractionScore": 68,
-      "tractionReason": "55 live facilities, monthly billing model, Responsive Health deployment"
+      "tractionRank": 26,
+      "tractionScore": 66,
+      "tractionReason": "55 live facilities and groupwide deployment at Responsive Health Management"
     },
     {
       "rank": 110,
@@ -4663,9 +4663,9 @@
         "EXIT": "The strongest route is a strategic acquisition by a dealership service software provider."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 15,
-      "tractionScore": 74,
-      "tractionReason": "Nearly seven figures committed ARR, 80+ dealership locations"
+      "tractionRank": 16,
+      "tractionScore": 73,
+      "tractionReason": "Nearly $1M contracted ARR in four months, six dealer groups"
     },
     {
       "rank": 111,
@@ -4706,9 +4706,9 @@
         "EXIT": "The strongest supported route is a strategic sale to a developer platform that wants to coordinate coding agents across tools."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 178,
-      "tractionScore": 33,
-      "tractionReason": "CTO reports onboarding, open-source repository has 57 stars"
+      "tractionRank": 164,
+      "tractionScore": 37,
+      "tractionReason": "CTO reported onboarding and core repository had 57 stars"
     },
     {
       "rank": 112,
@@ -4749,9 +4749,9 @@
         "EXIT": "A strategic acquisition by Kalshi is the strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 84,
-      "tractionScore": 55,
-      "tractionReason": "1,000+ active traders, $1M+ weekly trading volume"
+      "tractionRank": 64,
+      "tractionScore": 57,
+      "tractionReason": "1,000+ active traders and $1M+ weekly trading volume"
     },
     {
       "rank": 113,
@@ -4791,9 +4791,9 @@
         "EXIT": "A strategic sale to an EDA incumbent is Archgen’s strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 103,
+      "tractionRank": 87,
       "tractionScore": 53,
-      "tractionReason": "Signed pilots, GlobalFoundries development, payment terms undisclosed"
+      "tractionReason": "Signed pilots and development with GlobalFoundries"
     },
     {
       "rank": 114,
@@ -4831,9 +4831,9 @@
         "EXIT": "Clean’s strongest potential exit is a strategic acquisition by a sales intelligence platform such as Apollo or 6sense."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 11,
-      "tractionScore": 77,
-      "tractionReason": "Sales product reported over $200K ARR in October"
+      "tractionRank": 13,
+      "tractionScore": 74,
+      "tractionReason": "$240K founder-reported ARR for the sales intelligence product"
     },
     {
       "rank": 115,
@@ -4876,8 +4876,8 @@
       },
       "memoDate": "2026-11-18",
       "tractionRank": 21,
-      "tractionScore": 72,
-      "tractionReason": "Reported 4× monthly revenue growth, $1.4M pending compliance"
+      "tractionScore": 69,
+      "tractionReason": "Reported 4× monthly revenue growth, with $1.4M in deals pending compliance"
     },
     {
       "rank": 116,
@@ -4919,9 +4919,9 @@
         "EXIT": "A strategic acquisition by an agency management software vendor is Covera’s strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 72,
+      "tractionRank": 62,
       "tractionScore": 57,
-      "tractionReason": "90+ brokers live in three months, 50+ independent agencies"
+      "tractionReason": "90+ brokers live in three months and two named agency testimonials"
     },
     {
       "rank": 117,
@@ -4963,9 +4963,9 @@
         "EXIT": "Ryhla’s strongest exit route is a sale to a utility software vendor seeking to add developer-side feeder screening and application management."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 135,
-      "tractionScore": 48,
-      "tractionReason": "Live Midwest solar deployment, coverage across 11 utility territories"
+      "tractionRank": 116,
+      "tractionScore": 46,
+      "tractionReason": "Live Midwest solar developer deployment and reported avoided fees"
     },
     {
       "rank": 118,
@@ -5007,9 +5007,9 @@
         "EXIT": "The strongest route is a strategic sale to an electrical-equipment integrator."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 207,
-      "tractionScore": 16,
-      "tractionReason": "Seven-week transformer quote advertised, orders undisclosed"
+      "tractionRank": 216,
+      "tractionScore": 17,
+      "tractionReason": "Transformer quoting available, with customer orders undisclosed"
     },
     {
       "rank": 119,
@@ -5051,9 +5051,9 @@
         "EXIT": "A strategic acquisition is Elithia’s strongest supported path to liquidity."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 25,
-      "tractionScore": 70,
-      "tractionReason": "Two agencies under contract, 70+ physician experts using live cases"
+      "tractionRank": 23,
+      "tractionScore": 68,
+      "tractionReason": "Two agencies under contract and 70+ physicians using live cases"
     },
     {
       "rank": 120,
@@ -5093,9 +5093,9 @@
         "EXIT": "A strategic acquisition by Cloudflare is the strongest conditional route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 172,
-      "tractionScore": 38,
-      "tractionReason": "906 stars for EveryApp platform, managed-service sales undisclosed"
+      "tractionRank": 169,
+      "tractionScore": 36,
+      "tractionReason": "906 platform repository stars, hosted customer count undisclosed"
     },
     {
       "rank": 121,
@@ -5136,56 +5136,12 @@
         "EXIT": "A strategic sale to an inference platform is OpenLake’s strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 62,
-      "tractionScore": 59,
-      "tractionReason": "100B+ tokens served daily across offerings, production training testimonial"
+      "tractionRank": 57,
+      "tractionScore": 58,
+      "tractionReason": "100B+ daily platform tokens and one reported customer post-training deployment"
     },
     {
       "rank": 122,
-      "name": "Risklytics",
-      "slug": "risklytics",
-      "scores": {
-        "AGI": 44,
-        "HG": 37,
-        "EXIT": 39
-      },
-      "scoreMaxima": {
-        "AGI": 150,
-        "HG": 100,
-        "EXIT": 100
-      },
-      "tiers": {
-        "AGI": "Pass",
-        "HG": "Pass",
-        "EXIT": "Pass"
-      },
-      "avg": 35.11,
-      "revenue": null,
-      "hasSlide": false,
-      "teamSize": 2,
-      "ycPartner": "Ankit Gupta",
-      "oneLiner": "AI-Native Insurance for Frontier Tech",
-      "industry": "Fintech / Fintech -> Insurance",
-      "location": "San Francisco, CA, USA",
-      "tags": [
-        "Hardware",
-        "Machine Learning",
-        "B2B",
-        "Insurance",
-        "AI"
-      ],
-      "scoreTips": {
-        "AGI": "Risklytics has a plausible building-block path through liability coverage for customer deployments of robotics and autonomy systems.",
-        "HG": "Even assuming strong product-market fit with U.S.",
-        "EXIT": "The strongest route is a strategic sale to a commercial insurance broker seeking a renewable book of robotics and autonomy clients."
-      },
-      "memoDate": "2026-11-18",
-      "tractionRank": 48,
-      "tractionScore": 61,
-      "tractionReason": "Placed coverage for three previously denied businesses in one week"
-    },
-    {
-      "rank": 123,
       "name": "twentyfour26",
       "slug": "twentyfour26",
       "scores": {
@@ -5224,12 +5180,12 @@
         "EXIT": "A strategic acquisition is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 88,
-      "tractionScore": 55,
-      "tractionReason": "Producing parts for Bay Area hardware companies under per-job pricing"
+      "tractionRank": 124,
+      "tractionScore": 44,
+      "tractionReason": "Produced CNC parts for Bay Area hardware companies"
     },
     {
-      "rank": 124,
+      "rank": 123,
       "name": "Forward",
       "slug": "useforward",
       "scores": {
@@ -5266,12 +5222,12 @@
         "EXIT": "Forward’s strongest route is a strategic sale to a private-credit marketplace such as GetLiquid."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 12,
-      "tractionScore": 76,
-      "tractionReason": "$180K reported annualized revenue, 100 funds signed fee agreements"
+      "tractionRank": 14,
+      "tractionScore": 74,
+      "tractionReason": "$180K reported annualized revenue and 100 signed fund fee agreements"
     },
     {
-      "rank": 125,
+      "rank": 124,
       "name": "CONUS",
       "slug": "conus",
       "scores": {
@@ -5307,12 +5263,12 @@
         "EXIT": "The strongest supported route is a strategic acquisition by a hospital workflow vendor."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 67,
-      "tractionScore": 58,
-      "tractionReason": "28 live hospitals, 53 onboarding, free core access"
+      "tractionRank": 70,
+      "tractionScore": 55,
+      "tractionReason": "28 hospitals live and 53 onboarding, with free core access"
     },
     {
-      "rank": 126,
+      "rank": 125,
       "name": "Hundred",
       "slug": "hundred",
       "scores": {
@@ -5351,12 +5307,12 @@
         "EXIT": "A strategic acquisition by an industrial automation vendor is Hundred’s strongest supported exit route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 209,
-      "tractionScore": 15,
-      "tractionReason": "November product launch, customer pilots undisclosed"
+      "tractionRank": 205,
+      "tractionScore": 20,
+      "tractionReason": "Inspection product launched, with customer deployments undisclosed"
     },
     {
-      "rank": 127,
+      "rank": 126,
       "name": "Decent",
       "slug": "decent-com",
       "scores": {
@@ -5396,11 +5352,11 @@
       },
       "memoDate": "2026-11-17",
       "tractionRank": 29,
-      "tractionScore": 67,
-      "tractionReason": "67 companies working with carrier-commission brokerage, named plan placements"
+      "tractionScore": 65,
+      "tractionReason": "67 companies working with its carrier-paid brokerage"
     },
     {
-      "rank": 128,
+      "rank": 127,
       "name": "Kiwi",
       "slug": "kiwi",
       "scores": {
@@ -5437,11 +5393,11 @@
       },
       "memoDate": "2026-11-17",
       "tractionRank": 186,
-      "tractionScore": 25,
-      "tractionReason": "100+ customer discovery conversations, paid pilots undisclosed"
+      "tractionScore": 31,
+      "tractionReason": "100+ companies consulted, with pilot or customer uptake undisclosed"
     },
     {
-      "rank": 129,
+      "rank": 128,
       "name": "Armorer Labs",
       "slug": "armorer-labs",
       "scores": {
@@ -5479,12 +5435,12 @@
         "EXIT": "Strategic acquisition is the strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 149,
-      "tractionScore": 45,
-      "tractionReason": "Just Eat Takeaway testimonial, SnapLogic collaboration discussions"
+      "tractionRank": 139,
+      "tractionScore": 39,
+      "tractionReason": "One named Just Eat Takeaway testimonial, payment undisclosed"
     },
     {
-      "rank": 130,
+      "rank": 129,
       "name": "Aucert",
       "slug": "aucert",
       "scores": {
@@ -5523,12 +5479,12 @@
         "EXIT": "A strategic sale to a mobile QA vendor such as QA Wolf or Momentic is Aucert’s strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 197,
-      "tractionScore": 20,
-      "tractionReason": "Private beta, customer and usage counts undisclosed"
+      "tractionRank": 191,
+      "tractionScore": 29,
+      "tractionReason": "Private beta and free first scan, with customer count undisclosed"
     },
     {
-      "rank": 131,
+      "rank": 130,
       "name": "Epsilab",
       "slug": "epsilab-com",
       "scores": {
@@ -5567,12 +5523,12 @@
         "EXIT": "A strategic acquisition is Epsilab’s strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 130,
-      "tractionScore": 48,
-      "tractionReason": "Reports direct work with unnamed frontier AI labs"
+      "tractionRank": 150,
+      "tractionScore": 38,
+      "tractionReason": "Reported frontier lab engagements, with scope and terms undisclosed"
     },
     {
-      "rank": 132,
+      "rank": 131,
       "name": "Shepherd Robotics",
       "slug": "shepherd-robotics",
       "scores": {
@@ -5611,12 +5567,12 @@
         "EXIT": "Strategic acquisition is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 229,
-      "tractionScore": 11,
-      "tractionReason": "Company bench tests, customer deployments undisclosed"
+      "tractionRank": 225,
+      "tractionScore": 14,
+      "tractionReason": "Shepherd-0 bench tests, with customer deployments undisclosed"
     },
     {
-      "rank": 133,
+      "rank": 132,
       "name": "Blinka",
       "slug": "blinka",
       "scores": {
@@ -5652,12 +5608,12 @@
         "EXIT": "A strategic acquisition by a business banking platform is Blinka’s strongest route to holder liquidity."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 59,
-      "tractionScore": 59,
-      "tractionReason": "400+ businesses onboarded in two months, $18M+ payments processed"
+      "tractionRank": 55,
+      "tractionScore": 58,
+      "tractionReason": "400+ onboarded businesses and $18M+ in payment volume"
     },
     {
-      "rank": 134,
+      "rank": 133,
       "name": "Faraday",
       "slug": "faraday",
       "scores": {
@@ -5696,12 +5652,12 @@
         "EXIT": "Faraday’s strongest exit route is a strategic acquisition by an industrial software vendor."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 157,
-      "tractionScore": 44,
-      "tractionReason": "One unnamed customer deployment reported"
+      "tractionRank": 132,
+      "tractionScore": 40,
+      "tractionReason": "One founder-reported industrial customer deployment"
     },
     {
-      "rank": 135,
+      "rank": 134,
       "name": "DeepMark",
       "slug": "deepmark",
       "scores": {
@@ -5737,12 +5693,12 @@
         "EXIT": "DeepMark’s strongest exit route is a strategic sale to a contact-center security vendor such as Pindrop."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 71,
-      "tractionScore": 58,
-      "tractionReason": "First platform license in production, Confident Security deployment testimonial"
+      "tractionRank": 37,
+      "tractionScore": 63,
+      "tractionReason": "First commercial voice platform license in production, plus two deployment testimonials"
     },
     {
-      "rank": 136,
+      "rank": 135,
       "name": "Dualizer",
       "slug": "dualizer",
       "scores": {
@@ -5781,12 +5737,12 @@
         "EXIT": "A strategic acquisition by an industrial simulation vendor is Dualizer’s strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 107,
-      "tractionScore": 52,
-      "tractionReason": "Several active industry pilots, payment terms undisclosed"
+      "tractionRank": 100,
+      "tractionScore": 49,
+      "tractionReason": "Several active industrial pilots, with payment terms undisclosed"
     },
     {
-      "rank": 137,
+      "rank": 136,
       "name": "Index Law",
       "slug": "index-law",
       "scores": {
@@ -5823,12 +5779,12 @@
         "EXIT": "The strongest route is a strategic sale to a legal-workflow platform."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 120,
-      "tractionScore": 50,
-      "tractionReason": "Reports serving startups and enterprises, public preview free"
+      "tractionRank": 133,
+      "tractionScore": 39,
+      "tractionReason": "Free research preview and reported customer contract turnaround"
     },
     {
-      "rank": 138,
+      "rank": 137,
       "name": "Plek AI",
       "slug": "plek-ai",
       "scores": {
@@ -5864,12 +5820,12 @@
         "EXIT": "Plek’s strongest exit route is a sale to a sponsor-backed workforce software platform."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 98,
-      "tractionScore": 54,
-      "tractionReason": "Four completed pilots, deployment at a $2B private-equity fund"
+      "tractionRank": 96,
+      "tractionScore": 50,
+      "tractionReason": "Four completed pilots and deployment at a $2B private equity fund"
     },
     {
-      "rank": 139,
+      "rank": 138,
       "name": "Hemlock",
       "slug": "hemlock",
       "scores": {
@@ -5906,12 +5862,12 @@
         "EXIT": "Hemlock’s strongest supported exit route is a strategic acquisition by a robotics model developer that needs force and contact data."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 216,
-      "tractionScore": 14,
-      "tractionReason": "Internal robot performance tests, customer adoption undisclosed"
+      "tractionRank": 226,
+      "tractionScore": 13,
+      "tractionReason": "Internal robotics demonstrations, with data buyers undisclosed"
     },
     {
-      "rank": 140,
+      "rank": 139,
       "name": "Mantle Machines",
       "slug": "mantle-machines",
       "scores": {
@@ -5949,12 +5905,12 @@
         "EXIT": "The strongest route is a strategic sale to an industrial equipment maker."
       },
       "memoDate": "2026-11-20",
-      "tractionRank": 50,
-      "tractionScore": 61,
-      "tractionReason": "Multiple live customers, 250+ field technicians, per-machine billing model"
+      "tractionRank": 47,
+      "tractionScore": 60,
+      "tractionReason": "Multiple live customers on a flat monthly per-machine pricing model"
     },
     {
-      "rank": 141,
+      "rank": 140,
       "name": "Runtime",
       "slug": "runtime-si",
       "scores": {
@@ -5991,12 +5947,12 @@
         "EXIT": "The strongest supported route is a strategic acquisition by a robot manufacturer or industrial automation integrator."
       },
       "memoDate": "2026-11-30",
-      "tractionRank": 221,
-      "tractionScore": 13,
-      "tractionReason": "Company-run robotics test, customer deployments undisclosed"
+      "tractionRank": 224,
+      "tractionScore": 14,
+      "tractionReason": "Company-run Viper0 demonstration, with customer deployments undisclosed"
     },
     {
-      "rank": 142,
+      "rank": 141,
       "name": "Telamont",
       "slug": "telamont",
       "scores": {
@@ -6034,12 +5990,12 @@
         "EXIT": "A strategic acquisition by a construction software platform is Telamont’s strongest exit route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 87,
-      "tractionScore": 55,
-      "tractionReason": "Monitored $2B+ in construction projects, named contractor logos"
+      "tractionRank": 76,
+      "tractionScore": 54,
+      "tractionReason": "$2B+ in construction projects monitored and multiple named organizations listed"
     },
     {
-      "rank": 143,
+      "rank": 142,
       "name": "Micora",
       "slug": "micora",
       "scores": {
@@ -6076,12 +6032,12 @@
         "EXIT": "Micora’s strongest exit route is a strategic acquisition by an energy developer or microgrid integrator."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 97,
-      "tractionScore": 54,
-      "tractionReason": "Pacific island and manufacturing-site deployments underway"
+      "tractionRank": 104,
+      "tractionScore": 49,
+      "tractionReason": "Initial microgrid deployments underway at island and manufacturing sites"
     },
     {
-      "rank": 144,
+      "rank": 143,
       "name": "Verno",
       "slug": "verno",
       "scores": {
@@ -6119,12 +6075,12 @@
         "EXIT": "The strongest supported route is a strategic acquisition by an industrial design software vendor such as Autodesk."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 134,
-      "tractionScore": 48,
-      "tractionReason": "Active pilot and live customer sites reported"
+      "tractionRank": 115,
+      "tractionScore": 46,
+      "tractionReason": "Active industrial pilot and reported live customer sites"
     },
     {
-      "rank": 145,
+      "rank": 144,
       "name": "Spine",
       "slug": "spine",
       "scores": {
@@ -6161,12 +6117,12 @@
         "EXIT": "Spine’s strongest exit route is a strategic sale to a benefits broker seeking a recurring commission book and a channel into early-stage employers."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 18,
-      "tractionScore": 73,
-      "tractionReason": "Commission revenue grew 4.4× in six months, 30+ startups"
+      "tractionRank": 17,
+      "tractionScore": 72,
+      "tractionReason": "Commission revenue grew 4.4× over six months, with 30+ startups using Spine"
     },
     {
-      "rank": 146,
+      "rank": 145,
       "name": "Asakana",
       "slug": "asakana",
       "scores": {
@@ -6202,12 +6158,12 @@
         "EXIT": "A strategic sale to an ERP vendor or distributor-software platform is Asakana’s strongest liquidity route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 111,
-      "tractionScore": 52,
-      "tractionReason": "Live with U.S. seafood distributors, transaction commission terms"
+      "tractionRank": 118,
+      "tractionScore": 45,
+      "tractionReason": "Live deployments at US seafood distributors, with payment undisclosed"
     },
     {
-      "rank": 147,
+      "rank": 146,
       "name": "GodHands",
       "slug": "godhands",
       "scores": {
@@ -6246,12 +6202,12 @@
         "EXIT": "A strategic acquisition is the strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 140,
-      "tractionScore": 47,
-      "tractionReason": "Current-product testimonials for support escalation and financial close"
+      "tractionRank": 148,
+      "tractionScore": 38,
+      "tractionReason": "Two anonymized customer testimonials for the current workflow product"
     },
     {
-      "rank": 148,
+      "rank": 147,
       "name": "Lark",
       "slug": "lark-2",
       "scores": {
@@ -6288,12 +6244,12 @@
         "EXIT": "The strongest route is a strategic acquisition by a distributor ERP vendor."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 124,
-      "tractionScore": 49,
-      "tractionReason": "Live distributor use at Interline Hardware, revenue undisclosed"
+      "tractionRank": 106,
+      "tractionScore": 48,
+      "tractionReason": "Interline Hardware deployment covering inventory workflows across 60,000+ items"
     },
     {
-      "rank": 149,
+      "rank": 148,
       "name": "FlashDrive",
       "slug": "flashdrive",
       "scores": {
@@ -6332,12 +6288,12 @@
         "EXIT": "A strategic acquisition by Dropbox is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 192,
-      "tractionScore": 22,
-      "tractionReason": "Free early access launched, current-product user count undisclosed"
+      "tractionRank": 187,
+      "tractionScore": 30,
+      "tractionReason": "Free early access and about 1,500 X followers, adoption undisclosed"
     },
     {
-      "rank": 150,
+      "rank": 149,
       "name": "Trepo",
       "slug": "trepo",
       "scores": {
@@ -6376,12 +6332,12 @@
         "EXIT": "Trepo’s strongest exit route is a strategic acquisition by a grocery retailer."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 160,
-      "tractionScore": 44,
-      "tractionReason": "Grocery-partner pilots, household beta, 59 U.S. app ratings"
+      "tractionRank": 107,
+      "tractionScore": 48,
+      "tractionReason": "San Francisco household beta, grocery-partner pilots, and 59 iOS ratings"
     },
     {
-      "rank": 151,
+      "rank": 150,
       "name": "Volaren",
       "slug": "volaren",
       "scores": {
@@ -6420,11 +6376,11 @@
       },
       "memoDate": "2026-11-17",
       "tractionRank": 171,
-      "tractionScore": 39,
-      "tractionReason": "Claims 950+ funds and traders, activity and payment undisclosed"
+      "tractionScore": 35,
+      "tractionReason": "950+ funds and traders claimed in signup copy, activity unspecified"
     },
     {
-      "rank": 152,
+      "rank": 151,
       "name": "Frontrunner",
       "slug": "frontrunner",
       "scores": {
@@ -6461,12 +6417,12 @@
         "EXIT": "A strategic sale to a revenue software platform is Frontrunner’s strongest liquidity route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 105,
-      "tractionScore": 53,
-      "tractionReason": "Three named testimonials, Foresight booked seven meetings in 48 hours"
+      "tractionRank": 114,
+      "tractionScore": 46,
+      "tractionReason": "Three named testimonials, including seven meetings booked for Foresight Health"
     },
     {
-      "rank": 153,
+      "rank": 152,
       "name": "Neomatter",
       "slug": "neomatter",
       "scores": {
@@ -6503,12 +6459,12 @@
         "EXIT": "The strongest route is a strategic sale to a legal software platform such as Legora."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 133,
-      "tractionScore": 48,
-      "tractionReason": "73% weekly user growth reported, base and revenue undisclosed"
+      "tractionRank": 147,
+      "tractionScore": 39,
+      "tractionReason": "One early customer example and 73% weekly user growth from undisclosed baseline"
     },
     {
-      "rank": 154,
+      "rank": 153,
       "name": "Outworld Labs",
       "slug": "outworld-labs",
       "scores": {
@@ -6543,12 +6499,12 @@
         "EXIT": "A strategic acquisition by a robotics simulation platform is the strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 220,
-      "tractionScore": 13,
-      "tractionReason": "Horizon demo released, external adoption undisclosed"
+      "tractionRank": 202,
+      "tractionScore": 22,
+      "tractionReason": "Horizon demo launched, with 24 X followers and adoption undisclosed"
     },
     {
-      "rank": 155,
+      "rank": 154,
       "name": "HillStar",
       "slug": "hillstar",
       "scores": {
@@ -6585,12 +6541,12 @@
         "EXIT": "HillStar’s strongest exit route is a strategic sale to an energy procurement platform or utility advisory firm."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 104,
-      "tractionScore": 53,
-      "tractionReason": "Multiple utility sourcing case studies, payment terms undisclosed"
+      "tractionRank": 113,
+      "tractionScore": 47,
+      "tractionReason": "Multiple utility case studies, including a completed 22-bid evaluation"
     },
     {
-      "rank": 156,
+      "rank": 155,
       "name": "Odin Robotics",
       "slug": "odin-robotics",
       "scores": {
@@ -6629,12 +6585,12 @@
         "EXIT": "A strategic acquisition by an industrial automation provider is Odin’s strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 167,
-      "tractionScore": 41,
-      "tractionReason": "Reports on-site factory work, pilot payments undisclosed"
+      "tractionRank": 154,
+      "tractionScore": 38,
+      "tractionReason": "Founder reports on-site factory work with manufacturing teams"
     },
     {
-      "rank": 157,
+      "rank": 156,
       "name": "Rhem Labs",
       "slug": "rhem-labs",
       "scores": {
@@ -6671,12 +6627,12 @@
         "EXIT": "A strategic acquisition by an established home-care technology provider is the strongest route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 168,
-      "tractionScore": 41,
-      "tractionReason": "One named user testimonial, preorder count undisclosed"
+      "tractionRank": 159,
+      "tractionScore": 37,
+      "tractionReason": "One user testimonial and open preorders, with order count undisclosed"
     },
     {
-      "rank": 158,
+      "rank": 157,
       "name": "Rodeo Robotics",
       "slug": "rodeo-robotics",
       "scores": {
@@ -6714,12 +6670,12 @@
         "EXIT": "Rodeo’s strongest exit path is a strategic sale to a vehicle inspection or shop-equipment vendor."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 181,
-      "tractionScore": 31,
-      "tractionReason": "Customer deployments targeted for January 2027"
+      "tractionRank": 211,
+      "tractionScore": 19,
+      "tractionReason": "Initial customer deployments planned for January 2027"
     },
     {
-      "rank": 159,
+      "rank": 158,
       "name": "Shire Intelligence",
       "slug": "shire-intelligence",
       "scores": {
@@ -6755,12 +6711,12 @@
         "EXIT": "A strategic acquisition by a restaurant POS or seating platform is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 79,
-      "tractionScore": 56,
+      "tractionRank": 78,
+      "tractionScore": 54,
       "tractionReason": "13 live restaurants and a named Mathews Restaurant testimonial"
     },
     {
-      "rank": 160,
+      "rank": 159,
       "name": "ClaimKit",
       "slug": "claimkit",
       "scores": {
@@ -6797,12 +6753,12 @@
         "EXIT": "A strategic sale to a tax advisory firm or compliance platform is ClaimKit’s strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 19,
-      "tractionScore": 73,
-      "tractionReason": "80+ tax clients across three countries within seven months"
+      "tractionRank": 25,
+      "tractionScore": 67,
+      "tractionReason": "80+ clients across three countries within seven months"
     },
     {
-      "rank": 161,
+      "rank": 160,
       "name": "Vexo",
       "slug": "vexo",
       "scores": {
@@ -6841,12 +6797,12 @@
         "EXIT": "A strategic acquisition by an AI assistant platform is Vexo’s strongest exit path."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 153,
-      "tractionScore": 45,
-      "tractionReason": "Band prototypes distributed to preorder customers, quantities undisclosed"
+      "tractionRank": 136,
+      "tractionScore": 39,
+      "tractionReason": "Band prototypes reached preorder customers, with quantity undisclosed"
     },
     {
-      "rank": 162,
+      "rank": 161,
       "name": "Open Actuation",
       "slug": "open-actuation",
       "scores": {
@@ -6885,12 +6841,12 @@
         "EXIT": "The strongest liquidity route is a strategic acquisition by an established motor or propulsion supplier."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 54,
-      "tractionScore": 60,
-      "tractionReason": "Fulfilling volume orders for one drone OEM"
+      "tractionRank": 42,
+      "tractionScore": 62,
+      "tractionReason": "Fulfilling volume orders for an unnamed OEM"
     },
     {
-      "rank": 163,
+      "rank": 162,
       "name": "Primordiant",
       "slug": "primordiant",
       "scores": {
@@ -6929,12 +6885,12 @@
         "EXIT": "A strategic acquisition by a lab instrument or automation vendor is Primordiant’s strongest plausible liquidity route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 147,
-      "tractionScore": 46,
-      "tractionReason": "Two unnamed client engagements, beta software billing disabled"
+      "tractionRank": 130,
+      "tractionScore": 42,
+      "tractionReason": "Two client engagements, with beta billing disabled"
     },
     {
-      "rank": 164,
+      "rank": 163,
       "name": "HyperBench",
       "slug": "hyperbench",
       "scores": {
@@ -6971,12 +6927,12 @@
         "EXIT": "A strategic acquisition by a hardware-test platform is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 198,
-      "tractionScore": 20,
-      "tractionReason": "Private beta announced, participant count undisclosed"
+      "tractionRank": 192,
+      "tractionScore": 29,
+      "tractionReason": "Private beta announced, with participant count undisclosed"
     },
     {
-      "rank": 165,
+      "rank": 164,
       "name": "Redoubt Insurance",
       "slug": "redoubt-insurance",
       "scores": {
@@ -7012,12 +6968,12 @@
         "EXIT": "The strongest route is a sale to an established transportation brokerage."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 27,
-      "tractionScore": 68,
-      "tractionReason": "19 accounts, $37,600 in expected annual net commissions"
+      "tractionRank": 28,
+      "tractionScore": 65,
+      "tractionReason": "19 customer accounts and $37,600 in expected annual net commissions"
     },
     {
-      "rank": 166,
+      "rank": 165,
       "name": "Archangel Health",
       "slug": "archangel-health",
       "scores": {
@@ -7052,12 +7008,12 @@
         "EXIT": "A strategic acquisition by a medical AI developer is Archangel Health’s strongest exit route as of Fall 2026."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 129,
-      "tractionScore": 48,
-      "tractionReason": "Reports current product used by frontier labs and medical developers"
+      "tractionRank": 153,
+      "tractionScore": 38,
+      "tractionReason": "Reported use by frontier labs, with names and counts undisclosed"
     },
     {
-      "rank": 167,
+      "rank": 166,
       "name": "Acyclic Labs",
       "slug": "acyclic",
       "scores": {
@@ -7096,12 +7052,12 @@
         "EXIT": "A strategic sale to an agent infrastructure platform such as Daytona is the strongest conditional route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 164,
-      "tractionScore": 43,
-      "tractionReason": "Managed teams onboarding without fees, company revenue attribution unspecified"
+      "tractionRank": 160,
+      "tractionScore": 37,
+      "tractionReason": "Managed team onboarding and reported document-processing use"
     },
     {
-      "rank": 168,
+      "rank": 167,
       "name": "ChampionEffect Inc.",
       "slug": "championeffect-inc",
       "scores": {
@@ -7138,12 +7094,12 @@
         "EXIT": "The strongest supported route is a strategic acquisition by a digital-adoption vendor such as SAP."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 224,
-      "tractionScore": 12,
-      "tractionReason": "Public launch, employee or employer adoption undisclosed"
+      "tractionRank": 237,
+      "tractionScore": 2,
+      "tractionReason": "Launch coverage only, with product adoption and revenue undisclosed"
     },
     {
-      "rank": 169,
+      "rank": 168,
       "name": "Halmos Labs",
       "slug": "halmos-labs",
       "scores": {
@@ -7182,12 +7138,12 @@
         "EXIT": "A strategic acquisition of Physical Validation by an R&D procurement platform is the strongest path to holder liquidity."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 184,
-      "tractionScore": 29,
-      "tractionReason": "Halmos Bio collaboration reported, customer deployments undisclosed"
+      "tractionRank": 180,
+      "tractionScore": 33,
+      "tractionReason": "Reported Halmos Bio collaboration with simulation results, payment undisclosed"
     },
     {
-      "rank": 170,
+      "rank": 169,
       "name": "Ignition Benefits",
       "slug": "ignition-benefits",
       "scores": {
@@ -7224,12 +7180,12 @@
         "EXIT": "A strategic sale to an established benefits broker is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 47,
-      "tractionScore": 61,
-      "tractionReason": "Five named brokerage customers, carrier-paid commission model"
+      "tractionRank": 51,
+      "tractionScore": 59,
+      "tractionReason": "Five named employers report using the carrier-paid brokerage"
     },
     {
-      "rank": 171,
+      "rank": 170,
       "name": "Synara",
       "slug": "synara",
       "scores": {
@@ -7267,12 +7223,12 @@
         "EXIT": "Strategic acquisition by a wholesale monitoring provider is Synara’s strongest path to liquidity."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 212,
-      "tractionScore": 15,
-      "tractionReason": "October monitoring launch, customer deployments undisclosed"
+      "tractionRank": 209,
+      "tractionScore": 19,
+      "tractionReason": "Monitoring service publicly launched, with customer usage undisclosed"
     },
     {
-      "rank": 172,
+      "rank": 171,
       "name": "Foreshadow Industries",
       "slug": "foreshadow-industries",
       "scores": {
@@ -7310,12 +7266,12 @@
         "EXIT": "A strategic acquisition is Foreshadow’s strongest supported route."
       },
       "memoDate": "2026-11-19",
-      "tractionRank": 132,
-      "tractionScore": 48,
-      "tractionReason": "Three vessel integrations and repeated demonstrations, revenue undisclosed"
+      "tractionRank": 93,
+      "tractionScore": 51,
+      "tractionReason": "Three vessel integrations and repeated overnight demonstrations"
     },
     {
-      "rank": 173,
+      "rank": 172,
       "name": "ORO AI",
       "slug": "oro-ai",
       "scores": {
@@ -7352,12 +7308,12 @@
         "EXIT": "The strongest exit path is a strategic acquisition by an agent-training platform such as Prime Intellect."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 176,
-      "tractionScore": 34,
-      "tractionReason": "670 benchmark dataset downloads, GetASAP helped calibrate simulation"
+      "tractionRank": 172,
+      "tractionScore": 35,
+      "tractionReason": "670 monthly benchmark dataset downloads and one named calibration partner"
     },
     {
-      "rank": 174,
+      "rank": 173,
       "name": "Vouch",
       "slug": "vouchwealth",
       "scores": {
@@ -7394,12 +7350,12 @@
         "EXIT": "A strategic acquisition by an Indian wealth platform is Vouch’s strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 174,
-      "tractionScore": 36,
-      "tractionReason": "27+ fund houses empanelled, investor adoption undisclosed"
+      "tractionRank": 177,
+      "tractionScore": 34,
+      "tractionReason": "27+ fund houses empanelled, client adoption undisclosed"
     },
     {
-      "rank": 175,
+      "rank": 174,
       "name": "Sinter",
       "slug": "sinter-systems",
       "scores": {
@@ -7436,12 +7392,12 @@
         "EXIT": "The strongest route is a strategic sale to a manufacturing platform such as Fictiv or Xometry."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 49,
-      "tractionScore": 61,
-      "tractionReason": "Produced over 500 kg with customers in its first month"
+      "tractionRank": 85,
+      "tractionScore": 53,
+      "tractionReason": "Produced 500+ kilograms of parts with customers in one month"
     },
     {
-      "rank": 176,
+      "rank": 175,
       "name": "Lyon",
       "slug": "lyon",
       "scores": {
@@ -7479,12 +7435,12 @@
         "EXIT": "The strongest route is a strategic acquisition by a financial decisioning platform."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 138,
-      "tractionScore": 47,
-      "tractionReason": "Fintech benchmark using customer data, separate insurer engagement reported"
+      "tractionRank": 142,
+      "tractionScore": 39,
+      "tractionReason": "Reported an unnamed fintech benchmark and work with an insurer"
     },
     {
-      "rank": 177,
+      "rank": 176,
       "name": "Veeza AI",
       "slug": "veeza-ai",
       "scores": {
@@ -7521,12 +7477,12 @@
         "EXIT": "Veeza’s strongest exit route is a strategic sale to a visa processor such as Atlys or iVisa."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 13,
-      "tractionScore": 75,
-      "tractionReason": "Five-figure USD monthly cash revenue within 45 days"
+      "tractionRank": 10,
+      "tractionScore": 78,
+      "tractionReason": "Five-figure monthly cash revenue within 45 days and 10,000 signups"
     },
     {
-      "rank": 178,
+      "rank": 177,
       "name": "Fire Wallet",
       "slug": "fire-wallet",
       "scores": {
@@ -7564,12 +7520,12 @@
         "EXIT": "A strategic acquisition by a payments platform is Fire’s strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 137,
-      "tractionScore": 47,
-      "tractionReason": "Signed Trustboop LOI, first enterprise customer onboarding"
+      "tractionRank": 122,
+      "tractionScore": 45,
+      "tractionReason": "Signed Trustboop LOI and first enterprise customer onboarding"
     },
     {
-      "rank": 179,
+      "rank": 178,
       "name": "Versine",
       "slug": "versine",
       "scores": {
@@ -7608,12 +7564,12 @@
         "EXIT": "The strongest exit route is a strategic sale to a consumer payments platform."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 194,
-      "tractionScore": 21,
-      "tractionReason": "5+ Android downloads, payment activity undisclosed"
+      "tractionRank": 188,
+      "tractionScore": 30,
+      "tractionReason": "Five or more Android downloads after payments launch"
     },
     {
-      "rank": 180,
+      "rank": 179,
       "name": "Aviern",
       "slug": "aviern",
       "scores": {
@@ -7651,12 +7607,12 @@
         "EXIT": "Aviern’s strongest exit route is a strategic acquisition by a parcel carrier seeking to bring regional feeder capacity in-house."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 234,
-      "tractionScore": 8,
-      "tractionReason": "Cargo demonstrator flew 150+ autonomous miles, orders undisclosed"
+      "tractionRank": 214,
+      "tractionScore": 18,
+      "tractionReason": "Cargo demonstrator flew 150+ miles, with customer orders undisclosed"
     },
     {
-      "rank": 181,
+      "rank": 180,
       "name": "Degla Inc",
       "slug": "degla-inc",
       "scores": {
@@ -7694,12 +7650,12 @@
         "EXIT": "A strategic acquisition is Degla’s strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 218,
-      "tractionScore": 14,
-      "tractionReason": "Chula Vista field demo, customer orders undisclosed"
+      "tractionRank": 212,
+      "tractionScore": 18,
+      "tractionReason": "Field demonstration at Chula Vista, with customer deployments undisclosed"
     },
     {
-      "rank": 182,
+      "rank": 181,
       "name": "Talos",
       "slug": "talos-us",
       "scores": {
@@ -7738,12 +7694,12 @@
         "EXIT": "A strategic acquisition by a grid-equipment or monitoring vendor is Talos’s strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 96,
-      "tractionScore": 54,
-      "tractionReason": "Deployed sensors across 40+ assets, up from 25+"
+      "tractionRank": 97,
+      "tractionScore": 50,
+      "tractionReason": "Sensor deployments grew from 25+ to 40+ assets"
     },
     {
-      "rank": 183,
+      "rank": 182,
       "name": "Petrichor",
       "slug": "petrichor",
       "scores": {
@@ -7779,12 +7735,12 @@
         "EXIT": "The strongest route is a strategic sale to a frontier AI lab that needs recurring experimental data."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 211,
-      "tractionScore": 15,
-      "tractionReason": "Wet-lab service launched, customers and revenue undisclosed"
+      "tractionRank": 194,
+      "tractionScore": 28,
+      "tractionReason": "Wet-lab service launched, with no disclosed buyer or paid engagement"
     },
     {
-      "rank": 184,
+      "rank": 183,
       "name": "Evardi",
       "slug": "evardi",
       "scores": {
@@ -7821,12 +7777,12 @@
         "EXIT": "A strategic acquisition by an established distribution or outage-management software vendor is Evardi’s strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 109,
-      "tractionScore": 52,
-      "tractionReason": "Deployments at utilities serving 10M+ people, contracts undisclosed"
+      "tractionRank": 92,
+      "tractionScore": 51,
+      "tractionReason": "Reported deployments at utilities serving 10M+ electricity customers"
     },
     {
-      "rank": 185,
+      "rank": 184,
       "name": "Fleety",
       "slug": "fleety",
       "scores": {
@@ -7864,12 +7820,12 @@
         "EXIT": "A strategic sale to a field-service software platform is Fleety’s strongest exit route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 86,
-      "tractionScore": 55,
-      "tractionReason": "Albert Nahman deployment, Panther testimonial, reported zero churn"
+      "tractionRank": 77,
+      "tractionScore": 54,
+      "tractionReason": "Named plumbing deployments, including dispatch for 30+ Albert Nahman technicians"
     },
     {
-      "rank": 186,
+      "rank": 185,
       "name": "STASIS",
       "slug": "stasis",
       "scores": {
@@ -7907,12 +7863,12 @@
         "EXIT": "A strategic acquisition by an eyewear brand is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 199,
-      "tractionScore": 19,
-      "tractionReason": "$99 refundable reservations opened, order count undisclosed"
+      "tractionRank": 207,
+      "tractionScore": 20,
+      "tractionReason": "Reservations opened for future shipment, with deposits undisclosed"
     },
     {
-      "rank": 187,
+      "rank": 186,
       "name": "Routant",
       "slug": "routant",
       "scores": {
@@ -7949,12 +7905,12 @@
         "EXIT": "A strategic acquisition by a security platform is Routant’s strongest supported exit route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 208,
-      "tractionScore": 16,
-      "tractionReason": "Public launch, customer usage undisclosed"
+      "tractionRank": 203,
+      "tractionScore": 21,
+      "tractionReason": "Public launch drew nine votes, with deployments undisclosed"
     },
     {
-      "rank": 188,
+      "rank": 187,
       "name": "Adalat AI",
       "slug": "adalat-ai",
       "scores": {
@@ -7993,12 +7949,12 @@
         "EXIT": "A strategic acquisition is the strongest plausible route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 68,
-      "tractionScore": 58,
-      "tractionReason": "6,800+ courtrooms, 12 High Court partnerships, reviewed deployments pro bono"
+      "tractionRank": 61,
+      "tractionScore": 57,
+      "tractionReason": "6,800+ courtrooms and 12 High Court partnerships, reviewed deployments pro bono"
     },
     {
-      "rank": 189,
+      "rank": 188,
       "name": "horizontal.",
       "slug": "horizontal",
       "scores": {
@@ -8035,12 +7991,12 @@
         "EXIT": "The strongest route is a strategic sale to an enterprise or plant software vendor."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 145,
-      "tractionScore": 46,
-      "tractionReason": "Reports working with international manufacturers and testing in operating plants"
+      "tractionRank": 151,
+      "tractionScore": 38,
+      "tractionReason": "Reports testing at operating plants, with customer identities undisclosed"
     },
     {
-      "rank": 190,
+      "rank": 189,
       "name": "Praxis",
       "slug": "praxis",
       "scores": {
@@ -8077,12 +8033,12 @@
         "EXIT": "The strongest route is a strategic acquisition by a legal practice-management platform such as Clio or Filevine."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 125,
-      "tractionScore": 49,
-      "tractionReason": "Live at U.S. law firms, unnamed corporate-law partner testimonial"
+      "tractionRank": 119,
+      "tractionScore": 45,
+      "tractionReason": "Live at US law firms, with a partner testimonial"
     },
     {
-      "rank": 191,
+      "rank": 190,
       "name": "Streamline Systems",
       "slug": "streamline-systems",
       "scores": {
@@ -8119,12 +8075,12 @@
         "EXIT": "The strongest potential route is a strategic acquisition by a drone manufacturer."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 40,
-      "tractionScore": 63,
-      "tractionReason": "$80K+ contracted module revenue, deposits reserving $87K+ in modules"
+      "tractionRank": 44,
+      "tractionScore": 61,
+      "tractionReason": "$80K+ in contracted module revenue and deposits on module reservations"
     },
     {
-      "rank": 192,
+      "rank": 191,
       "name": "Capveon",
       "slug": "capveon",
       "scores": {
@@ -8159,12 +8115,12 @@
         "EXIT": "A strategic sale to a procurement intelligence platform is Capveon’s strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 188,
-      "tractionScore": 23,
-      "tractionReason": "Tender product covers 14 countries, paying customers reported for earlier offering"
+      "tractionRank": 196,
+      "tractionScore": 25,
+      "tractionReason": "Tender product covers 14 countries, with current customers undisclosed"
     },
     {
-      "rank": 193,
+      "rank": 192,
       "name": "ernd",
       "slug": "ernd",
       "scores": {
@@ -8200,12 +8156,12 @@
         "EXIT": "The strongest route is a strategic acquisition by a corporate-card platform seeking recurring AI spend and better supplier terms."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 53,
-      "tractionScore": 60,
-      "tractionReason": "Three named paid listings, eight partners signed in week one"
+      "tractionRank": 45,
+      "tractionScore": 61,
+      "tractionReason": "Three named providers pay for listings, with eight partners signed"
     },
     {
-      "rank": 194,
+      "rank": 193,
       "name": "Inflection Space Systems",
       "slug": "inflection-space-systems",
       "scores": {
@@ -8244,12 +8200,12 @@
         "EXIT": "The strongest route is a strategic acquisition by a constellation integrator that needs additional spacecraft production capacity."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 180,
-      "tractionScore": 32,
-      "tractionReason": "First launch booked for 2028, customer orders undisclosed"
+      "tractionRank": 217,
+      "tractionScore": 17,
+      "tractionReason": "First launch booked for 2028, with spacecraft customers undisclosed"
     },
     {
-      "rank": 195,
+      "rank": 194,
       "name": "OpEra",
       "slug": "opera",
       "scores": {
@@ -8288,12 +8244,12 @@
         "EXIT": "The strongest route is a strategic acquisition by an ERP, warehouse-management, or supply-chain planning vendor."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 148,
-      "tractionScore": 46,
-      "tractionReason": "Reported projects with a sugar producer and services marketplace"
+      "tractionRank": 145,
+      "tractionScore": 39,
+      "tractionReason": "Reported outcomes for an unnamed sugar producer and services marketplace"
     },
     {
-      "rank": 196,
+      "rank": 195,
       "name": "Raven",
       "slug": "ravenphone",
       "scores": {
@@ -8330,11 +8286,11 @@
       },
       "memoDate": "2026-11-17",
       "tractionRank": 143,
-      "tractionScore": 46,
-      "tractionReason": "1,000+ inbound contacts, first test handsets delivered"
+      "tractionScore": 39,
+      "tractionReason": "1,000+ inbound contacts and first test handsets delivered"
     },
     {
-      "rank": 197,
+      "rank": 196,
       "name": "Particularity",
       "slug": "particularity",
       "scores": {
@@ -8369,12 +8325,12 @@
         "EXIT": "The strongest route is a strategic acquisition by an investigation software vendor."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 215,
-      "tractionScore": 15,
-      "tractionReason": "October launch, regulator deployments undisclosed"
+      "tractionRank": 204,
+      "tractionScore": 21,
+      "tractionReason": "Six launch votes and no disclosed agency deployment"
     },
     {
-      "rank": 198,
+      "rank": 197,
       "name": "Melty",
       "slug": "melty-gg",
       "scores": {
@@ -8410,12 +8366,12 @@
         "EXIT": "Melty’s strongest exit route is a strategic acquisition of Gym by an AI lab or simulation platform that repeatedly builds game-based evaluations."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 74,
-      "tractionScore": 57,
-      "tractionReason": "170,000 Mashups players, custom Gym tasks for unnamed teams"
+      "tractionRank": 149,
+      "tractionScore": 38,
+      "tractionReason": "Building custom Gym training tasks with unnamed teams"
     },
     {
-      "rank": 199,
+      "rank": 198,
       "name": "Organizely",
       "slug": "organizely",
       "scores": {
@@ -8454,12 +8410,12 @@
         "EXIT": "A strategic sale to an adjacent manufacturing ERP vendor is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 108,
-      "tractionScore": 52,
-      "tractionReason": "Factory ERP deployed across six states, paying count undisclosed"
+      "tractionRank": 135,
+      "tractionScore": 39,
+      "tractionReason": "Factory ERP deployments reported across six states, paying count undisclosed"
     },
     {
-      "rank": 200,
+      "rank": 199,
       "name": "BioDelivera",
       "slug": "biodelivera",
       "scores": {
@@ -8498,12 +8454,12 @@
         "EXIT": "Strategic acquisition by a pharma company is BioDelivera’s strongest supported exit route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 237,
-      "tractionScore": 4,
-      "tractionReason": "Preclinical results reported, commercial partnerships and sales undisclosed"
+      "tractionRank": 236,
+      "tractionScore": 3,
+      "tractionReason": "Precommercial research, with customers and revenue undisclosed"
     },
     {
-      "rank": 201,
+      "rank": 200,
       "name": "Cesara",
       "slug": "cesara",
       "scores": {
@@ -8539,12 +8495,12 @@
         "EXIT": "The strongest supported route is a strategic acquisition by a revenue-cycle software vendor."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 139,
-      "tractionScore": 47,
-      "tractionReason": "Reported pilot recoveries under outcome-based pricing, collections undisclosed"
+      "tractionRank": 110,
+      "tractionScore": 48,
+      "tractionReason": "Outcome-priced hospital pilot recovered over 70% of identified valid underpayments"
     },
     {
-      "rank": 202,
+      "rank": 201,
       "name": "Dydema",
       "slug": "dydema",
       "scores": {
@@ -8583,12 +8539,12 @@
         "EXIT": "The strongest supported route is a strategic acquisition by a gaming peripheral or wearable hardware maker seeking to add programmable hands-free c..."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 225,
-      "tractionScore": 12,
-      "tractionReason": "Consumer prototype demonstrated, orders undisclosed"
+      "tractionRank": 213,
+      "tractionScore": 18,
+      "tractionReason": "Consumer prototype demonstrated, with current product users undisclosed"
     },
     {
-      "rank": 203,
+      "rank": 202,
       "name": "Tire Swing",
       "slug": "tire-swing",
       "scores": {
@@ -8627,12 +8583,12 @@
         "EXIT": "A strategic sale to EliseAI is the strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 56,
-      "tractionScore": 60,
-      "tractionReason": "Dozens of affordable-housing properties live across eight states"
+      "tractionRank": 68,
+      "tractionScore": 56,
+      "tractionReason": "Dozens of live affordable-housing properties across eight states"
     },
     {
-      "rank": 204,
+      "rank": 203,
       "name": "Nines",
       "slug": "nines",
       "scores": {
@@ -8668,12 +8624,12 @@
         "EXIT": "The strongest route is a strategic acquisition by a rack integrator or data center infrastructure supplier."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 213,
-      "tractionScore": 15,
-      "tractionReason": "November robotics launch, customer deployments undisclosed"
+      "tractionRank": 198,
+      "tractionScore": 24,
+      "tractionReason": "Public launch and 78 X followers, with customer deployments undisclosed"
     },
     {
-      "rank": 205,
+      "rank": 204,
       "name": "Preload",
       "slug": "preload",
       "scores": {
@@ -8712,12 +8668,12 @@
         "EXIT": "Preload’s strongest plausible exit is a strategic acquisition by a robotics platform."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 210,
-      "tractionScore": 15,
-      "tractionReason": "Proception demo, customer deployments and paid contracts undisclosed"
+      "tractionRank": 183,
+      "tractionScore": 32,
+      "tractionReason": "Joint Proception demonstration, with commercial deployments undisclosed"
     },
     {
-      "rank": 206,
+      "rank": 205,
       "name": "Helios Intelligence",
       "slug": "helios-intelligence",
       "scores": {
@@ -8756,12 +8712,12 @@
         "EXIT": "A strategic acquisition is the strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 196,
-      "tractionScore": 20,
-      "tractionReason": "At-home test waitlist, signup count undisclosed"
+      "tractionRank": 178,
+      "tractionScore": 34,
+      "tractionReason": "Helios Test waitlist open, signup count undisclosed"
     },
     {
-      "rank": 207,
+      "rank": 206,
       "name": "Axiomat",
       "slug": "axiomat",
       "scores": {
@@ -8798,12 +8754,12 @@
         "EXIT": "The strongest route is a strategic sale to a data warehouse or governed analytics platform such as Snowflake."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 205,
-      "tractionScore": 16,
-      "tractionReason": "November public launch, customer or usage metrics undisclosed"
+      "tractionRank": 210,
+      "tractionScore": 19,
+      "tractionReason": "Public product launch, with customer usage and revenue undisclosed"
     },
     {
-      "rank": 208,
+      "rank": 207,
       "name": "Ergodex AI",
       "slug": "ergodex-ai",
       "scores": {
@@ -8840,12 +8796,12 @@
         "EXIT": "A strategic sale to an electronic design automation (EDA) vendor is the strongest supported route."
       },
       "memoDate": "2026-11-30",
-      "tractionRank": 177,
+      "tractionRank": 182,
       "tractionScore": 33,
-      "tractionReason": "SemiAnalysis research collaboration, no disclosed commercial orders"
+      "tractionReason": "SemiAnalysis research partnership and marketplace eligibility, contracts undisclosed"
     },
     {
-      "rank": 209,
+      "rank": 208,
       "name": "Perceptual Labs",
       "slug": "perceptual-labs",
       "scores": {
@@ -8881,12 +8837,12 @@
         "EXIT": "The strongest plausible route is acquisition by an AI lab with access to editable model weights."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 190,
-      "tractionScore": 22,
-      "tractionReason": "Current weight-editing waitlist opened November 17, size undisclosed"
+      "tractionRank": 179,
+      "tractionScore": 34,
+      "tractionReason": "Current product early-access waitlist, with signup count undisclosed"
     },
     {
-      "rank": 210,
+      "rank": 209,
       "name": "Asim",
       "slug": "asim-group",
       "scores": {
@@ -8925,12 +8881,12 @@
         "EXIT": "The strongest exit path is a strategic sale to a robotics manufacturer or deployment integrator."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 204,
-      "tractionScore": 16,
-      "tractionReason": "Benchmarking launch, customer adoption undisclosed"
+      "tractionRank": 201,
+      "tractionScore": 22,
+      "tractionReason": "Benchmarking product launched, with 51 X followers and adoption undisclosed"
     },
     {
-      "rank": 211,
+      "rank": 210,
       "name": "Cyclon",
       "slug": "cyclon",
       "scores": {
@@ -8969,12 +8925,12 @@
         "EXIT": "Cyclon’s strongest exit route is a sale of its OS agent to an Android handset maker."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 200,
-      "tractionScore": 19,
-      "tractionReason": "$199 refundable reservations offered, order count undisclosed"
+      "tractionRank": 189,
+      "tractionScore": 29,
+      "tractionReason": "Open $199 refundable reservations, with reservation count undisclosed"
     },
     {
-      "rank": 212,
+      "rank": 211,
       "name": "Caladh",
       "slug": "caladh",
       "scores": {
@@ -9013,12 +8969,12 @@
         "EXIT": "A strategic acquisition is Caladh’s strongest supported route to holder liquidity."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 219,
-      "tractionScore": 13,
-      "tractionReason": "November launch, sales and deployments undisclosed"
+      "tractionRank": 234,
+      "tractionScore": 5,
+      "tractionReason": "Public launch, with commercial engagements undisclosed"
     },
     {
-      "rank": 213,
+      "rank": 212,
       "name": "Oasive",
       "slug": "oasive",
       "scores": {
@@ -9055,12 +9011,12 @@
         "EXIT": "A strategic acquisition by a municipal fixed-income data vendor is Oasive’s strongest route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 121,
-      "tractionScore": 50,
-      "tractionReason": "15 desks using Macro and Agency MBS offerings"
+      "tractionRank": 219,
+      "tractionScore": 16,
+      "tractionReason": "Municipal product covers 8,600+ districts, with current users undisclosed"
     },
     {
-      "rank": 214,
+      "rank": 213,
       "name": "Proto",
       "slug": "proto",
       "scores": {
@@ -9097,12 +9053,12 @@
         "EXIT": "A strategic acquisition by a design platform is Proto’s strongest plausible liquidity route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 193,
-      "tractionScore": 22,
-      "tractionReason": "Early access announced November 6, user count undisclosed"
+      "tractionRank": 190,
+      "tractionScore": 29,
+      "tractionReason": "Early access launched, with 703 X followers and uptake undisclosed"
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "Saccade",
       "slug": "saccade",
       "scores": {
@@ -9141,12 +9097,12 @@
         "EXIT": "A strategic acquisition by a diagnostics company is Saccade’s strongest route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 165,
-      "tractionScore": 42,
-      "tractionReason": "Clinic testing and study collaborations, paying customers undisclosed"
+      "tractionRank": 167,
+      "tractionScore": 36,
+      "tractionReason": "Clinic testing and research collaborations, with paying customers undisclosed"
     },
     {
-      "rank": 216,
+      "rank": 215,
       "name": "Altair Health",
       "slug": "altair-health",
       "scores": {
@@ -9183,12 +9139,12 @@
         "EXIT": "A strategic sale to a practice billing platform is Altair’s strongest supported route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 187,
-      "tractionScore": 24,
-      "tractionReason": "Current product lists free trial, clinic use was earlier copilot"
+      "tractionRank": 218,
+      "tractionScore": 16,
+      "tractionReason": "Earlier copilot had a clinic engagement, current billing adoption undisclosed"
     },
     {
-      "rank": 217,
+      "rank": 216,
       "name": "ChemPilot.ai",
       "slug": "chempilotai",
       "scores": {
@@ -9229,10 +9185,10 @@
       "memoDate": "2026-11-18",
       "tractionRank": 232,
       "tractionScore": 10,
-      "tractionReason": "First lab running experiments, current customer contracts undisclosed"
+      "tractionReason": "First lab running experiments, with current customer engagements undisclosed"
     },
     {
-      "rank": 218,
+      "rank": 217,
       "name": "Hickory & Company",
       "slug": "hickory-and-company",
       "scores": {
@@ -9269,12 +9225,12 @@
         "EXIT": "Strategic acquisition by a financial-crime software vendor is Hickory’s strongest plausible exit."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 214,
-      "tractionScore": 15,
-      "tractionReason": "October compliance product launch, bank deployments undisclosed"
+      "tractionRank": 200,
+      "tractionScore": 22,
+      "tractionReason": "Public launch and 163 LinkedIn followers, with customer adoption undisclosed"
     },
     {
-      "rank": 219,
+      "rank": 218,
       "name": "Kailash Labs",
       "slug": "kailash-labs",
       "scores": {
@@ -9310,12 +9266,12 @@
         "EXIT": "The strongest route is a strategic sale to an industrial robotics integrator."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 191,
-      "tractionScore": 22,
-      "tractionReason": "Robot-station pilot bookings open, completed bookings undisclosed"
+      "tractionRank": 184,
+      "tractionScore": 32,
+      "tractionReason": "Robot-station pilot bookings open, with confirmed customers undisclosed"
     },
     {
-      "rank": 220,
+      "rank": 219,
       "name": "RATLOG",
       "slug": "ratlog",
       "scores": {
@@ -9350,12 +9306,12 @@
         "EXIT": "A strategic sale to a European launch incumbent is RATLOG’s strongest potential route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 64,
-      "tractionScore": 58,
-      "tractionReason": "$400M signed launch reservations, buyers and deposit terms undisclosed"
+      "tractionRank": 73,
+      "tractionScore": 55,
+      "tractionReason": "$400M in signed launch reservations, with deposits undisclosed"
     },
     {
-      "rank": 221,
+      "rank": 220,
       "name": "Keres",
       "slug": "keres",
       "scores": {
@@ -9392,12 +9348,12 @@
         "EXIT": "A strategic acquisition by a defense prime is Keres’s strongest route to holder liquidity."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 236,
-      "tractionScore": 5,
-      "tractionReason": "Accelerator award, customer orders and revenue undisclosed"
+      "tractionRank": 215,
+      "tractionScore": 17,
+      "tractionReason": "Public product introduction, with commercial orders undisclosed"
     },
     {
-      "rank": 222,
+      "rank": 221,
       "name": "Lux Foods",
       "slug": "lux-foods",
       "scores": {
@@ -9438,10 +9394,10 @@
       "memoDate": "2026-11-17",
       "tractionRank": 233,
       "tractionScore": 8,
-      "tractionReason": "First farm under development, sales undisclosed"
+      "tractionReason": "First farm under development, with customer sales undisclosed"
     },
     {
-      "rank": 223,
+      "rank": 222,
       "name": "Avout",
       "slug": "avout",
       "scores": {
@@ -9479,12 +9435,12 @@
         "EXIT": "A strategic sale to a specialty lender is Avout’s strongest potential exit."
       },
       "memoDate": "2026-11-19",
-      "tractionRank": 136,
-      "tractionScore": 47,
-      "tractionReason": "Arranged $1.5M term sheet, funding and fees undisclosed"
+      "tractionRank": 127,
+      "tractionScore": 43,
+      "tractionReason": "Arranged a $1.5M data-center term sheet, closing undisclosed"
     },
     {
-      "rank": 224,
+      "rank": 223,
       "name": "Metalcraft",
       "slug": "metalcraft",
       "scores": {
@@ -9521,12 +9477,12 @@
         "EXIT": "The strongest route is a strategic acquisition by a life-science model developer."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 203,
-      "tractionScore": 17,
-      "tractionReason": "Six public tasksets, external adoption undisclosed"
+      "tractionRank": 231,
+      "tractionScore": 10,
+      "tractionReason": "Six public tasksets, with current-product users undisclosed"
     },
     {
-      "rank": 225,
+      "rank": 224,
       "name": "Nitroduck",
       "slug": "nitroduck",
       "scores": {
@@ -9563,9 +9519,51 @@
         "EXIT": "The strongest supported route is a strategic acquisition by a specialty-crop breeder or an agricultural technology platform."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 226,
-      "tractionScore": 12,
-      "tractionReason": "Crop-editing launch, grower trials or sales undisclosed"
+      "tractionRank": 195,
+      "tractionScore": 27,
+      "tractionReason": "Public launch and 1,133 LinkedIn followers, with customer adoption undisclosed"
+    },
+    {
+      "rank": 225,
+      "name": "Nutation Research",
+      "slug": "nutation-research",
+      "scores": {
+        "AGI": 20,
+        "HG": 35,
+        "EXIT": 36
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Pass",
+        "HG": "Pass",
+        "EXIT": "Pass"
+      },
+      "avg": 28.11,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": 2,
+      "ycPartner": "David Lieb",
+      "oneLiner": "Embodied super-intelligence that learns and behaves like humans",
+      "industry": "Industrials / Industrials -> Manufacturing and Robotics",
+      "location": "San Francisco, CA, USA",
+      "tags": [
+        "Sports Tech",
+        "Robotics",
+        "AR"
+      ],
+      "scoreTips": {
+        "AGI": "Nutation has a plausible industry-enabled path in physical-science labs.",
+        "HG": "Conditional on strong product-market fit, Nutation’s strongest growth path is an API for physical-science research teams that repeatedly run experi...",
+        "EXIT": "The strongest route is a strategic acquisition by a scientific-instrumentation or lab-automation company."
+      },
+      "memoDate": "2026-12-02",
+      "tractionRank": 227,
+      "tractionScore": 13,
+      "tractionReason": "Company-reported robotics benchmarks, with commercial deployments undisclosed"
     },
     {
       "rank": 226,
@@ -9608,8 +9606,8 @@
       },
       "memoDate": "2026-11-17",
       "tractionRank": 235,
-      "tractionScore": 6,
-      "tractionReason": "Full-scale rail prototype, Swedish entity reported zero FY2025 turnover"
+      "tractionScore": 4,
+      "tractionReason": "Full-scale rail prototype awaiting commissioning, with zero reported FY2025 turnover"
     },
     {
       "rank": 227,
@@ -9649,9 +9647,9 @@
         "EXIT": "A strategic sale to a spacecraft integrator is the strongest plausible route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 175,
-      "tractionScore": 35,
-      "tractionReason": "Wave Motion demonstration planned, satellite prototype nearing completion"
+      "tractionRank": 185,
+      "tractionScore": 31,
+      "tractionReason": "Power-beaming prototype and planned demonstration with Wave Motion"
     },
     {
       "rank": 228,
@@ -9691,9 +9689,9 @@
         "EXIT": "A strategic acquisition by a national commercial real estate brokerage is Obia’s strongest supported route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 46,
-      "tractionScore": 62,
-      "tractionReason": "$1.05M closed lease value in 22 days, landlord-paid brokerage"
+      "tractionRank": 43,
+      "tractionScore": 61,
+      "tractionReason": "$1.05M in closed lease value in 22 days, commission amount undisclosed"
     },
     {
       "rank": 229,
@@ -9731,9 +9729,9 @@
         "EXIT": "The strongest exit route is a strategic sale to a quantitative trading firm."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 223,
-      "tractionScore": 13,
-      "tractionReason": "Financial-model launch and training run, users undisclosed"
+      "tractionRank": 197,
+      "tractionScore": 25,
+      "tractionReason": "Financial model announced, with external users undisclosed"
     },
     {
       "rank": 230,
@@ -9772,9 +9770,9 @@
         "EXIT": "Strategic acquisition is the strongest route."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 202,
-      "tractionScore": 18,
-      "tractionReason": "Research beta accepting requests, enrollment undisclosed"
+      "tractionRank": 223,
+      "tractionScore": 15,
+      "tractionReason": "Research beta accepts requests, with participation undisclosed"
     },
     {
       "rank": 231,
@@ -9816,9 +9814,9 @@
         "EXIT": "The strongest route is a strategic acquisition by a defense or maritime systems supplier."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 154,
-      "tractionScore": 45,
-      "tractionReason": "PitchBook lists revenue generation, current-product sales unspecified"
+      "tractionRank": 162,
+      "tractionScore": 37,
+      "tractionReason": "Marine Corps engagement and end-user concept validation, payment undisclosed"
     },
     {
       "rank": 232,
@@ -9857,9 +9855,9 @@
         "EXIT": "The strongest route is a strategic acquisition by an established CRO."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 227,
-      "tractionScore": 12,
-      "tractionReason": "Current platform offers synthetic demo, current customers undisclosed"
+      "tractionRank": 221,
+      "tractionScore": 16,
+      "tractionReason": "Synthetic GalenOps demo, with current oncology CRO customers undisclosed"
     },
     {
       "rank": 233,
@@ -9898,9 +9896,9 @@
         "EXIT": "The strongest route is a sale of Contour to a sponsor-backed environmental consulting consolidator."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 206,
-      "tractionScore": 16,
-      "tractionReason": "November 17 launch, customer deployments undisclosed"
+      "tractionRank": 230,
+      "tractionScore": 11,
+      "tractionReason": "Public launch, with paying customers and deployments undisclosed"
     },
     {
       "rank": 234,
@@ -9939,9 +9937,9 @@
         "EXIT": "A domestic strategic acquisition by a defense prime is the strongest plausible route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 228,
-      "tractionScore": 11,
-      "tractionReason": "Public launch, orders and revenue undisclosed"
+      "tractionRank": 208,
+      "tractionScore": 20,
+      "tractionReason": "Public launch and 1,700 X followers, with customer contracts undisclosed"
     },
     {
       "rank": 235,
@@ -9981,9 +9979,9 @@
         "EXIT": "The strongest route is a strategic acquisition of HABU’s development platform by a multifamily sponsor seeking a repeatable way to originate and un..."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 144,
-      "tractionScore": 46,
-      "tractionReason": "First Phoenix development site under contract, fee revenue undisclosed"
+      "tractionRank": 163,
+      "tractionScore": 37,
+      "tractionReason": "First Phoenix development site under contract, development fees undisclosed"
     },
     {
       "rank": 236,
@@ -10024,9 +10022,9 @@
         "EXIT": "A strategic sale to a law-enforcement evidence or records platform is Reconero’s strongest potential liquidity route."
       },
       "memoDate": "2026-11-17",
-      "tractionRank": 185,
-      "tractionScore": 26,
-      "tractionReason": "100+ officer interviews, unit beta tests for earlier product"
+      "tractionRank": 181,
+      "tractionScore": 33,
+      "tractionReason": "100+ officer discovery interviews, with current deployments undisclosed"
     },
     {
       "rank": 237,
@@ -10066,7 +10064,7 @@
       "memoDate": "2026-11-20",
       "tractionRank": 238,
       "tractionScore": 0,
-      "tractionReason": "No disclosed customers or usage for current AI deployment business"
+      "tractionReason": "No disclosed customers, usage, or revenue for current AI deployment"
     },
     {
       "rank": 238,
@@ -10106,9 +10104,9 @@
         "EXIT": "The strongest potential exit is a strategic sale of Wingman’s workflow software to a personal-injury claims software vendor."
       },
       "memoDate": "2026-11-18",
-      "tractionRank": 119,
-      "tractionScore": 51,
-      "tractionReason": "Multiple six-figure cases underway, contingency fees depend on recovery"
+      "tractionRank": 101,
+      "tractionScore": 49,
+      "tractionReason": "Multiple six-figure contingency cases in progress, recoveries undisclosed"
     }
   ],
   "disagreements": [
@@ -10183,15 +10181,6 @@
       "high": "HG (65)",
       "low": "AGI (17)",
       "keyTension": "Hypergrowth (65): \"Assuming strong product-market fit with consultants and researchers, River’s cross-file workflow could travel across markets.\" vs AGI (17): \"River’s strongest commercial case is ..."
-    },
-    {
-      "company": "Reason Machines",
-      "slug": "reason-machines",
-      "avg": 40,
-      "stddev": 22.09,
-      "high": "HG (66)",
-      "low": "AGI (18)",
-      "keyTension": "Hypergrowth (66): \"Assuming strong product-market fit with software teams, Reason’s path to global growth is to run the same recurring repository work across markets.\" vs AGI (18): \"**Building bloc..."
     },
     {
       "company": "Maritime",
@@ -10302,6 +10291,15 @@
       "keyTension": "Hypergrowth (73): \"The memo documents a recurring job for small businesses without a marketing team.\" vs AGI (34): \"Native has a plausible **industry-enabled** path in helping small businesses sust..."
     },
     {
+      "company": "Folsom AI",
+      "slug": "folsom-ai",
+      "avg": 44.56,
+      "stddev": 20.65,
+      "high": "HG (66)",
+      "low": "AGI (25)",
+      "keyTension": "Hypergrowth (66): \"Assuming strong product-market fit with engineering teams, Folsom has a credible path to serving the same buyer across markets.\" vs AGI (25): \"Folsom has a plausible, weakly supp..."
+    },
+    {
       "company": "Orgo",
       "slug": "orgo",
       "avg": 43.78,
@@ -10400,11 +10398,6 @@
       "range": 8
     },
     {
-      "company": "Risklytics",
-      "avg": 35.11,
-      "range": 9.666666666666668
-    },
-    {
       "company": "Aviern",
       "avg": 31.78,
       "range": 9.666666666666668
@@ -10420,23 +10413,23 @@
       "evaluator": "AGI",
       "values": {
         "AGI": null,
-        "HG": 0.02,
+        "HG": 0.03,
         "EXIT": 0.36
       }
     },
     {
       "evaluator": "HG",
       "values": {
-        "AGI": 0.02,
+        "AGI": 0.03,
         "HG": null,
-        "EXIT": 0.08
+        "EXIT": 0.1
       }
     },
     {
       "evaluator": "EXIT",
       "values": {
         "AGI": 0.36,
-        "HG": 0.08,
+        "HG": 0.1,
         "EXIT": null
       }
     }

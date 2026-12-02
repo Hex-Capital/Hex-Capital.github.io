@@ -43,11 +43,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 29.67,
-  "consolidatedRank": 208,
+  "consolidatedRank": 207,
   "traction": {
-    "tractionRank": 177,
+    "tractionRank": 182,
     "tractionScore": 33,
-    "tractionReason": "SemiAnalysis research collaboration, no disclosed commercial orders"
+    "tractionReason": "SemiAnalysis research partnership and marketplace eligibility, contracts undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/ergodex-ai.md",

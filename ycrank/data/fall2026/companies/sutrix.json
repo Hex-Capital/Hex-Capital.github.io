@@ -44,9 +44,9 @@
   "consolidatedAvg": 37.89,
   "consolidatedRank": 77,
   "traction": {
-    "tractionRank": 10,
-    "tractionScore": 81,
-    "tractionReason": "$150K+ before software release, paying teams at 10+ institutions"
+    "tractionRank": 15,
+    "tractionScore": 73,
+    "tractionReason": "Paying research teams across 10+ institutions"
   },
   "paths": {
     "memo": "fall2026/memos/sutrix.md",

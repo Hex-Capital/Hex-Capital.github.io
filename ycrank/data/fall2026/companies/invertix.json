@@ -45,9 +45,9 @@
   "consolidatedAvg": 36.22,
   "consolidatedRank": 95,
   "traction": {
-    "tractionRank": 81,
+    "tractionRank": 65,
     "tractionScore": 56,
-    "tractionReason": "Agents cover roughly 2 GW, Altenia and Terna named"
+    "tractionReason": "About 2 GW of assets covered by agents, with named partners"
   },
   "paths": {
     "memo": "fall2026/memos/invertix.md",

@@ -43,11 +43,11 @@
     "EXIT": 41
   },
   "consolidatedAvg": 33.11,
-  "consolidatedRank": 152,
+  "consolidatedRank": 151,
   "traction": {
-    "tractionRank": 105,
-    "tractionScore": 53,
-    "tractionReason": "Three named testimonials, Foresight booked seven meetings in 48 hours"
+    "tractionRank": 114,
+    "tractionScore": 46,
+    "tractionReason": "Three named testimonials, including seven meetings booked for Foresight Health"
   },
   "paths": {
     "memo": "fall2026/memos/frontrunner.md",

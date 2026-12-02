@@ -43,11 +43,11 @@
     "EXIT": 31
   },
   "consolidatedAvg": 29.33,
-  "consolidatedRank": 214,
+  "consolidatedRank": 213,
   "traction": {
-    "tractionRank": 193,
-    "tractionScore": 22,
-    "tractionReason": "Early access announced November 6, user count undisclosed"
+    "tractionRank": 190,
+    "tractionScore": 29,
+    "tractionReason": "Early access launched, with 703 X followers and uptake undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/proto.md",

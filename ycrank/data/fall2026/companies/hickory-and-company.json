@@ -43,11 +43,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 28.78,
-  "consolidatedRank": 218,
+  "consolidatedRank": 217,
   "traction": {
-    "tractionRank": 214,
-    "tractionScore": 15,
-    "tractionReason": "October compliance product launch, bank deployments undisclosed"
+    "tractionRank": 200,
+    "tractionScore": 22,
+    "tractionReason": "Public launch and 163 LinkedIn followers, with customer adoption undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/hickory-and-company.md",

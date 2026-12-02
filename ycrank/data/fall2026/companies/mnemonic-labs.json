@@ -43,9 +43,9 @@
   "consolidatedAvg": 27.56,
   "consolidatedRank": 229,
   "traction": {
-    "tractionRank": 223,
-    "tractionScore": 13,
-    "tractionReason": "Financial-model launch and training run, users undisclosed"
+    "tractionRank": 197,
+    "tractionScore": 25,
+    "tractionReason": "Financial model announced, with external users undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/mnemonic-labs.md",

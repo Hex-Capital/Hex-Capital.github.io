@@ -44,9 +44,9 @@
   "consolidatedAvg": 27.56,
   "consolidatedRank": 230,
   "traction": {
-    "tractionRank": 202,
-    "tractionScore": 18,
-    "tractionReason": "Research beta accepting requests, enrollment undisclosed"
+    "tractionRank": 223,
+    "tractionScore": 15,
+    "tractionReason": "Research beta accepts requests, with participation undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/topos.md",

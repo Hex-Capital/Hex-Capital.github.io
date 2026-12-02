@@ -45,9 +45,9 @@
   "consolidatedAvg": 39.78,
   "consolidatedRank": 48,
   "traction": {
-    "tractionRank": 162,
-    "tractionScore": 44,
-    "tractionReason": "Customer-site monitoring shown, paid deployments undisclosed"
+    "tractionRank": 134,
+    "tractionScore": 39,
+    "tractionReason": "Customer-site monitoring shown, with paid deployments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/verdun.md",

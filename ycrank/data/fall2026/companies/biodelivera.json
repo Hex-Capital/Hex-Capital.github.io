@@ -45,11 +45,11 @@
     "EXIT": 45
   },
   "consolidatedAvg": 30.33,
-  "consolidatedRank": 200,
+  "consolidatedRank": 199,
   "traction": {
-    "tractionRank": 237,
-    "tractionScore": 4,
-    "tractionReason": "Preclinical results reported, commercial partnerships and sales undisclosed"
+    "tractionRank": 236,
+    "tractionScore": 3,
+    "tractionReason": "Precommercial research, with customers and revenue undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/biodelivera.md",

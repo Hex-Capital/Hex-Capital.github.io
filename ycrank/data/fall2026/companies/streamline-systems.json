@@ -43,11 +43,11 @@
     "EXIT": 40
   },
   "consolidatedAvg": 31.22,
-  "consolidatedRank": 191,
+  "consolidatedRank": 190,
   "traction": {
-    "tractionRank": 40,
-    "tractionScore": 63,
-    "tractionReason": "$80K+ contracted module revenue, deposits reserving $87K+ in modules"
+    "tractionRank": 44,
+    "tractionScore": 61,
+    "tractionReason": "$80K+ in contracted module revenue and deposits on module reservations"
   },
   "paths": {
     "memo": "fall2026/memos/streamline-systems.md",

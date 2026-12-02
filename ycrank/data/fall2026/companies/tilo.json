@@ -46,9 +46,9 @@
   "consolidatedAvg": 36.11,
   "consolidatedRank": 99,
   "traction": {
-    "tractionRank": 230,
-    "tractionScore": 11,
-    "tractionReason": "Internal scale tests, single-digit repository stars"
+    "tractionRank": 206,
+    "tractionScore": 20,
+    "tractionReason": "Four stars across two repositories, with external usage undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/tilo.md",

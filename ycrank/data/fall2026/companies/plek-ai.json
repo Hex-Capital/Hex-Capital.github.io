@@ -42,11 +42,11 @@
     "EXIT": 46
   },
   "consolidatedAvg": 34,
-  "consolidatedRank": 138,
+  "consolidatedRank": 137,
   "traction": {
-    "tractionRank": 98,
-    "tractionScore": 54,
-    "tractionReason": "Four completed pilots, deployment at a $2B private-equity fund"
+    "tractionRank": 96,
+    "tractionScore": 50,
+    "tractionReason": "Four completed pilots and deployment at a $2B private equity fund"
   },
   "paths": {
     "memo": "fall2026/memos/plek-ai.md",

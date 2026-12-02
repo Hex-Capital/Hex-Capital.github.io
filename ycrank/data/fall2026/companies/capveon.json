@@ -41,11 +41,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 31.11,
-  "consolidatedRank": 192,
+  "consolidatedRank": 191,
   "traction": {
-    "tractionRank": 188,
-    "tractionScore": 23,
-    "tractionReason": "Tender product covers 14 countries, paying customers reported for earlier offering"
+    "tractionRank": 196,
+    "tractionScore": 25,
+    "tractionReason": "Tender product covers 14 countries, with current customers undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/capveon.md",

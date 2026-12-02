@@ -44,11 +44,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 31.44,
-  "consolidatedRank": 185,
+  "consolidatedRank": 184,
   "traction": {
-    "tractionRank": 86,
-    "tractionScore": 55,
-    "tractionReason": "Albert Nahman deployment, Panther testimonial, reported zero churn"
+    "tractionRank": 77,
+    "tractionScore": 54,
+    "tractionReason": "Named plumbing deployments, including dispatch for 30+ Albert Nahman technicians"
   },
   "paths": {
     "memo": "fall2026/memos/fleety.md",

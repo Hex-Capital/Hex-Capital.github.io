@@ -45,11 +45,11 @@
     "EXIT": 38
   },
   "consolidatedAvg": 41,
-  "consolidatedRank": 38,
+  "consolidatedRank": 39,
   "traction": {
-    "tractionRank": 183,
-    "tractionScore": 30,
-    "tractionReason": "36 public design pages, 70 Discord members"
+    "tractionRank": 173,
+    "tractionScore": 35,
+    "tractionReason": "36 public design pages and 70 Discord members"
   },
   "paths": {
     "memo": "fall2026/memos/confetti.md",

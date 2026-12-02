@@ -44,11 +44,11 @@
     "EXIT": 42
   },
   "consolidatedAvg": 29.44,
-  "consolidatedRank": 212,
+  "consolidatedRank": 211,
   "traction": {
-    "tractionRank": 219,
-    "tractionScore": 13,
-    "tractionReason": "November launch, sales and deployments undisclosed"
+    "tractionRank": 234,
+    "tractionScore": 5,
+    "tractionReason": "Public launch, with commercial engagements undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/caladh.md",

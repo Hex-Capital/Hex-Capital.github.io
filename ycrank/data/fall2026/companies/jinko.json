@@ -42,11 +42,11 @@
     "EXIT": 40
   },
   "consolidatedAvg": 41.33,
-  "consolidatedRank": 35,
+  "consolidatedRank": 36,
   "traction": {
-    "tractionRank": 82,
-    "tractionScore": 56,
-    "tractionReason": "Live bookings reported, Exa integration, 1% booking fee model"
+    "tractionRank": 102,
+    "tractionScore": 49,
+    "tractionReason": "Live Exa integration and a customer testimonial confirming live bookings"
   },
   "paths": {
     "memo": "fall2026/memos/jinko.md",

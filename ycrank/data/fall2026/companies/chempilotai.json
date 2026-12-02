@@ -45,11 +45,11 @@
     "EXIT": 40
   },
   "consolidatedAvg": 28.89,
-  "consolidatedRank": 217,
+  "consolidatedRank": 216,
   "traction": {
     "tractionRank": 232,
     "tractionScore": 10,
-    "tractionReason": "First lab running experiments, current customer contracts undisclosed"
+    "tractionReason": "First lab running experiments, with current customer engagements undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/chempilotai.md",

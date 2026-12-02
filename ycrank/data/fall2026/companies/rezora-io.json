@@ -46,9 +46,9 @@
   "consolidatedAvg": 39.56,
   "consolidatedRank": 50,
   "traction": {
-    "tractionRank": 91,
-    "tractionScore": 54,
-    "tractionReason": "1,000 meetings booked on current platform, named customer case"
+    "tractionRank": 103,
+    "tractionScore": 49,
+    "tractionReason": "Current platform reported 1,000 meetings booked and a named customer"
   },
   "paths": {
     "memo": "fall2026/memos/rezora-io.md",

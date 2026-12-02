@@ -45,11 +45,11 @@
     "EXIT": 46
   },
   "consolidatedAvg": 42.33,
-  "consolidatedRank": 28,
+  "consolidatedRank": 29,
   "traction": {
     "tractionRank": 7,
-    "tractionScore": 88,
-    "tractionReason": "Five-figure monthly contracts with Envoy and Fieldguide"
+    "tractionScore": 87,
+    "tractionReason": "Envoy and Fieldguide on five-figure monthly contracts"
   },
   "paths": {
     "memo": "fall2026/memos/plover-labs.md",

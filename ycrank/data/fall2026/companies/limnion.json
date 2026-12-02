@@ -45,9 +45,9 @@
   "consolidatedAvg": 36.33,
   "consolidatedRank": 93,
   "traction": {
-    "tractionRank": 173,
-    "tractionScore": 37,
-    "tractionReason": "854 GitHub stars for Siglake, commercial adoption undisclosed"
+    "tractionRank": 168,
+    "tractionScore": 36,
+    "tractionReason": "854 Siglake repository stars and 11 forks"
   },
   "paths": {
     "memo": "fall2026/memos/limnion.md",

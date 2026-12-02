@@ -45,11 +45,11 @@
     "EXIT": 41
   },
   "consolidatedAvg": 32.33,
-  "consolidatedRank": 169,
+  "consolidatedRank": 168,
   "traction": {
-    "tractionRank": 184,
-    "tractionScore": 29,
-    "tractionReason": "Halmos Bio collaboration reported, customer deployments undisclosed"
+    "tractionRank": 180,
+    "tractionScore": 33,
+    "tractionReason": "Reported Halmos Bio collaboration with simulation results, payment undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/halmos-labs.md",

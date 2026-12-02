@@ -43,11 +43,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 29.33,
-  "consolidatedRank": 213,
+  "consolidatedRank": 212,
   "traction": {
-    "tractionRank": 121,
-    "tractionScore": 50,
-    "tractionReason": "15 desks using Macro and Agency MBS offerings"
+    "tractionRank": 219,
+    "tractionScore": 16,
+    "tractionReason": "Municipal product covers 8,600+ districts, with current users undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/oasive.md",

@@ -43,11 +43,11 @@
     "EXIT": 48
   },
   "consolidatedAvg": 43.44,
-  "consolidatedRank": 21,
+  "consolidatedRank": 22,
   "traction": {
-    "tractionRank": 24,
+    "tractionRank": 20,
     "tractionScore": 70,
-    "tractionReason": "$4K+ MRR, 13 paying practices, 16 live locations"
+    "tractionReason": "$4K+ MRR, equivalent to $48K+ annually, and 13 paying practices"
   },
   "paths": {
     "memo": "fall2026/memos/kairos-health.md",

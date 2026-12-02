@@ -42,11 +42,11 @@
     "EXIT": 41
   },
   "consolidatedAvg": 34.78,
-  "consolidatedRank": 125,
+  "consolidatedRank": 124,
   "traction": {
-    "tractionRank": 67,
-    "tractionScore": 58,
-    "tractionReason": "28 live hospitals, 53 onboarding, free core access"
+    "tractionRank": 70,
+    "tractionScore": 55,
+    "tractionReason": "28 hospitals live and 53 onboarding, with free core access"
   },
   "paths": {
     "memo": "fall2026/memos/conus.md",

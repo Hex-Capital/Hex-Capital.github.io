@@ -44,11 +44,11 @@
     "EXIT": 52
   },
   "consolidatedAvg": 44.33,
-  "consolidatedRank": 13,
+  "consolidatedRank": 14,
   "traction": {
-    "tractionRank": 38,
-    "tractionScore": 64,
-    "tractionReason": "Multi-year TresVista partnership with live workflows, 25+ production agents"
+    "tractionRank": 46,
+    "tractionScore": 60,
+    "tractionReason": "Multi-year TresVista partnership and 25+ production agents"
   },
   "paths": {
     "memo": "fall2026/memos/elimentary.md",

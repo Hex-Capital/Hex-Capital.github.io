@@ -45,11 +45,11 @@
     "EXIT": 45
   },
   "consolidatedAvg": 34.67,
-  "consolidatedRank": 127,
+  "consolidatedRank": 126,
   "traction": {
     "tractionRank": 29,
-    "tractionScore": 67,
-    "tractionReason": "67 companies working with carrier-commission brokerage, named plan placements"
+    "tractionScore": 65,
+    "tractionReason": "67 companies working with its carrier-paid brokerage"
   },
   "paths": {
     "memo": "fall2026/memos/decent-com.md",

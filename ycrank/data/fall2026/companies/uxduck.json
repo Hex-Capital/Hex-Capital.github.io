@@ -45,9 +45,9 @@
   "consolidatedAvg": 35.78,
   "consolidatedRank": 105,
   "traction": {
-    "tractionRank": 161,
-    "tractionScore": 44,
-    "tractionReason": "500+ external simulation hours and one named user testimonial"
+    "tractionRank": 141,
+    "tractionScore": 39,
+    "tractionReason": "500+ external simulation hours and one team-use testimonial"
   },
   "paths": {
     "memo": "fall2026/memos/uxduck.md",

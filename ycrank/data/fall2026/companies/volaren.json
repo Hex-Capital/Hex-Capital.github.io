@@ -44,11 +44,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 33.22,
-  "consolidatedRank": 151,
+  "consolidatedRank": 150,
   "traction": {
     "tractionRank": 171,
-    "tractionScore": 39,
-    "tractionReason": "Claims 950+ funds and traders, activity and payment undisclosed"
+    "tractionScore": 35,
+    "tractionReason": "950+ funds and traders claimed in signup copy, activity unspecified"
   },
   "paths": {
     "memo": "fall2026/memos/volaren.md",

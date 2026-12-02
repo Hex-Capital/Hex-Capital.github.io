@@ -43,11 +43,11 @@
     "EXIT": 42
   },
   "consolidatedAvg": 32.78,
-  "consolidatedRank": 160,
+  "consolidatedRank": 159,
   "traction": {
-    "tractionRank": 19,
-    "tractionScore": 73,
-    "tractionReason": "80+ tax clients across three countries within seven months"
+    "tractionRank": 25,
+    "tractionScore": 67,
+    "tractionReason": "80+ clients across three countries within seven months"
   },
   "paths": {
     "memo": "fall2026/memos/claimkit.md",

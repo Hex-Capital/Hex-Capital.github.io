@@ -42,11 +42,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 30.89,
-  "consolidatedRank": 193,
+  "consolidatedRank": 192,
   "traction": {
-    "tractionRank": 53,
-    "tractionScore": 60,
-    "tractionReason": "Three named paid listings, eight partners signed in week one"
+    "tractionRank": 45,
+    "tractionScore": 61,
+    "tractionReason": "Three named providers pay for listings, with eight partners signed"
   },
   "paths": {
     "memo": "fall2026/memos/ernd.md",

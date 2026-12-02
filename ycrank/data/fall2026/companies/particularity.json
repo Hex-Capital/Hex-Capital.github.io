@@ -41,11 +41,11 @@
     "EXIT": 38
   },
   "consolidatedAvg": 30.56,
-  "consolidatedRank": 197,
+  "consolidatedRank": 196,
   "traction": {
-    "tractionRank": 215,
-    "tractionScore": 15,
-    "tractionReason": "October launch, regulator deployments undisclosed"
+    "tractionRank": 204,
+    "tractionScore": 21,
+    "tractionReason": "Six launch votes and no disclosed agency deployment"
   },
   "paths": {
     "memo": "fall2026/memos/particularity.md",

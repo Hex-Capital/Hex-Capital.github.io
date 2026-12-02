@@ -45,11 +45,11 @@
     "EXIT": 41
   },
   "consolidatedAvg": 34.56,
-  "consolidatedRank": 132,
+  "consolidatedRank": 131,
   "traction": {
-    "tractionRank": 229,
-    "tractionScore": 11,
-    "tractionReason": "Company bench tests, customer deployments undisclosed"
+    "tractionRank": 225,
+    "tractionScore": 14,
+    "tractionReason": "Shepherd-0 bench tests, with customer deployments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/shepherd-robotics.md",

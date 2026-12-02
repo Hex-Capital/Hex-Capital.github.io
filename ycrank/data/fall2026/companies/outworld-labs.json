@@ -40,11 +40,11 @@
     "EXIT": 35
   },
   "consolidatedAvg": 33.11,
-  "consolidatedRank": 154,
+  "consolidatedRank": 153,
   "traction": {
-    "tractionRank": 220,
-    "tractionScore": 13,
-    "tractionReason": "Horizon demo released, external adoption undisclosed"
+    "tractionRank": 202,
+    "tractionScore": 22,
+    "tractionReason": "Horizon demo launched, with 24 X followers and adoption undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/outworld-labs.md",

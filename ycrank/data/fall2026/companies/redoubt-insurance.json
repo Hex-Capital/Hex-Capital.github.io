@@ -42,11 +42,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 32.56,
-  "consolidatedRank": 165,
+  "consolidatedRank": 164,
   "traction": {
-    "tractionRank": 27,
-    "tractionScore": 68,
-    "tractionReason": "19 accounts, $37,600 in expected annual net commissions"
+    "tractionRank": 28,
+    "tractionScore": 65,
+    "tractionReason": "19 customer accounts and $37,600 in expected annual net commissions"
   },
   "paths": {
     "memo": "fall2026/memos/redoubt-insurance.md",

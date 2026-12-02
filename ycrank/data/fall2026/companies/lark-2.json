@@ -43,11 +43,11 @@
     "EXIT": 43
   },
   "consolidatedAvg": 33.33,
-  "consolidatedRank": 148,
+  "consolidatedRank": 147,
   "traction": {
-    "tractionRank": 124,
-    "tractionScore": 49,
-    "tractionReason": "Live distributor use at Interline Hardware, revenue undisclosed"
+    "tractionRank": 106,
+    "tractionScore": 48,
+    "tractionReason": "Interline Hardware deployment covering inventory workflows across 60,000+ items"
   },
   "paths": {
     "memo": "fall2026/memos/lark-2.md",

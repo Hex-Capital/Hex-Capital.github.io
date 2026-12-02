@@ -46,9 +46,9 @@
   "consolidatedAvg": 37.89,
   "consolidatedRank": 78,
   "traction": {
-    "tractionRank": 23,
-    "tractionScore": 71,
-    "tractionReason": "Paying customers reported, nearly all longer engagements expanded"
+    "tractionRank": 24,
+    "tractionScore": 67,
+    "tractionReason": "Paying customers with reported expansion across teams or projects"
   },
   "paths": {
     "memo": "fall2026/memos/workers-io.md",

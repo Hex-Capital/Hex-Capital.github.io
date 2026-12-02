@@ -44,11 +44,11 @@
     "EXIT": 48
   },
   "consolidatedAvg": 42.22,
-  "consolidatedRank": 30,
+  "consolidatedRank": 31,
   "traction": {
-    "tractionRank": 94,
-    "tractionScore": 54,
-    "tractionReason": "Original open-source project reports 10M+ downloads, paid tiers launched"
+    "tractionRank": 175,
+    "tractionScore": 34,
+    "tractionReason": "Code and Cloud launched, with current paid adoption undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/caveman.md",

@@ -43,11 +43,11 @@
     "EXIT": 41
   },
   "consolidatedAvg": 33.89,
-  "consolidatedRank": 141,
+  "consolidatedRank": 140,
   "traction": {
-    "tractionRank": 221,
-    "tractionScore": 13,
-    "tractionReason": "Company-run robotics test, customer deployments undisclosed"
+    "tractionRank": 224,
+    "tractionScore": 14,
+    "tractionReason": "Company-run Viper0 demonstration, with customer deployments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/runtime-si.md",

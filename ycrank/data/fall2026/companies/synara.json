@@ -44,11 +44,11 @@
     "EXIT": 41
   },
   "consolidatedAvg": 32.33,
-  "consolidatedRank": 171,
+  "consolidatedRank": 170,
   "traction": {
-    "tractionRank": 212,
-    "tractionScore": 15,
-    "tractionReason": "October monitoring launch, customer deployments undisclosed"
+    "tractionRank": 209,
+    "tractionScore": 19,
+    "tractionReason": "Monitoring service publicly launched, with customer usage undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/synara.md",

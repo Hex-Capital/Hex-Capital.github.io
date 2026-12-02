@@ -45,11 +45,11 @@
     "EXIT": 41
   },
   "consolidatedAvg": 30.78,
-  "consolidatedRank": 195,
+  "consolidatedRank": 194,
   "traction": {
-    "tractionRank": 148,
-    "tractionScore": 46,
-    "tractionReason": "Reported projects with a sugar producer and services marketplace"
+    "tractionRank": 145,
+    "tractionScore": 39,
+    "tractionReason": "Reported outcomes for an unnamed sugar producer and services marketplace"
   },
   "paths": {
     "memo": "fall2026/memos/opera.md",

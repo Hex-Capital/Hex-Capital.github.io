@@ -41,11 +41,11 @@
     "EXIT": 41
   },
   "consolidatedAvg": 42.78,
-  "consolidatedRank": 26,
+  "consolidatedRank": 27,
   "traction": {
-    "tractionRank": 195,
-    "tractionScore": 21,
-    "tractionReason": "Public self-serve launch, customer adoption undisclosed"
+    "tractionRank": 199,
+    "tractionScore": 23,
+    "tractionReason": "Self-serve product launched, with customer uptake undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/trylatent.md",

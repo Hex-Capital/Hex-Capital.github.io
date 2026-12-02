@@ -44,10 +44,10 @@
     "EXIT": 44
   },
   "consolidatedAvg": 41.78,
-  "consolidatedRank": 34,
+  "consolidatedRank": 35,
   "traction": {
-    "tractionRank": 52,
-    "tractionScore": 60,
+    "tractionRank": 39,
+    "tractionScore": 62,
     "tractionReason": "Paid pilots with regulated labs in the US and Europe"
   },
   "paths": {

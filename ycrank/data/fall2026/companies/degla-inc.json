@@ -44,11 +44,11 @@
     "EXIT": 42
   },
   "consolidatedAvg": 31.78,
-  "consolidatedRank": 181,
+  "consolidatedRank": 180,
   "traction": {
-    "tractionRank": 218,
-    "tractionScore": 14,
-    "tractionReason": "Chula Vista field demo, customer orders undisclosed"
+    "tractionRank": 212,
+    "tractionScore": 18,
+    "tractionReason": "Field demonstration at Chula Vista, with customer deployments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/degla-inc.md",

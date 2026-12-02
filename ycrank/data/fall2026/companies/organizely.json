@@ -44,11 +44,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 30.44,
-  "consolidatedRank": 199,
+  "consolidatedRank": 198,
   "traction": {
-    "tractionRank": 108,
-    "tractionScore": 52,
-    "tractionReason": "Factory ERP deployed across six states, paying count undisclosed"
+    "tractionRank": 135,
+    "tractionScore": 39,
+    "tractionReason": "Factory ERP deployments reported across six states, paying count undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/organizely.md",

@@ -43,11 +43,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 33,
-  "consolidatedRank": 157,
+  "consolidatedRank": 156,
   "traction": {
-    "tractionRank": 168,
-    "tractionScore": 41,
-    "tractionReason": "One named user testimonial, preorder count undisclosed"
+    "tractionRank": 159,
+    "tractionScore": 37,
+    "tractionReason": "One user testimonial and open preorders, with order count undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/rhem-labs.md",

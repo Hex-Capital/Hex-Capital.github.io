@@ -44,9 +44,9 @@
   "consolidatedAvg": 36.33,
   "consolidatedRank": 94,
   "traction": {
-    "tractionRank": 127,
-    "tractionScore": 49,
-    "tractionReason": "Some free users exceeded 100K tool calls each"
+    "tractionRank": 152,
+    "tractionScore": 38,
+    "tractionReason": "Some Roma 2.0 users connected 10+ agents"
   },
   "paths": {
     "memo": "fall2026/memos/roma.md",

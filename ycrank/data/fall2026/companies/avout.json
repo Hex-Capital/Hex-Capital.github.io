@@ -44,11 +44,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 28.56,
-  "consolidatedRank": 223,
+  "consolidatedRank": 222,
   "traction": {
-    "tractionRank": 136,
-    "tractionScore": 47,
-    "tractionReason": "Arranged $1.5M term sheet, funding and fees undisclosed"
+    "tractionRank": 127,
+    "tractionScore": 43,
+    "tractionReason": "Arranged a $1.5M data-center term sheet, closing undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/avout.md",

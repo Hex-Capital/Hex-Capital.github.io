@@ -45,11 +45,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 40.78,
-  "consolidatedRank": 39,
+  "consolidatedRank": 40,
   "traction": {
-    "tractionRank": 116,
-    "tractionScore": 51,
-    "tractionReason": "EY partnership, Swiss defense department engagement, 1.4K GitHub stars"
+    "tractionRank": 83,
+    "tractionScore": 54,
+    "tractionReason": "1.4K GitHub stars and reported EY and Swiss defense engagements"
   },
   "paths": {
     "memo": "fall2026/memos/0security.md",

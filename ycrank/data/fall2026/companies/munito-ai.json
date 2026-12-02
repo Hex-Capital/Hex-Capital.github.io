@@ -43,10 +43,10 @@
     "EXIT": 41
   },
   "consolidatedAvg": 41.22,
-  "consolidatedRank": 36,
+  "consolidatedRank": 37,
   "traction": {
-    "tractionRank": 146,
-    "tractionScore": 46,
+    "tractionRank": 94,
+    "tractionScore": 50,
     "tractionReason": "Live inference integrations with Opper AI and RouterPlus"
   },
   "paths": {

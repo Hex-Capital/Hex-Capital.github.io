@@ -44,11 +44,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 43.56,
-  "consolidatedRank": 20,
+  "consolidatedRank": 21,
   "traction": {
-    "tractionRank": 113,
-    "tractionScore": 52,
-    "tractionReason": "Named kernel-tool users include NVIDIA and Modal, hosted API launched"
+    "tractionRank": 95,
+    "tractionScore": 50,
+    "tractionReason": "Named kernel-tool adopters and hosted API carrying over existing balances"
   },
   "paths": {
     "memo": "fall2026/memos/rightnow.md",

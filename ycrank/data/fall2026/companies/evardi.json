@@ -43,11 +43,11 @@
     "EXIT": 41
   },
   "consolidatedAvg": 31.44,
-  "consolidatedRank": 184,
+  "consolidatedRank": 183,
   "traction": {
-    "tractionRank": 109,
-    "tractionScore": 52,
-    "tractionReason": "Deployments at utilities serving 10M+ people, contracts undisclosed"
+    "tractionRank": 92,
+    "tractionScore": 51,
+    "tractionReason": "Reported deployments at utilities serving 10M+ electricity customers"
   },
   "paths": {
     "memo": "fall2026/memos/evardi.md",

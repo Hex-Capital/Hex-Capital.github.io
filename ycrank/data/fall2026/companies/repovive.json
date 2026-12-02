@@ -45,9 +45,9 @@
   "consolidatedAvg": 39.11,
   "consolidatedRank": 59,
   "traction": {
-    "tractionRank": 39,
-    "tractionScore": 64,
-    "tractionReason": "$100K in signed contracts, separate $200K coding-data LOI"
+    "tractionRank": 40,
+    "tractionScore": 62,
+    "tractionReason": "$100K in signed formalization contracts and a separate $200K LOI"
   },
   "paths": {
     "memo": "fall2026/memos/repovive.md",

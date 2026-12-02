@@ -42,11 +42,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 34.67,
-  "consolidatedRank": 128,
+  "consolidatedRank": 127,
   "traction": {
     "tractionRank": 186,
-    "tractionScore": 25,
-    "tractionReason": "100+ customer discovery conversations, paid pilots undisclosed"
+    "tractionScore": 31,
+    "tractionReason": "100+ companies consulted, with pilot or customer uptake undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/kiwi.md",

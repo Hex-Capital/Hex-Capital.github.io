@@ -45,10 +45,10 @@
     "EXIT": 45
   },
   "consolidatedAvg": 44,
-  "consolidatedRank": 14,
+  "consolidatedRank": 15,
   "traction": {
-    "tractionRank": 155,
-    "tractionScore": 45,
+    "tractionRank": 146,
+    "tractionScore": 39,
     "tractionReason": "Unnamed teams reported switching to Graphide CI"
   },
   "paths": {

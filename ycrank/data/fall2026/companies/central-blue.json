@@ -45,9 +45,9 @@
   "consolidatedAvg": 27.89,
   "consolidatedRank": 227,
   "traction": {
-    "tractionRank": 175,
-    "tractionScore": 35,
-    "tractionReason": "Wave Motion demonstration planned, satellite prototype nearing completion"
+    "tractionRank": 185,
+    "tractionScore": 31,
+    "tractionReason": "Power-beaming prototype and planned demonstration with Wave Motion"
   },
   "paths": {
     "memo": "fall2026/memos/central-blue.md",

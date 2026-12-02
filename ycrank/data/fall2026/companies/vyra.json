@@ -45,11 +45,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 40.22,
-  "consolidatedRank": 43,
+  "consolidatedRank": 44,
   "traction": {
-    "tractionRank": 73,
-    "tractionScore": 57,
-    "tractionReason": "Reports 40M+ edited-content views, creator counter shows 104,982"
+    "tractionRank": 129,
+    "tractionScore": 42,
+    "tractionReason": "Reported 40M+ edited-content views and a named customer testimonial"
   },
   "paths": {
     "memo": "fall2026/memos/vyra.md",

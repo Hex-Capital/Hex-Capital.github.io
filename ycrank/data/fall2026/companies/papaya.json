@@ -47,9 +47,9 @@
   "consolidatedAvg": 39.89,
   "consolidatedRank": 46,
   "traction": {
-    "tractionRank": 31,
+    "tractionRank": 27,
     "tractionScore": 66,
-    "tractionReason": "First paying customers, 1.1M+ conversations analyzed"
+    "tractionReason": "First paying customers and 1.1M+ conversations analyzed"
   },
   "paths": {
     "memo": "fall2026/memos/papaya.md",

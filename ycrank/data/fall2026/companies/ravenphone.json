@@ -42,11 +42,11 @@
     "EXIT": 35
   },
   "consolidatedAvg": 30.78,
-  "consolidatedRank": 196,
+  "consolidatedRank": 195,
   "traction": {
     "tractionRank": 143,
-    "tractionScore": 46,
-    "tractionReason": "1,000+ inbound contacts, first test handsets delivered"
+    "tractionScore": 39,
+    "tractionReason": "1,000+ inbound contacts and first test handsets delivered"
   },
   "paths": {
     "memo": "fall2026/memos/ravenphone.md",

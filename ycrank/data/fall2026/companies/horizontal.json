@@ -43,11 +43,11 @@
     "EXIT": 38
   },
   "consolidatedAvg": 31.22,
-  "consolidatedRank": 189,
+  "consolidatedRank": 188,
   "traction": {
-    "tractionRank": 145,
-    "tractionScore": 46,
-    "tractionReason": "Reports working with international manufacturers and testing in operating plants"
+    "tractionRank": 151,
+    "tractionScore": 38,
+    "tractionReason": "Reports testing at operating plants, with customer identities undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/horizontal.md",

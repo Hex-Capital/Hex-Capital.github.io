@@ -45,11 +45,11 @@
     "EXIT": 40
   },
   "consolidatedAvg": 34.78,
-  "consolidatedRank": 126,
+  "consolidatedRank": 125,
   "traction": {
-    "tractionRank": 209,
-    "tractionScore": 15,
-    "tractionReason": "November product launch, customer pilots undisclosed"
+    "tractionRank": 205,
+    "tractionScore": 20,
+    "tractionReason": "Inspection product launched, with customer deployments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/hundred.md",

@@ -44,9 +44,9 @@
   "consolidatedAvg": 36.56,
   "consolidatedRank": 88,
   "traction": {
-    "tractionRank": 41,
-    "tractionScore": 63,
-    "tractionReason": "30 companies live at launch, $50-per-demo pricing"
+    "tractionRank": 67,
+    "tractionScore": 56,
+    "tractionReason": "30 companies live at launch, with paying customer count undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/adsideai.md",

@@ -43,11 +43,11 @@
     "EXIT": 47
   },
   "consolidatedAvg": 44.44,
-  "consolidatedRank": 12,
+  "consolidatedRank": 13,
   "traction": {
     "tractionRank": 22,
-    "tractionScore": 71,
-    "tractionReason": "Paying production customers and pilots across carriers, MGAs, TPAs"
+    "tractionScore": 68,
+    "tractionReason": "Paying production customers and active pilots across insurance buyers"
   },
   "paths": {
     "memo": "fall2026/memos/hesper-ai.md",

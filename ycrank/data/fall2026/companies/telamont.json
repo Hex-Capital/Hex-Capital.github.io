@@ -44,11 +44,11 @@
     "EXIT": 44
   },
   "consolidatedAvg": 33.89,
-  "consolidatedRank": 142,
+  "consolidatedRank": 141,
   "traction": {
-    "tractionRank": 87,
-    "tractionScore": 55,
-    "tractionReason": "Monitored $2B+ in construction projects, named contractor logos"
+    "tractionRank": 76,
+    "tractionScore": 54,
+    "tractionReason": "$2B+ in construction projects monitored and multiple named organizations listed"
   },
   "paths": {
     "memo": "fall2026/memos/telamont.md",

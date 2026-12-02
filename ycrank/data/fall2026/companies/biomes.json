@@ -45,7 +45,7 @@
   "traction": {
     "tractionRank": 238,
     "tractionScore": 0,
-    "tractionReason": "No disclosed customers or usage for current AI deployment business"
+    "tractionReason": "No disclosed customers, usage, or revenue for current AI deployment"
   },
   "paths": {
     "memo": "fall2026/memos/biomes.md",

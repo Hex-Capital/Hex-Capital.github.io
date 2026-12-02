@@ -44,11 +44,11 @@
     "EXIT": 45
   },
   "consolidatedAvg": 32,
-  "consolidatedRank": 176,
+  "consolidatedRank": 175,
   "traction": {
-    "tractionRank": 138,
-    "tractionScore": 47,
-    "tractionReason": "Fintech benchmark using customer data, separate insurer engagement reported"
+    "tractionRank": 142,
+    "tractionScore": 39,
+    "tractionReason": "Reported an unnamed fintech benchmark and work with an insurer"
   },
   "paths": {
     "memo": "fall2026/memos/lyon.md",

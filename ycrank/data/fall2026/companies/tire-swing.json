@@ -45,11 +45,11 @@
     "EXIT": 40
   },
   "consolidatedAvg": 30.22,
-  "consolidatedRank": 203,
+  "consolidatedRank": 202,
   "traction": {
-    "tractionRank": 56,
-    "tractionScore": 60,
-    "tractionReason": "Dozens of affordable-housing properties live across eight states"
+    "tractionRank": 68,
+    "tractionScore": 56,
+    "tractionReason": "Dozens of live affordable-housing properties across eight states"
   },
   "paths": {
     "memo": "fall2026/memos/tire-swing.md",

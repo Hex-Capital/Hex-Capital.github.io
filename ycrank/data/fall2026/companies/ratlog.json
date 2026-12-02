@@ -41,11 +41,11 @@
     "EXIT": 38
   },
   "consolidatedAvg": 28.78,
-  "consolidatedRank": 220,
+  "consolidatedRank": 219,
   "traction": {
-    "tractionRank": 64,
-    "tractionScore": 58,
-    "tractionReason": "$400M signed launch reservations, buyers and deposit terms undisclosed"
+    "tractionRank": 73,
+    "tractionScore": 55,
+    "tractionReason": "$400M in signed launch reservations, with deposits undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/ratlog.md",

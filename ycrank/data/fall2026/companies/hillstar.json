@@ -43,11 +43,11 @@
     "EXIT": 43
   },
   "consolidatedAvg": 33,
-  "consolidatedRank": 155,
+  "consolidatedRank": 154,
   "traction": {
-    "tractionRank": 104,
-    "tractionScore": 53,
-    "tractionReason": "Multiple utility sourcing case studies, payment terms undisclosed"
+    "tractionRank": 113,
+    "tractionScore": 47,
+    "tractionReason": "Multiple utility case studies, including a completed 22-bid evaluation"
   },
   "paths": {
     "memo": "fall2026/memos/hillstar.md",

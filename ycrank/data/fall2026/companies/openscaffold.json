@@ -44,9 +44,9 @@
   "consolidatedAvg": 36,
   "consolidatedRank": 100,
   "traction": {
-    "tractionRank": 152,
-    "tractionScore": 45,
-    "tractionReason": "Faraday CEO identified himself as customer, one pilot reported"
+    "tractionRank": 140,
+    "tractionScore": 39,
+    "tractionReason": "Faraday CEO identified himself as a customer, plus an unnamed pilot"
   },
   "paths": {
     "memo": "fall2026/memos/openscaffold.md",

@@ -45,11 +45,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 28.67,
-  "consolidatedRank": 222,
+  "consolidatedRank": 221,
   "traction": {
     "tractionRank": 233,
     "tractionScore": 8,
-    "tractionReason": "First farm under development, sales undisclosed"
+    "tractionReason": "First farm under development, with customer sales undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/lux-foods.md",

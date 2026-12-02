@@ -44,11 +44,11 @@
     "EXIT": 40
   },
   "consolidatedAvg": 33.67,
-  "consolidatedRank": 144,
+  "consolidatedRank": 143,
   "traction": {
-    "tractionRank": 134,
-    "tractionScore": 48,
-    "tractionReason": "Active pilot and live customer sites reported"
+    "tractionRank": 115,
+    "tractionScore": 46,
+    "tractionReason": "Active industrial pilot and reported live customer sites"
   },
   "paths": {
     "memo": "fall2026/memos/verno.md",

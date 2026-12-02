@@ -43,11 +43,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 32.33,
-  "consolidatedRank": 168,
+  "consolidatedRank": 167,
   "traction": {
-    "tractionRank": 224,
-    "tractionScore": 12,
-    "tractionReason": "Public launch, employee or employer adoption undisclosed"
+    "tractionRank": 237,
+    "tractionScore": 2,
+    "tractionReason": "Launch coverage only, with product adoption and revenue undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/championeffect-inc.md",

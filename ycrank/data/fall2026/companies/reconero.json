@@ -46,9 +46,9 @@
   "consolidatedAvg": 25.44,
   "consolidatedRank": 236,
   "traction": {
-    "tractionRank": 185,
-    "tractionScore": 26,
-    "tractionReason": "100+ officer interviews, unit beta tests for earlier product"
+    "tractionRank": 181,
+    "tractionScore": 33,
+    "tractionReason": "100+ officer discovery interviews, with current deployments undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/reconero.md",

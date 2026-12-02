@@ -45,11 +45,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 32.33,
-  "consolidatedRank": 167,
+  "consolidatedRank": 166,
   "traction": {
-    "tractionRank": 164,
-    "tractionScore": 43,
-    "tractionReason": "Managed teams onboarding without fees, company revenue attribution unspecified"
+    "tractionRank": 160,
+    "tractionScore": 37,
+    "tractionReason": "Managed team onboarding and reported document-processing use"
   },
   "paths": {
     "memo": "fall2026/memos/acyclic.md",

@@ -45,11 +45,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 32.67,
-  "consolidatedRank": 163,
+  "consolidatedRank": 162,
   "traction": {
-    "tractionRank": 147,
-    "tractionScore": 46,
-    "tractionReason": "Two unnamed client engagements, beta software billing disabled"
+    "tractionRank": 130,
+    "tractionScore": 42,
+    "tractionReason": "Two client engagements, with beta billing disabled"
   },
   "paths": {
     "memo": "fall2026/memos/primordiant.md",

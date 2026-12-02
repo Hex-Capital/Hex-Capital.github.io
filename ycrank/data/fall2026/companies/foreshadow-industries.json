@@ -44,11 +44,11 @@
     "EXIT": 40
   },
   "consolidatedAvg": 32.22,
-  "consolidatedRank": 172,
+  "consolidatedRank": 171,
   "traction": {
-    "tractionRank": 132,
-    "tractionScore": 48,
-    "tractionReason": "Three vessel integrations and repeated demonstrations, revenue undisclosed"
+    "tractionRank": 93,
+    "tractionScore": 51,
+    "tractionReason": "Three vessel integrations and repeated overnight demonstrations"
   },
   "paths": {
     "memo": "fall2026/memos/foreshadow-industries.md",

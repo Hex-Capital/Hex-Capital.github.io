@@ -46,9 +46,9 @@
   "consolidatedAvg": 35.11,
   "consolidatedRank": 121,
   "traction": {
-    "tractionRank": 62,
-    "tractionScore": 59,
-    "tractionReason": "100B+ tokens served daily across offerings, production training testimonial"
+    "tractionRank": 57,
+    "tractionScore": 58,
+    "tractionReason": "100B+ daily platform tokens and one reported customer post-training deployment"
   },
   "paths": {
     "memo": "fall2026/memos/openlake-technologies.md",

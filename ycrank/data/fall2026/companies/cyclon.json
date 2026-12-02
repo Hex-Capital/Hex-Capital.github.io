@@ -45,11 +45,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 29.56,
-  "consolidatedRank": 211,
+  "consolidatedRank": 210,
   "traction": {
-    "tractionRank": 200,
-    "tractionScore": 19,
-    "tractionReason": "$199 refundable reservations offered, order count undisclosed"
+    "tractionRank": 189,
+    "tractionScore": 29,
+    "tractionReason": "Open $199 refundable reservations, with reservation count undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/cyclon.md",

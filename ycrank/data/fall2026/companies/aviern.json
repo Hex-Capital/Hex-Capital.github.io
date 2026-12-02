@@ -44,11 +44,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 31.78,
-  "consolidatedRank": 180,
+  "consolidatedRank": 179,
   "traction": {
-    "tractionRank": 234,
-    "tractionScore": 8,
-    "tractionReason": "Cargo demonstrator flew 150+ autonomous miles, orders undisclosed"
+    "tractionRank": 214,
+    "tractionScore": 18,
+    "tractionReason": "Cargo demonstrator flew 150+ miles, with customer orders undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/aviern.md",

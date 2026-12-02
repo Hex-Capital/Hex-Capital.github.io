@@ -42,11 +42,11 @@
     "EXIT": 34
   },
   "consolidatedAvg": 28.78,
-  "consolidatedRank": 219,
+  "consolidatedRank": 218,
   "traction": {
-    "tractionRank": 191,
-    "tractionScore": 22,
-    "tractionReason": "Robot-station pilot bookings open, completed bookings undisclosed"
+    "tractionRank": 184,
+    "tractionScore": 32,
+    "tractionReason": "Robot-station pilot bookings open, with confirmed customers undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/kailash-labs.md",

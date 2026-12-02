@@ -44,11 +44,11 @@
     "EXIT": 46
   },
   "consolidatedAvg": 43,
-  "consolidatedRank": 24,
+  "consolidatedRank": 25,
   "traction": {
-    "tractionRank": 114,
-    "tractionScore": 52,
-    "tractionReason": "Pomerado exchanged 38,000+ messages, 3,907 weekly CLI downloads"
+    "tractionRank": 90,
+    "tractionScore": 51,
+    "tractionReason": "Pomerado exchanged 38,000+ messages and CLI reached 3,907 weekly downloads"
   },
   "paths": {
     "memo": "fall2026/memos/agent-relay.md",

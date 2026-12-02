@@ -45,11 +45,11 @@
     "EXIT": 43
   },
   "consolidatedAvg": 42.78,
-  "consolidatedRank": 25,
+  "consolidatedRank": 26,
   "traction": {
-    "tractionRank": 83,
-    "tractionScore": 56,
-    "tractionReason": "1.5M runs, 70% average weekly run growth, first satellite customer"
+    "tractionRank": 80,
+    "tractionScore": 54,
+    "tractionReason": "1.5M simulation runs and a first satellite customer"
   },
   "paths": {
     "memo": "fall2026/memos/simantic.md",

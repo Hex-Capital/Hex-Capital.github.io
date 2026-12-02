@@ -42,11 +42,11 @@
     "EXIT": 44
   },
   "consolidatedAvg": 34,
-  "consolidatedRank": 135,
+  "consolidatedRank": 134,
   "traction": {
-    "tractionRank": 71,
-    "tractionScore": 58,
-    "tractionReason": "First platform license in production, Confident Security deployment testimonial"
+    "tractionRank": 37,
+    "tractionScore": 63,
+    "tractionReason": "First commercial voice platform license in production, plus two deployment testimonials"
   },
   "paths": {
     "memo": "fall2026/memos/deepmark.md",

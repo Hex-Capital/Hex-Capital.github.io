@@ -42,11 +42,11 @@
     "EXIT": 38
   },
   "consolidatedAvg": 43.33,
-  "consolidatedRank": 22,
+  "consolidatedRank": 23,
   "traction": {
-    "tractionRank": 14,
-    "tractionScore": 74,
-    "tractionReason": "Revenue grew 40% in 30 days, 60,000+ organic users"
+    "tractionRank": 12,
+    "tractionScore": 75,
+    "tractionReason": "Revenue grew 40% over 30 days, with 60,000+ organic users"
   },
   "paths": {
     "memo": "fall2026/memos/summer-engine.md",

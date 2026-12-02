@@ -44,11 +44,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 31.44,
-  "consolidatedRank": 186,
+  "consolidatedRank": 185,
   "traction": {
-    "tractionRank": 199,
-    "tractionScore": 19,
-    "tractionReason": "$99 refundable reservations opened, order count undisclosed"
+    "tractionRank": 207,
+    "tractionScore": 20,
+    "tractionReason": "Reservations opened for future shipment, with deposits undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/stasis.md",

@@ -44,11 +44,11 @@
     "EXIT": 42
   },
   "consolidatedAvg": 34.56,
-  "consolidatedRank": 129,
+  "consolidatedRank": 128,
   "traction": {
-    "tractionRank": 149,
-    "tractionScore": 45,
-    "tractionReason": "Just Eat Takeaway testimonial, SnapLogic collaboration discussions"
+    "tractionRank": 139,
+    "tractionScore": 39,
+    "tractionReason": "One named Just Eat Takeaway testimonial, payment undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/armorer-labs.md",

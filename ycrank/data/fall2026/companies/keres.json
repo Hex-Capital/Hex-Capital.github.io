@@ -43,11 +43,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 28.67,
-  "consolidatedRank": 221,
+  "consolidatedRank": 220,
   "traction": {
-    "tractionRank": 236,
-    "tractionScore": 5,
-    "tractionReason": "Accelerator award, customer orders and revenue undisclosed"
+    "tractionRank": 215,
+    "tractionScore": 17,
+    "tractionReason": "Public product introduction, with commercial orders undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/keres.md",

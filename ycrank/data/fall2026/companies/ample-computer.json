@@ -44,11 +44,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 41.11,
-  "consolidatedRank": 37,
+  "consolidatedRank": 38,
   "traction": {
-    "tractionRank": 92,
+    "tractionRank": 81,
     "tractionScore": 54,
-    "tractionReason": "Over 4,000 users in 13 days, 5,000 at public launch"
+    "tractionReason": "5,000 users at public launch and two live application examples"
   },
   "paths": {
     "memo": "fall2026/memos/ample-computer.md",

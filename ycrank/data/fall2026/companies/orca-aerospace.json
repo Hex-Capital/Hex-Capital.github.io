@@ -45,9 +45,9 @@
   "consolidatedAvg": 35.78,
   "consolidatedRank": 103,
   "traction": {
-    "tractionRank": 63,
-    "tractionScore": 58,
-    "tractionReason": "Signed Orbital LOI worth up to $20M, Lyra integration study"
+    "tractionRank": 50,
+    "tractionScore": 60,
+    "tractionReason": "Signed Orbital LOI worth up to $20M"
   },
   "paths": {
     "memo": "fall2026/memos/orca-aerospace.md",

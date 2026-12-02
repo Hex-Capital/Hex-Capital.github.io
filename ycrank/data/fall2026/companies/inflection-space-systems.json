@@ -44,11 +44,11 @@
     "EXIT": 42
   },
   "consolidatedAvg": 30.89,
-  "consolidatedRank": 194,
+  "consolidatedRank": 193,
   "traction": {
-    "tractionRank": 180,
-    "tractionScore": 32,
-    "tractionReason": "First launch booked for 2028, customer orders undisclosed"
+    "tractionRank": 217,
+    "tractionScore": 17,
+    "tractionReason": "First launch booked for 2028, with spacecraft customers undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/inflection-space-systems.md",

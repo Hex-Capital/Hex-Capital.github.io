@@ -43,11 +43,11 @@
     "EXIT": 35
   },
   "consolidatedAvg": 28.56,
-  "consolidatedRank": 224,
+  "consolidatedRank": 223,
   "traction": {
-    "tractionRank": 203,
-    "tractionScore": 17,
-    "tractionReason": "Six public tasksets, external adoption undisclosed"
+    "tractionRank": 231,
+    "tractionScore": 10,
+    "tractionReason": "Six public tasksets, with current-product users undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/metalcraft.md",

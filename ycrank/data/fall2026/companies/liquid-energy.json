@@ -46,9 +46,9 @@
   "consolidatedAvg": 36.44,
   "consolidatedRank": 91,
   "traction": {
-    "tractionRank": 150,
-    "tractionScore": 45,
-    "tractionReason": "Unnamed inference-platform agreements, first go-live undisclosed"
+    "tractionRank": 161,
+    "tractionScore": 37,
+    "tractionReason": "Reported agreements with unnamed inference platforms, deployment status undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/liquid-energy.md",

@@ -45,11 +45,11 @@
     "EXIT": 44
   },
   "consolidatedAvg": 31.67,
-  "consolidatedRank": 182,
+  "consolidatedRank": 181,
   "traction": {
-    "tractionRank": 96,
-    "tractionScore": 54,
-    "tractionReason": "Deployed sensors across 40+ assets, up from 25+"
+    "tractionRank": 97,
+    "tractionScore": 50,
+    "tractionReason": "Sensor deployments grew from 25+ to 40+ assets"
   },
   "paths": {
     "memo": "fall2026/memos/talos-us.md",

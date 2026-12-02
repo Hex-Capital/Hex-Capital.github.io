@@ -42,11 +42,11 @@
     "EXIT": 42
   },
   "consolidatedAvg": 42.22,
-  "consolidatedRank": 31,
+  "consolidatedRank": 32,
   "traction": {
-    "tractionRank": 75,
-    "tractionScore": 57,
-    "tractionReason": "One signed production customer, 10B daily tokens platform-wide"
+    "tractionRank": 72,
+    "tractionScore": 55,
+    "tractionReason": "10B daily platform tokens and one signed production customer"
   },
   "paths": {
     "memo": "fall2026/memos/hopper.md",

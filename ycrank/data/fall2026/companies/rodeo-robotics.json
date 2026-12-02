@@ -44,11 +44,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 33,
-  "consolidatedRank": 158,
+  "consolidatedRank": 157,
   "traction": {
-    "tractionRank": 181,
-    "tractionScore": 31,
-    "tractionReason": "Customer deployments targeted for January 2027"
+    "tractionRank": 211,
+    "tractionScore": 19,
+    "tractionReason": "Initial customer deployments planned for January 2027"
   },
   "paths": {
     "memo": "fall2026/memos/rodeo-robotics.md",

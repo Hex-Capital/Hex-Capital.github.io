@@ -42,11 +42,11 @@
     "EXIT": 49
   },
   "consolidatedAvg": 43.67,
-  "consolidatedRank": 18,
+  "consolidatedRank": 19,
   "traction": {
     "tractionRank": 6,
     "tractionScore": 89,
-    "tractionReason": "$100K October revenue, 2,000+ parts shipped, repeat orders"
+    "tractionReason": "$100K October revenue, repeat orders, and 2,000+ parts shipped"
   },
   "paths": {
     "memo": "fall2026/memos/antropi-robotics.md",

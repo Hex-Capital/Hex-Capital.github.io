@@ -44,9 +44,9 @@
   "consolidatedAvg": 35.56,
   "consolidatedRank": 109,
   "traction": {
-    "tractionRank": 28,
-    "tractionScore": 68,
-    "tractionReason": "55 live facilities, monthly billing model, Responsive Health deployment"
+    "tractionRank": 26,
+    "tractionScore": 66,
+    "tractionReason": "55 live facilities and groupwide deployment at Responsive Health Management"
   },
   "paths": {
     "memo": "fall2026/memos/ascenix.md",

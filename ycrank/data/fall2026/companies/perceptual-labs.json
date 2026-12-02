@@ -42,11 +42,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 29.67,
-  "consolidatedRank": 209,
+  "consolidatedRank": 208,
   "traction": {
-    "tractionRank": 190,
-    "tractionScore": 22,
-    "tractionReason": "Current weight-editing waitlist opened November 17, size undisclosed"
+    "tractionRank": 179,
+    "tractionScore": 34,
+    "tractionReason": "Current product early-access waitlist, with signup count undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/perceptual-labs.md",

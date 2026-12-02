@@ -45,11 +45,11 @@
     "EXIT": 35
   },
   "consolidatedAvg": 33.22,
-  "consolidatedRank": 149,
+  "consolidatedRank": 148,
   "traction": {
-    "tractionRank": 192,
-    "tractionScore": 22,
-    "tractionReason": "Free early access launched, current-product user count undisclosed"
+    "tractionRank": 187,
+    "tractionScore": 30,
+    "tractionReason": "Free early access and about 1,500 X followers, adoption undisclosed"
   },
   "paths": {
     "memo": "fall2026/memos/flashdrive.md",

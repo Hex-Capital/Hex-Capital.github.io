@@ -45,11 +45,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 33.22,
-  "consolidatedRank": 150,
+  "consolidatedRank": 149,
   "traction": {
-    "tractionRank": 160,
-    "tractionScore": 44,
-    "tractionReason": "Grocery-partner pilots, household beta, 59 U.S. app ratings"
+    "tractionRank": 107,
+    "tractionScore": 48,
+    "tractionReason": "San Francisco household beta, grocery-partner pilots, and 59 iOS ratings"
   },
   "paths": {
     "memo": "fall2026/memos/trepo.md",

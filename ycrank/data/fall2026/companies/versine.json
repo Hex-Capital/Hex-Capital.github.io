@@ -45,11 +45,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 31.89,
-  "consolidatedRank": 179,
+  "consolidatedRank": 178,
   "traction": {
-    "tractionRank": 194,
-    "tractionScore": 21,
-    "tractionReason": "5+ Android downloads, payment activity undisclosed"
+    "tractionRank": 188,
+    "tractionScore": 30,
+    "tractionReason": "Five or more Android downloads after payments launch"
   },
   "paths": {
     "memo": "fall2026/memos/versine.md",

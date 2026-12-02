@@ -1,0 +1,60 @@
+{
+  "slug": "folsom-ai",
+  "name": "Folsom AI",
+  "oneLiner": "Folsom is world's most effective agent on cost per task",
+  "metadata": {
+    "website": "https://folsom.ai",
+    "yc_page": "https://www.ycombinator.com/companies/folsom-ai",
+    "batch": "Fall 2026 ([YC directory](https://www.ycombinator.com/companies/folsom-ai))",
+    "industry": "B2B / B2B -> Productivity",
+    "team_size": "2",
+    "location": "San Francisco, CA, USA",
+    "tags": "Developer Tools, Enterprise Software, Cloud Computing",
+    "yc_partner": "Aaron Epstein",
+    "emails": "adi@reasonmachines.com (CEO, [Adi Singh](https://www.adisingh.com/)), sven@reasonmachines.com (co-founder, [Sven Myhre on LinkedIn](https://www.linkedin.com/in/svemyh), via search snippet), founders@reasonmachines.com (investor inquiries, [Launch YC](https://www.ycombinator.com/launches/XUY-reason-the-most-efficient-agent-harness)), contact@reasonmachines.com (general and enterprise inquiries, [Folsom Contact](https://folsom.ai/contact)), founders@ara.so (prior Ara product feedback, [Ara Launch YC](https://www.ycombinator.com/launches/Qcm-ara-the-world-s-first-self-driving-ide))"
+  },
+  "tags": [
+    "Developer Tools",
+    "Enterprise Software",
+    "Cloud Computing"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-02T16:06:07.578Z",
+  "evalScores": {
+    "agi": {
+      "score": 25,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 66,
+      "maxScore": 100,
+      "tier": "Invest"
+    },
+    "exit": {
+      "score": 51,
+      "maxScore": 100,
+      "tier": "Neutral"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 25,
+    "HG": 66,
+    "EXIT": 51
+  },
+  "consolidatedAvg": 44.56,
+  "consolidatedRank": 10,
+  "traction": {
+    "tractionRank": 60,
+    "tractionScore": 57,
+    "tractionReason": "20,000 Reason users in four weeks and 300 active customer Slack channels"
+  },
+  "paths": {
+    "memo": "fall2026/memos/folsom-ai.md",
+    "evals": {
+      "agi": "fall2026/evals/agi/folsom-ai.md",
+      "hypergrowth": "fall2026/evals/hypergrowth/folsom-ai.md",
+      "exit": "fall2026/evals/exit/folsom-ai.md"
+    }
+  }
+}

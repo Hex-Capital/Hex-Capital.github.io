@@ -44,9 +44,9 @@
   "consolidatedAvg": 39.44,
   "consolidatedRank": 54,
   "traction": {
-    "tractionRank": 51,
-    "tractionScore": 61,
-    "tractionReason": "One reviewer reports paying roughly $69 monthly, 10,000+ builds"
+    "tractionRank": 74,
+    "tractionScore": 55,
+    "tractionReason": "10,000+ site builds and one reviewer reporting roughly $69 monthly"
   },
   "paths": {
     "memo": "fall2026/memos/theo.md",

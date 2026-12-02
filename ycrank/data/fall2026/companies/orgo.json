@@ -43,11 +43,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 43.78,
-  "consolidatedRank": 17,
+  "consolidatedRank": 18,
   "traction": {
-    "tractionRank": 30,
-    "tractionScore": 67,
-    "tractionReason": "1,000+ teams, thousands of production desktops, reported revenue generation"
+    "tractionRank": 31,
+    "tractionScore": 64,
+    "tractionReason": "1,000+ teams, thousands of production desktops, and reported revenue generation"
   },
   "paths": {
     "memo": "fall2026/memos/orgo.md",

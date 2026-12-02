@@ -92,7 +92,6 @@ function app() {
     },
 
     // Disagreement lookup
-    disagreementSet: new Set(),
 
     mobileLayout: false,
     expandedCompanySlug: null,
@@ -335,7 +334,6 @@ function app() {
         if (!resp.ok) {
           this.noBuildData = true;
           this.manifest = null;
-          this.disagreementSet = new Set();
           return;
         }
         const manifest = await resp.json();
@@ -358,9 +356,6 @@ function app() {
         } catch (e) { /* optional */ }
         if (loadId !== this._batchLoadId) return;
 
-        // Build disagreement set
-        this.disagreementSet = new Set(this.manifest.disagreements.map(d => d.company));
-
         // Clear caches
         this.mdCache = {};
         this._mdCacheSize = 0;
@@ -368,7 +363,6 @@ function app() {
       } catch (e) {
         if (loadId !== this._batchLoadId) return;
         this.manifest = null;
-        this.disagreementSet = new Set();
         this.noBuildData = true;
         console.error('Failed to load batch:', e);
       } finally {
@@ -625,16 +619,6 @@ function app() {
         // Default ascending for rank/name/tractionRank, descending for scores/avg
         sort.dir = (col === 'rank' || col === 'name' || col === 'ycPartner' || col === 'tractionRank') ? 1 : -1;
       }
-    },
-
-    isDisagreement(name) {
-      return this.disagreementSet.has(name);
-    },
-
-    getKeyTension(name) {
-      if (!this.manifest) return '';
-      const d = this.manifest.disagreements.find(d => d.company === name);
-      return d ? d.keyTension || '' : '';
     },
 
     getScoreTip(slug, evaluatorAbbr) {

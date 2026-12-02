@@ -751,7 +751,7 @@ main {
 
   .mobile-company-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) var(--score-columns,) var(--traction-column,) clamp(2.75rem, 14vw, 3.75rem);
+    grid-template-columns: minmax(0, 1fr) var(--score-columns,) var(--traction-column,) clamp(3.75rem, 15vw, 4rem);
     align-items: center;
     column-gap: 3px;
     padding-inline: 10px;
@@ -772,14 +772,17 @@ main {
   .mobile-company-columns > span:first-child { text-align: left; }
 
   .mobile-company-columns button {
-    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
     min-height: 44px;
+    white-space: nowrap;
   }
   .mobile-company-columns button[aria-pressed="true"] { color: var(--c-accent); }
   .mobile-sort-direction {
-    position: absolute;
-    inset-inline: 0;
-    bottom: 3px;
+    flex: none;
+    font-size: 0.625rem;
     line-height: 1;
   }
 
@@ -864,7 +867,7 @@ main {
   }
   .mobile-company-details.has-watchlist { padding-right: 34px; }
 
-  .mobile-company-facts { display: grid; grid-template-columns: minmax(40px, auto) 1fr 1fr; gap: 10px; }
+  .mobile-company-facts { display: grid; grid-template-columns: max-content minmax(0, 1.35fr) minmax(0, 1fr) max-content; gap: 10px; }
   .mobile-company-facts dt { color: var(--c-gray); }
   .mobile-company-facts dd { margin-top: 2px; font-weight: 600; overflow-wrap: anywhere; }
   .mobile-company-evidence { margin-top: 8px; color: var(--c-gray); overflow-wrap: anywhere; }

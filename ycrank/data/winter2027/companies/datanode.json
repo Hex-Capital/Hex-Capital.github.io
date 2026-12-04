@@ -1,0 +1,61 @@
+{
+  "slug": "datanode",
+  "name": "DataNode",
+  "oneLiner": "Quantitative intelligence layer for event risk",
+  "metadata": {
+    "website": "https://datanodelabs.com",
+    "yc_page": "https://www.ycombinator.com/companies/datanode",
+    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/datanode))",
+    "industry": "Fintech / Fintech",
+    "team_size": "3",
+    "founder_count": "2",
+    "location": "",
+    "tags": "Machine Learning, Analytics, Investments",
+    "yc_partner": "Brad Flora",
+    "emails": "hiring@datanodelabs.com for recruiting ([MIT Career Advising, Nov 2026](https://capd.mit.edu/jobs/datanode-quantitative-researcher-intern/)), support@datanodelabs.com for support ([Legit.Show’s snapshot of DataNode’s terms, Nov 2026](https://legit.show/s/datanodelabs-com), via search snippet)"
+  },
+  "tags": [
+    "Machine Learning",
+    "Analytics",
+    "Investments"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-03T23:56:43.228Z",
+  "evalScores": {
+    "agi": {
+      "score": 15,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 43,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 39,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 15,
+    "HG": 43,
+    "EXIT": 39
+  },
+  "consolidatedAvg": 30.67,
+  "consolidatedRank": 18,
+  "traction": {
+    "tractionRank": 25,
+    "tractionScore": 3,
+    "tractionReason": "46 X followers, no disclosed product usage or revenue"
+  },
+  "paths": {
+    "memo": "winter2027/memos/datanode.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/datanode.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/datanode.md",
+      "exit": "winter2027/evals/exit/datanode.md"
+    }
+  }
+}

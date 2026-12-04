@@ -39,8 +39,8 @@ function app() {
     search: '',
     acOpen: false,
     acIndex: -1,
-    desktopSort: { col: 'avg', dir: -1 },
-    mobileSort: { col: 'tractionRank', dir: 1 },
+    desktopSort: 'avg',
+    mobileSort: 'tractionRank',
     listReturn: null,
 
     // Company detail state
@@ -340,10 +340,10 @@ function app() {
         if (loadId !== this._batchLoadId) return;
         this.noBuildData = false;
         this.manifest = manifest;
-        if (previousEvaluators.some(p => p.abbr === this.desktopSort.col) && !this.evaluators.some(p => p.abbr === this.desktopSort.col)) {
-          this.desktopSort = { col: 'avg', dir: -1 };
+        if (previousEvaluators.some(p => p.abbr === this.desktopSort) && !this.evaluators.some(p => p.abbr === this.desktopSort)) {
+          this.desktopSort = 'avg';
         }
-        this.mobileSort = { col: this.hasMobileTraction ? 'tractionRank' : 'name', dir: 1 };
+        this.mobileSort = this.hasMobileTraction ? 'tractionRank' : 'name';
 
         // Load build metadata
         try {
@@ -463,12 +463,13 @@ function app() {
 
     // --- Dashboard ---
 
-    get activeSort() {
+    get sortCol() {
       return this.mobileLayout ? this.mobileSort : this.desktopSort;
     },
 
-    get sortCol() { return this.activeSort.col; },
-    get sortDir() { return this.activeSort.dir; },
+    get sortDir() {
+      return ['rank', 'name', 'ycPartner', 'tractionRank'].includes(this.sortCol) ? 1 : -1;
+    },
 
     get mobileEvaluators() {
       return this.evaluators.filter(thesis => this.manifest?.table.some(row => row.scores?.[thesis.abbr] != null));
@@ -479,6 +480,7 @@ function app() {
     },
 
     sortMobileBy(col) {
+      if (this.sortCol === col) return;
       this.sortBy(col);
       this.expandedCompanySlug = null;
       this.acOpen = false;
@@ -612,14 +614,8 @@ function app() {
     },
 
     sortBy(col) {
-      const sort = this.activeSort;
-      if (sort.col === col) {
-        sort.dir *= -1;
-      } else {
-        sort.col = col;
-        // Default ascending for rank/name/tractionRank, descending for scores/avg
-        sort.dir = (col === 'rank' || col === 'name' || col === 'ycPartner' || col === 'tractionRank') ? 1 : -1;
-      }
+      if (this.mobileLayout) this.mobileSort = col;
+      else this.desktopSort = col;
     },
 
     getScoreTip(slug, evaluatorAbbr) {

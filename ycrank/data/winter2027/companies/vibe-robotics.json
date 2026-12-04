@@ -1,0 +1,61 @@
+{
+  "slug": "vibe-robotics",
+  "name": "Vibe Robotics",
+  "oneLiner": "Robotics workforce for hotels",
+  "metadata": {
+    "website": "https://viberobotics.co",
+    "yc_page": "https://www.ycombinator.com/companies/vibe-robotics",
+    "batch": "[Winter 2027](https://www.ycombinator.com/companies/vibe-robotics)",
+    "industry": "Industrials / Industrials -> Manufacturing and Robotics",
+    "team_size": "4",
+    "founder_count": "Unknown",
+    "location": "San Francisco, CA, USA",
+    "tags": "Hard Tech, Robotics, AI",
+    "yc_partner": "Harshita Arora",
+    "emails": "archer.lin@viberobotics.org (Archer Lin, CEO, [Vibe Robotics GitHub](https://github.com/viberobotics))"
+  },
+  "tags": [
+    "Hard Tech",
+    "Robotics",
+    "AI"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-03T23:57:32.520Z",
+  "evalScores": {
+    "agi": {
+      "score": 32,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 41,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 42,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 32,
+    "HG": 41,
+    "EXIT": 42
+  },
+  "consolidatedAvg": 34.78,
+  "consolidatedRank": 14,
+  "traction": {
+    "tractionRank": 13,
+    "tractionScore": 49,
+    "tractionReason": "Hilton property pilot, work with Marriott- and IHG-branded properties"
+  },
+  "paths": {
+    "memo": "winter2027/memos/vibe-robotics.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/vibe-robotics.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/vibe-robotics.md",
+      "exit": "winter2027/evals/exit/vibe-robotics.md"
+    }
+  }
+}

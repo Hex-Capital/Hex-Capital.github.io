@@ -259,20 +259,20 @@
             <span>Company</span>
             <template x-for="thesis in mobileEvaluators" :key="thesis.slug">
               <button type="button" @click="sortMobileBy(thesis.abbr)" :aria-pressed="sortCol === thesis.abbr"
-                :aria-label="'Sort by ' + thesis.fullName + (sortCol === thesis.abbr ? (sortDir === -1 ? ', high to low' : ', low to high') : '')">
+                :aria-label="'Sort by ' + thesis.fullName + ', high to low'">
                 <span x-text="thesis.abbr === 'EXIT' ? 'Exit' : thesis.abbr"></span>
-                <span class="mobile-sort-direction" aria-hidden="true" x-show="sortCol === thesis.abbr" x-text="sortDir === -1 ? '↓' : '↑'"></span>
+                <span class="mobile-sort-direction" aria-hidden="true" x-show="sortCol === thesis.abbr">↓</span>
               </button>
             </template>
             <template x-if="hasMobileTraction">
               <button type="button" @click="sortMobileBy('tractionRank')" :aria-pressed="sortCol === 'tractionRank'"
-                :aria-label="'Sort by traction rank' + (sortCol === 'tractionRank' ? (sortDir === 1 ? ', best first' : ', best last') : '')">
-                <span>Traction</span><span class="mobile-sort-direction" aria-hidden="true" x-show="sortCol === 'tractionRank'" x-text="sortDir === 1 ? '↑' : '↓'"></span>
+                aria-label="Sort by traction rank, best first">
+                <span>Traction</span><span class="mobile-sort-direction" aria-hidden="true" x-show="sortCol === 'tractionRank'">↑</span>
               </button>
             </template>
             <button type="button" @click="sortMobileBy('revenue')" :aria-pressed="sortCol === 'revenue'"
-              :aria-label="'Sort by Slide ARR' + (sortCol === 'revenue' ? (sortDir === -1 ? ', high to low' : ', low to high') : '')">
-              <span>Slide ARR</span><span class="mobile-sort-direction" aria-hidden="true" x-show="sortCol === 'revenue'" x-text="sortDir === -1 ? '↓' : '↑'"></span>
+              aria-label="Sort by Slide ARR, high to low">
+              <span>Slide ARR</span><span class="mobile-sort-direction" aria-hidden="true" x-show="sortCol === 'revenue'">↓</span>
             </button>
           </div>
 
@@ -303,10 +303,10 @@
                 <template x-if="expandedCompanySlug === row.slug">
                   <div class="mobile-company-details" :class="{ 'has-watchlist': !staticMode }">
                     <dl class="mobile-company-facts">
+                      <div><dt>Memo Date</dt><dd x-text="row.memoDate ? formatMemoDate(row.memoDate) : '–'"></dd></div>
                       <div><dt>Hires</dt><dd x-text="row.hires ?? '–'"></dd></div>
                       <div><dt>YC partner</dt><dd x-text="row.ycPartner || '–'"></dd></div>
                       <div><dt>ARR</dt><dd x-text="reportedArr(row.tractionReason) || '–'"></dd></div>
-                      <div><dt>Memo Date</dt><dd x-text="row.memoDate ? formatMemoDate(row.memoDate) : '–'"></dd></div>
                     </dl>
                     <p class="mobile-company-evidence" x-show="row.tractionReason" x-text="row.tractionReason"></p>
                     <p class="mobile-company-evidence" x-show="!staticMode && getPipelineStage(row.slug)"

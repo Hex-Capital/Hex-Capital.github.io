@@ -1,0 +1,62 @@
+{
+  "slug": "render",
+  "name": "Render",
+  "oneLiner": "AI CMO that puts marketing on autopilot",
+  "metadata": {
+    "website": "https://tryrender.ai/",
+    "yc_page": "https://www.ycombinator.com/companies/render",
+    "batch": "Winter 2027",
+    "industry": "B2B / B2B -> Marketing",
+    "team_size": "3",
+    "founder_count": "1",
+    "location": "San Francisco, CA, USA",
+    "tags": "B2B, Marketing, Advertising, AI",
+    "yc_partner": "Ankit Gupta",
+    "emails": "support@tryrender.ai (customer support and privacy requests, [Render Privacy Policy](https://tryrender.ai/privacy))"
+  },
+  "tags": [
+    "B2B",
+    "Marketing",
+    "Advertising",
+    "AI"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-03T23:56:37.296Z",
+  "evalScores": {
+    "agi": {
+      "score": 38,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 75,
+      "maxScore": 100,
+      "tier": "Invest"
+    },
+    "exit": {
+      "score": 43,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 38,
+    "HG": 75,
+    "EXIT": 43
+  },
+  "consolidatedAvg": 47.78,
+  "consolidatedRank": 1,
+  "traction": {
+    "tractionRank": 1,
+    "tractionScore": 98,
+    "tractionReason": "$2M ARR, 1,200+ paying businesses, 50% monthly growth"
+  },
+  "paths": {
+    "memo": "winter2027/memos/render.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/render.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/render.md",
+      "exit": "winter2027/evals/exit/render.md"
+    }
+  }
+}

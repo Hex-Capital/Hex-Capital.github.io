@@ -1,0 +1,63 @@
+{
+  "slug": "risklytics",
+  "name": "Risklytics",
+  "oneLiner": "Insurance for Frontier Tech",
+  "metadata": {
+    "website": "https://www.risklytics.com",
+    "yc_page": "https://www.ycombinator.com/companies/risklytics",
+    "batch": "Winter 2027 ([YC directory](https://www.ycombinator.com/companies/risklytics))",
+    "industry": "Fintech / Fintech -> Insurance",
+    "team_size": "2",
+    "founder_count": "2",
+    "location": "San Francisco, CA, USA",
+    "tags": "Hardware, Machine Learning, B2B, Insurance, AI",
+    "yc_partner": "Ankit Gupta",
+    "emails": "alex@risklytics.com (Alexander Risio, [Launch HN](https://news.ycombinator.com/item?id=49451495)), hello@risklyticsteam.com (general inquiries, [Risklytics Contact](https://www.risklytics.com/contact/))"
+  },
+  "tags": [
+    "Hardware",
+    "Machine Learning",
+    "B2B",
+    "Insurance",
+    "AI"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-04T00:08:17.872Z",
+  "evalScores": {
+    "agi": {
+      "score": 21,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 35,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 40,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 21,
+    "HG": 35,
+    "EXIT": 40
+  },
+  "consolidatedAvg": 29.67,
+  "consolidatedRank": 23,
+  "traction": {
+    "tractionRank": 9,
+    "tractionScore": 60,
+    "tractionReason": "Placed coverage for three companies in one week through commission-based brokerage"
+  },
+  "paths": {
+    "memo": "winter2027/memos/risklytics.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/risklytics.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/risklytics.md",
+      "exit": "winter2027/evals/exit/risklytics.md"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "agentweb",
+  "name": "AgentWeb",
+  "oneLiner": "we build reliable web infrastructure for agents",
+  "metadata": {
+    "website": "https://www.agentweb.us",
+    "yc_page": "https://www.ycombinator.com/companies/agentweb",
+    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/agentweb))",
+    "industry": "B2B / B2B -> Infrastructure",
+    "team_size": "4",
+    "founder_count": "2",
+    "location": "London, England, United Kingdom",
+    "tags": "Infrastructure, APIs",
+    "yc_partner": "Ankit Gupta",
+    "emails": "egor.kzmv@gmail.com, Egor Kuzmichev’s published Relay developer contact ([Chrome Web Store](https://chromewebstore.google.com/detail/agentweb-relay/mmmenkiiajagmejcnoganfjnkhfpkdfj)); support@agentweb.us, shared support and sales inquiries ([AgentWeb Pricing](https://www.agentweb.us/pricing))"
+  },
+  "tags": [
+    "Infrastructure",
+    "APIs"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-04T00:01:22.554Z",
+  "evalScores": {
+    "agi": {
+      "score": 23,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 57,
+      "maxScore": 100,
+      "tier": "Neutral"
+    },
+    "exit": {
+      "score": 43,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 23,
+    "HG": 57,
+    "EXIT": 43
+  },
+  "consolidatedAvg": 38.44,
+  "consolidatedRank": 8,
+  "traction": {
+    "tractionRank": 10,
+    "tractionScore": 57,
+    "tractionReason": "510,000+ reported agent runs, named outreach user, paid usage undisclosed"
+  },
+  "paths": {
+    "memo": "winter2027/memos/agentweb.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/agentweb.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/agentweb.md",
+      "exit": "winter2027/evals/exit/agentweb.md"
+    }
+  }
+}

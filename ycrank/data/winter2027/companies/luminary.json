@@ -1,0 +1,61 @@
+{
+  "slug": "luminary",
+  "name": "Luminary",
+  "oneLiner": "AI CEO that leads human & agent teams on company-wide missions",
+  "metadata": {
+    "website": "https://meetluminary.ai/",
+    "yc_page": "https://www.ycombinator.com/companies/luminary",
+    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/luminary))",
+    "industry": "B2B / B2B",
+    "team_size": "2",
+    "founder_count": "2",
+    "location": "San Francisco, CA, USA",
+    "tags": "Operations, AI, AI Assistant",
+    "yc_partner": "Diana Hu",
+    "emails": "founders@meetluminary.ai, shared founder inbox ([YC-linked Crunchbase profile](https://www.crunchbase.com/organization/luminary-f9b3))"
+  },
+  "tags": [
+    "Operations",
+    "AI",
+    "AI Assistant"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-03T23:57:12.581Z",
+  "evalScores": {
+    "agi": {
+      "score": 18,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 38,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 36,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 18,
+    "HG": 38,
+    "EXIT": 36
+  },
+  "consolidatedAvg": 28.67,
+  "consolidatedRank": 24,
+  "traction": {
+    "tractionRank": 15,
+    "tractionScore": 44,
+    "tractionReason": "PitchBook reports revenue without figures, waitlist and direct onboarding invitations"
+  },
+  "paths": {
+    "memo": "winter2027/memos/luminary.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/luminary.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/luminary.md",
+      "exit": "winter2027/evals/exit/luminary.md"
+    }
+  }
+}

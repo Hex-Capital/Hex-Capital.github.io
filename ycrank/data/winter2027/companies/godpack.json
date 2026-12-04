@@ -1,0 +1,59 @@
+{
+  "slug": "godpack",
+  "name": "Godpack",
+  "oneLiner": "Internet money.",
+  "metadata": {
+    "website": "http://godpack.com",
+    "yc_page": "https://www.ycombinator.com/companies/godpack",
+    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/godpack))",
+    "industry": "Consumer / Consumer",
+    "team_size": "3",
+    "founder_count": "2",
+    "location": "New York City, NY, USA",
+    "tags": "Consumer",
+    "yc_partner": "Diana Hu",
+    "emails": "support@godpack.gg, customer support and terms inquiries ([Godpack Terms, Nov 14, 2026, via search snippet](https://godpack.com/?p=terms))"
+  },
+  "tags": [
+    "Consumer"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-04T00:02:41.076Z",
+  "evalScores": {
+    "agi": {
+      "score": 23,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 70,
+      "maxScore": 100,
+      "tier": "Invest"
+    },
+    "exit": {
+      "score": 32,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 23,
+    "HG": 70,
+    "EXIT": 32
+  },
+  "consolidatedAvg": 39.11,
+  "consolidatedRank": 6,
+  "traction": {
+    "tractionRank": 2,
+    "tractionScore": 92,
+    "tractionReason": "$2.5M+ pack spend, 240,000+ purchases, 2,102 paid Master openings in ten days"
+  },
+  "paths": {
+    "memo": "winter2027/memos/godpack.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/godpack.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/godpack.md",
+      "exit": "winter2027/evals/exit/godpack.md"
+    }
+  }
+}

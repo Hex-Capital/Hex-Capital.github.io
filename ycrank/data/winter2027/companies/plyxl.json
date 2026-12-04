@@ -1,0 +1,62 @@
+{
+  "slug": "plyxl",
+  "name": "Plyxl",
+  "oneLiner": "The fastest, most affordable way to get custom business software",
+  "metadata": {
+    "website": "https://plyxl.com/",
+    "yc_page": "https://www.ycombinator.com/companies/plyxl",
+    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/plyxl))",
+    "industry": "B2B / B2B -> Operations",
+    "team_size": "4",
+    "founder_count": "4",
+    "location": "San Francisco, CA, USA",
+    "tags": "B2B, Manufacturing, Enterprise, AI",
+    "yc_partner": "Harshita Arora",
+    "emails": "nirmay@plyxl.com, CEO ([Company Launch Tracker, Nov 2026](https://companylaunchtracker.substack.com/p/company-launch-tracker-123)); nirek@plyxl.com, CTO ([LinkedIn, via search snippet](https://ca.linkedin.com/in/nirekshetty)); team@plyxl.com, shared contact and privacy inbox ([Plyxl Privacy, Nov 2026](https://plyxl.com/privacy))"
+  },
+  "tags": [
+    "B2B",
+    "Manufacturing",
+    "Enterprise",
+    "AI"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-04T00:03:49.934Z",
+  "evalScores": {
+    "agi": {
+      "score": 34,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 42,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 37,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 34,
+    "HG": 42,
+    "EXIT": 37
+  },
+  "consolidatedAvg": 33.89,
+  "consolidatedRank": 16,
+  "traction": {
+    "tractionRank": 16,
+    "tractionScore": 42,
+    "tractionReason": "Developing costing-calculator pricing with first shops, payments undisclosed"
+  },
+  "paths": {
+    "memo": "winter2027/memos/plyxl.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/plyxl.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/plyxl.md",
+      "exit": "winter2027/evals/exit/plyxl.md"
+    }
+  }
+}

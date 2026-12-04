@@ -1,0 +1,60 @@
+{
+  "slug": "colony",
+  "name": "Colony",
+  "oneLiner": "Long-range drone network for world data collection",
+  "metadata": {
+    "website": "https://colony.tech",
+    "yc_page": "https://www.ycombinator.com/companies/colony",
+    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/colony))",
+    "industry": "Industrials / Industrials -> Drones",
+    "team_size": "3",
+    "founder_count": "3",
+    "location": "Waterloo, ON, Canada",
+    "tags": "Drones, Aerospace",
+    "yc_partner": "Harshita Arora",
+    "emails": "partnerships@colony.tech ([Colony Partnerships](https://colony.tech/partnerships), [Colony Recruitment](https://colony.tech/recruitment), shared partnership and recruiting inbox)"
+  },
+  "tags": [
+    "Drones",
+    "Aerospace"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-04T00:03:09.678Z",
+  "evalScores": {
+    "agi": {
+      "score": 18,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 37,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 36,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 18,
+    "HG": 37,
+    "EXIT": 36
+  },
+  "consolidatedAvg": 28.33,
+  "consolidatedRank": 25,
+  "traction": {
+    "tractionRank": 22,
+    "tractionScore": 14,
+    "tractionReason": "Trinity test flight reported, no disclosed current-product customer deployments"
+  },
+  "paths": {
+    "memo": "winter2027/memos/colony.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/colony.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/colony.md",
+      "exit": "winter2027/evals/exit/colony.md"
+    }
+  }
+}

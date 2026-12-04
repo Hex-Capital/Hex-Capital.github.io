@@ -1,0 +1,59 @@
+{
+  "slug": "tesser",
+  "name": "Tesser",
+  "oneLiner": "Disposable cloud VMs for development",
+  "metadata": {
+    "website": "https://tesser.sh/",
+    "yc_page": "https://www.ycombinator.com/companies/tesser",
+    "batch": "Winter 2027",
+    "industry": "B2B / B2B -> Infrastructure",
+    "team_size": "2",
+    "founder_count": "2",
+    "location": "",
+    "tags": "Developer Tools",
+    "yc_partner": "Vivian Midha Shen",
+    "emails": "jeffrey@tesser.sh (Jeffrey Lin, CEO and company contact, [Tesser](https://tesser.sh/), [Lin’s profile](https://www.jeffreylin.dev/))"
+  },
+  "tags": [
+    "Developer Tools"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-04T00:03:10.662Z",
+  "evalScores": {
+    "agi": {
+      "score": 19,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 68,
+      "maxScore": 100,
+      "tier": "Invest"
+    },
+    "exit": {
+      "score": 41,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 19,
+    "HG": 68,
+    "EXIT": 41
+  },
+  "consolidatedAvg": 40.56,
+  "consolidatedRank": 4,
+  "traction": {
+    "tractionRank": 18,
+    "tractionScore": 29,
+    "tractionReason": "Public launch drew 44,000 post views, customer usage undisclosed"
+  },
+  "paths": {
+    "memo": "winter2027/memos/tesser.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/tesser.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/tesser.md",
+      "exit": "winter2027/evals/exit/tesser.md"
+    }
+  }
+}

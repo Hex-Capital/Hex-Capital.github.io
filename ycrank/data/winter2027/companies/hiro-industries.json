@@ -1,0 +1,60 @@
+{
+  "slug": "hiro-industries",
+  "name": "HIRO Industries",
+  "oneLiner": "We’re building an American robotics platform, starting with Origin,…",
+  "metadata": {
+    "website": "https://hiroindustries.com",
+    "yc_page": "https://www.ycombinator.com/companies/hiro-industries",
+    "batch": "Winter 2027",
+    "industry": "Industrials / Industrials -> Manufacturing and Robotics",
+    "team_size": "2",
+    "founder_count": "2",
+    "location": "San Francisco, CA, USA",
+    "tags": "Hardware, AI",
+    "yc_partner": "Gustaf Alstromer",
+    "emails": "contact@hiroindustries.com (general and press, [HIRO Contact](https://hiroindustries.com/contact/) and [About](https://hiroindustries.com/about/)), privacy@hiroindustries.com (privacy and unsubscribe requests, [HIRO Privacy Policy](https://hiroindustries.com/privacy/))"
+  },
+  "tags": [
+    "Hardware",
+    "AI"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-03T23:55:34.552Z",
+  "evalScores": {
+    "agi": {
+      "score": 39,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 40,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 36,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 39,
+    "HG": 40,
+    "EXIT": 36
+  },
+  "consolidatedAvg": 34,
+  "consolidatedRank": 15,
+  "traction": {
+    "tractionRank": 17,
+    "tractionScore": 40,
+    "tractionReason": "Early partners using Base Station preview, refundable reservation count undisclosed"
+  },
+  "paths": {
+    "memo": "winter2027/memos/hiro-industries.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/hiro-industries.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/hiro-industries.md",
+      "exit": "winter2027/evals/exit/hiro-industries.md"
+    }
+  }
+}

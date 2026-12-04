@@ -1,0 +1,61 @@
+{
+  "slug": "asterline",
+  "name": "Asterline",
+  "oneLiner": "Quantitative trading of prediction markets",
+  "metadata": {
+    "website": "https://asterlinetrading.com",
+    "yc_page": "https://www.ycombinator.com/companies/asterline",
+    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/asterline))",
+    "industry": "Fintech / Fintech -> Asset Management",
+    "team_size": "2",
+    "founder_count": "2",
+    "location": "New York City, NY, USA",
+    "tags": "Fintech, Finance, Trading",
+    "yc_partner": "Vivian Midha Shen",
+    "emails": "andrewboova11@gmail.com, Andrew Boova’s published professional contact ([GitHub research portfolio](https://github.com/aboova1/ResearchRepo)); contact@asterlinetrading.com, general inquiries and privacy requests ([Asterline](https://asterlinetrading.com/), [Asterline Privacy](https://asterlinetrading.com/privacy))"
+  },
+  "tags": [
+    "Fintech",
+    "Finance",
+    "Trading"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-03T23:56:32.308Z",
+  "evalScores": {
+    "agi": {
+      "score": 15,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 38,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 34,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 15,
+    "HG": 38,
+    "EXIT": 34
+  },
+  "consolidatedAvg": 27.33,
+  "consolidatedRank": 26,
+  "traction": {
+    "tractionRank": 23,
+    "tractionScore": 8,
+    "tractionReason": "Student-group collaborations, no disclosed trading revenue"
+  },
+  "paths": {
+    "memo": "winter2027/memos/asterline.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/asterline.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/asterline.md",
+      "exit": "winter2027/evals/exit/asterline.md"
+    }
+  }
+}

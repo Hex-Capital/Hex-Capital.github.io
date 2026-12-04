@@ -1,0 +1,60 @@
+{
+  "slug": "infinilearn",
+  "name": "Infinilearn",
+  "oneLiner": "Infinilearn is a math RPG for 3rd–9th graders.",
+  "metadata": {
+    "website": "http://infinilearn.com",
+    "yc_page": "https://www.ycombinator.com/companies/infinilearn",
+    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/infinilearn))",
+    "industry": "Education / Education",
+    "team_size": "0",
+    "founder_count": "1",
+    "location": "",
+    "tags": "Education, Gaming",
+    "yc_partner": "Brad Flora",
+    "emails": "adrian@infinilearn.com — founder, school demos, privacy and accessibility ([Infinilearn teacher guide](https://www.infinilearn.com/teachers), [privacy policy via search snippet](https://play.infinilearn.com/privacy?lang=en), [accessibility report](https://www.infinilearn.com/accessibility))"
+  },
+  "tags": [
+    "Education",
+    "Gaming"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-03T23:56:43.976Z",
+  "evalScores": {
+    "agi": {
+      "score": 22,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 58,
+      "maxScore": 100,
+      "tier": "Neutral"
+    },
+    "exit": {
+      "score": 41,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 22,
+    "HG": 58,
+    "EXIT": 41
+  },
+  "consolidatedAvg": 37.89,
+  "consolidatedRank": 9,
+  "traction": {
+    "tractionRank": 6,
+    "tractionScore": 70,
+    "tractionReason": "100,000+ RPG signups, 2M+ math problems solved, first paying user reported"
+  },
+  "paths": {
+    "memo": "winter2027/memos/infinilearn.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/infinilearn.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/infinilearn.md",
+      "exit": "winter2027/evals/exit/infinilearn.md"
+    }
+  }
+}

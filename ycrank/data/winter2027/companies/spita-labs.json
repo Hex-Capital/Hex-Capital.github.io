@@ -1,0 +1,62 @@
+{
+  "slug": "spita-labs",
+  "name": "SPITA Labs",
+  "oneLiner": "Networking for power and data in robots and servers",
+  "metadata": {
+    "website": "https://www.spitalabs.com",
+    "yc_page": "https://www.ycombinator.com/companies/spita-labs",
+    "batch": "Winter 2027",
+    "industry": "Industrials / Industrials -> Manufacturing and Robotics",
+    "team_size": "0",
+    "founder_count": "3",
+    "location": "",
+    "tags": "Developer Tools, Hardware, Robotics, Aerospace",
+    "yc_partner": "Vivian Midha Shen",
+    "emails": "sparcdevsys@gmail.com (SPARC inquiries, [Legit.Show](https://legit.show/s/spitalabs-com), Nov 2026 via search snippet)"
+  },
+  "tags": [
+    "Developer Tools",
+    "Hardware",
+    "Robotics",
+    "Aerospace"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-04T00:02:33.841Z",
+  "evalScores": {
+    "agi": {
+      "score": 18,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 42,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 39,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 18,
+    "HG": 42,
+    "EXIT": 39
+  },
+  "consolidatedAvg": 31,
+  "consolidatedRank": 17,
+  "traction": {
+    "tractionRank": 26,
+    "tractionScore": 1,
+    "tractionReason": "No disclosed customers, pilots, or revenue"
+  },
+  "paths": {
+    "memo": "winter2027/memos/spita-labs.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/spita-labs.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/spita-labs.md",
+      "exit": "winter2027/evals/exit/spita-labs.md"
+    }
+  }
+}

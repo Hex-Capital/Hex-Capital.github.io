@@ -1,0 +1,63 @@
+{
+  "slug": "rook-space",
+  "name": "Rook Space",
+  "oneLiner": "Unlocking fast laser downlink for satellites",
+  "metadata": {
+    "website": "",
+    "yc_page": "https://www.ycombinator.com/companies/rook-space",
+    "batch": "Winter 2027",
+    "industry": "Industrials / Industrials -> Aviation and Space",
+    "team_size": "0",
+    "founder_count": "2",
+    "location": "San Francisco, CA, USA",
+    "tags": "Hard Tech, Hardware, Space Exploration, Satellites, Telecommunications",
+    "yc_partner": "Vivian Midha Shen",
+    "emails": "No public data found"
+  },
+  "tags": [
+    "Hard Tech",
+    "Hardware",
+    "Space Exploration",
+    "Satellites",
+    "Telecommunications"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-04T00:02:19.080Z",
+  "evalScores": {
+    "agi": {
+      "score": 16,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 39,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 29,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 16,
+    "HG": 39,
+    "EXIT": 29
+  },
+  "consolidatedAvg": 26.22,
+  "consolidatedRank": 27,
+  "traction": {
+    "tractionRank": 27,
+    "tractionScore": 0,
+    "tractionReason": "YC directory listing only, no disclosed commercial activity"
+  },
+  "paths": {
+    "memo": "winter2027/memos/rook-space.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/rook-space.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/rook-space.md",
+      "exit": "winter2027/evals/exit/rook-space.md"
+    }
+  }
+}

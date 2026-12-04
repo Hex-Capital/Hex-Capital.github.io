@@ -1,0 +1,60 @@
+{
+  "slug": "clusy-inc",
+  "name": "Clusy Inc.",
+  "oneLiner": "Portable, stateful compute for AI training",
+  "metadata": {
+    "website": "https://fluid.sh/",
+    "yc_page": "https://www.ycombinator.com/companies/clusy-inc",
+    "batch": "Winter 2027",
+    "industry": "B2B / B2B -> Infrastructure",
+    "team_size": "0",
+    "founder_count": "3",
+    "location": "San Francisco, CA, USA",
+    "tags": "AIOps, Infrastructure",
+    "yc_partner": "Vivian Midha Shen",
+    "emails": "ju@clusy.io (CEO), fouzil@clusy.io (CPO), eldar@clusy.io (CTO) ([SOMA author affiliations](https://arxiv.org/html/2611.35142v1), Nov 2026), hi@clusy.io (product feedback) ([Fluid launch post](https://www.clusy.io/blog/portal-is-live), Nov 2026), support@clusy.io (support), legal@clusy.io (legal), privacy@clusy.io (privacy), security@clusy.io (security) ([Clusy Terms](https://www.clusy.io/terms-of-use))"
+  },
+  "tags": [
+    "AIOps",
+    "Infrastructure"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-03T23:57:12.587Z",
+  "evalScores": {
+    "agi": {
+      "score": 46,
+      "maxScore": 150,
+      "tier": "Neutral"
+    },
+    "hypergrowth": {
+      "score": 53,
+      "maxScore": 100,
+      "tier": "Neutral"
+    },
+    "exit": {
+      "score": 46,
+      "maxScore": 100,
+      "tier": "Neutral"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 46,
+    "HG": 53,
+    "EXIT": 46
+  },
+  "consolidatedAvg": 43.22,
+  "consolidatedRank": 2,
+  "traction": {
+    "tractionRank": 14,
+    "tractionScore": 46,
+    "tractionReason": "Fluid’s earlier Portal release recorded 2,000+ Python jobs"
+  },
+  "paths": {
+    "memo": "winter2027/memos/clusy-inc.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/clusy-inc.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/clusy-inc.md",
+      "exit": "winter2027/evals/exit/clusy-inc.md"
+    }
+  }
+}

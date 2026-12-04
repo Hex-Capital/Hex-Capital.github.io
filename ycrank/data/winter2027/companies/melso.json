@@ -1,0 +1,61 @@
+{
+  "slug": "melso",
+  "name": "Melso",
+  "oneLiner": "Self-driving accounting, tax and payroll",
+  "metadata": {
+    "website": "https://melso.ai",
+    "yc_page": "https://www.ycombinator.com/companies/melso",
+    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/melso))",
+    "industry": "B2B / B2B -> Finance and Accounting",
+    "team_size": "4",
+    "founder_count": "1",
+    "location": "Barcelona, CT, Spain",
+    "tags": "Fintech, SaaS, AI",
+    "yc_partner": "Gustaf Alstromer",
+    "emails": "albert@salgueda.com, CEO ([founder website](https://albertsalgueda.com/)), hello@melso.ai, Partner API ([Melso API](https://melso.ai/api)), melso@melso.ai, general contact ([Melso’s Trustpilot profile](https://es.trustpilot.com/review/melso.ai)), privacy@melso.ai, privacy ([Privacy Policy](https://melso.ai/privacy)), legal@melso.ai, legal ([Terms](https://melso.ai/terms))"
+  },
+  "tags": [
+    "Fintech",
+    "SaaS",
+    "AI"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-03T23:58:13.597Z",
+  "evalScores": {
+    "agi": {
+      "score": 22,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 47,
+      "maxScore": 100,
+      "tier": "Neutral"
+    },
+    "exit": {
+      "score": 44,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 22,
+    "HG": 47,
+    "EXIT": 44
+  },
+  "consolidatedAvg": 35.22,
+  "consolidatedRank": 11,
+  "traction": {
+    "tractionRank": 8,
+    "tractionScore": 66,
+    "tractionReason": "1,000+ businesses use accounting tools, revenue reported, paid count undisclosed"
+  },
+  "paths": {
+    "memo": "winter2027/memos/melso.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/melso.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/melso.md",
+      "exit": "winter2027/evals/exit/melso.md"
+    }
+  }
+}

@@ -1,23 +1,24 @@
 {
   "slug": "peritai",
   "name": "Perit.AI",
-  "oneLiner": "Expert-collected voice, egocentric and RL training data for frontier?",
+  "oneLiner": "Expert-collected voice and RL training data for frontier AI labs",
   "metadata": {
     "website": "https://www.perit.ai/",
     "yc_page": "https://www.ycombinator.com/companies/peritai",
-    "batch": "Fall 2026 ([YC company profile](https://www.ycombinator.com/companies/peritai))",
+    "batch": "Fall 2026 ([Y Combinator](https://www.ycombinator.com/companies/peritai))",
     "industry": "B2B / B2B",
-    "team_size": "47 ([YC company profile](https://www.ycombinator.com/companies/peritai))",
+    "team_size": "47",
+    "founder_count": "2 ([Y Combinator](https://www.ycombinator.com/companies/peritai))",
     "location": "San Francisco, CA, USA",
     "tags": "Data Labeling",
     "yc_partner": "Christopher Golda",
-    "emails": "kshitij@perit.ai, CEO ([Launch YC](https://www.ycombinator.com/launches/XT2-perit-expert-led-datasets-for-frontier-labs)), support@perit.ai, general inquiries and support ([Perit Contact](https://perit.ai/contact))"
+    "emails": "kshitij@perit.ai, CEO ([Launch YC](https://www.ycombinator.com/launches/XT2-perit-expert-led-datasets-for-frontier-labs)); support@perit.ai, general inquiries and privacy, security, and contractual requests ([Perit Contact](https://perit.ai/contact), [Perit Privacy](https://perit.ai/privacy))"
   },
   "tags": [
     "Data Labeling"
   ],
   "slideImage": "fall2026/slides/images/peritai.jpg",
-  "memoGeneratedAt": "2026-11-17T23:12:47.913Z",
+  "memoGeneratedAt": "2026-12-02T19:25:34.938Z",
   "evalScores": {
     "agi": {
       "score": 45,

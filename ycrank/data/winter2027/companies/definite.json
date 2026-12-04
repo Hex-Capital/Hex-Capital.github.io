@@ -1,0 +1,62 @@
+{
+  "slug": "definite",
+  "name": "Definite",
+  "oneLiner": "Connect operational data with finance to see what drives the numbers.",
+  "metadata": {
+    "website": "https://www.usedefinite.com",
+    "yc_page": "https://www.ycombinator.com/companies/definite",
+    "batch": "Winter 2027",
+    "industry": "B2B / B2B -> Finance and Accounting",
+    "team_size": "4",
+    "founder_count": "3",
+    "location": "San Francisco, CA, USA",
+    "tags": "Fintech, SaaS, Finance, AI",
+    "yc_partner": "Ankit Gupta",
+    "emails": "mazin@usedefinite.com ([Crunchbase company contact](https://www.crunchbase.com/organization/definite-8770)), farhan@usedefinite.com ([outreach and privacy requests](https://www.usedefinite.com/anti-spam)), jeevsidak@usedefinite.com ([general and technical inquiries](https://www.usedefinite.com/security)), contact@usedefinite.com ([shared inbox published by Tyler Teng](https://www.linkedin.com/in/tyler-teng))"
+  },
+  "tags": [
+    "Fintech",
+    "SaaS",
+    "Finance",
+    "AI"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-04T00:07:40.094Z",
+  "evalScores": {
+    "agi": {
+      "score": 18,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 39,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 38,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 18,
+    "HG": 39,
+    "EXIT": 38
+  },
+  "consolidatedAvg": 29.67,
+  "consolidatedRank": 22,
+  "traction": {
+    "tractionRank": 19,
+    "tractionScore": 24,
+    "tractionReason": "Current finance product launched, customer adoption and revenue undisclosed"
+  },
+  "paths": {
+    "memo": "winter2027/memos/definite.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/definite.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/definite.md",
+      "exit": "winter2027/evals/exit/definite.md"
+    }
+  }
+}

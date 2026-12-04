@@ -1,0 +1,61 @@
+{
+  "slug": "opsis",
+  "name": "Opsis",
+  "oneLiner": "Autocomplete everywhere that knows your work",
+  "metadata": {
+    "website": "https://opsis.app",
+    "yc_page": "https://www.ycombinator.com/companies/opsis",
+    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/opsis))",
+    "industry": "Consumer / Consumer",
+    "team_size": "2",
+    "founder_count": "2",
+    "location": "Melbourne, VIC, Australia",
+    "tags": "Productivity, Consumer Products, AI Assistant",
+    "yc_partner": "Jared Friedman",
+    "emails": "hello@mail.opsis.app, general inquiries ([Opsis website](https://opsis.app/)); hello@opsis.app, privacy, account deletion and terms ([Opsis Privacy Policy](https://opsis.app/privacy), [Terms](https://opsis.app/terms)); contact@opsis.app, institutional inquiries ([Opsis Institutions](https://opsis.app/institutions))"
+  },
+  "tags": [
+    "Productivity",
+    "Consumer Products",
+    "AI Assistant"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-03T23:55:36.982Z",
+  "evalScores": {
+    "agi": {
+      "score": 19,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 57,
+      "maxScore": 100,
+      "tier": "Neutral"
+    },
+    "exit": {
+      "score": 36,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 19,
+    "HG": 57,
+    "EXIT": 36
+  },
+  "consolidatedAvg": 35.22,
+  "consolidatedRank": 12,
+  "traction": {
+    "tractionRank": 20,
+    "tractionScore": 21,
+    "tractionReason": "Autocomplete launched on Mac and Windows, customer usage undisclosed"
+  },
+  "paths": {
+    "memo": "winter2027/memos/opsis.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/opsis.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/opsis.md",
+      "exit": "winter2027/evals/exit/opsis.md"
+    }
+  }
+}

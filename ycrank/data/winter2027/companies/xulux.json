@@ -1,0 +1,61 @@
+{
+  "slug": "xulux",
+  "name": "Xulux",
+  "oneLiner": "Prepare your devtool for agents",
+  "metadata": {
+    "website": "https://xulux.ai/",
+    "yc_page": "https://www.ycombinator.com/companies/xulux",
+    "batch": "Winter 2027",
+    "industry": "B2B / B2B -> Engineering, Product and Design",
+    "team_size": "2",
+    "founder_count": "2",
+    "location": "San Francisco, CA, USA",
+    "tags": "Developer Tools, Reinforcement Learning, AI",
+    "yc_partner": "Brad Flora",
+    "emails": "service@xulux.ai (company contact, [Crunchbase](https://www.crunchbase.com/organization/xulux))"
+  },
+  "tags": [
+    "Developer Tools",
+    "Reinforcement Learning",
+    "AI"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-04T00:02:13.506Z",
+  "evalScores": {
+    "agi": {
+      "score": 15,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 47,
+      "maxScore": 100,
+      "tier": "Neutral"
+    },
+    "exit": {
+      "score": 35,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 15,
+    "HG": 47,
+    "EXIT": 35
+  },
+  "consolidatedAvg": 30.67,
+  "consolidatedRank": 19,
+  "traction": {
+    "tractionRank": 21,
+    "tractionScore": 18,
+    "tractionReason": "Published an agent-evaluation benchmark, customer usage undisclosed"
+  },
+  "paths": {
+    "memo": "winter2027/memos/xulux.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/xulux.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/xulux.md",
+      "exit": "winter2027/evals/exit/xulux.md"
+    }
+  }
+}

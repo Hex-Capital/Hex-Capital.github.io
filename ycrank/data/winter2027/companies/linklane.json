@@ -1,0 +1,61 @@
+{
+  "slug": "linklane",
+  "name": "LinkLane",
+  "oneLiner": "AI-powered freight brokerage. Quote, book, and track loads in seconds.",
+  "metadata": {
+    "website": "https://linklane.ai/",
+    "yc_page": "https://www.ycombinator.com/companies/linklane",
+    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/linklane))",
+    "industry": "B2B / B2B -> Supply Chain and Logistics",
+    "team_size": "2",
+    "founder_count": "2",
+    "location": "San Francisco, CA, USA",
+    "tags": "Digital Freight Brokerage, Marketplace, Workflow Automation",
+    "yc_partner": "Harshita Arora",
+    "emails": "chris@linklane.ai, CEO ([Company Launch Tracker](https://companylaunchtracker.substack.com/p/company-launch-tracker-106)); quotes@linklane.ai, quotes ([LinkLane Solutions](https://linklane.ai/solutions)); contact@linklane.ai, support ([LinkLane Solutions](https://linklane.ai/solutions)); founders@linklane.ai, privacy and site terms ([LinkLane Privacy Policy](https://linklane.ai/privacy), [Terms of Use](https://linklane.ai/terms)); billing@linklane.ai, carrier invoices ([LinkLane Carrier Sign-Up](https://linklane.ai/carriers/join))"
+  },
+  "tags": [
+    "Digital Freight Brokerage",
+    "Marketplace",
+    "Workflow Automation"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-04T00:08:10.327Z",
+  "evalScores": {
+    "agi": {
+      "score": 16,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 44,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 37,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 16,
+    "HG": 44,
+    "EXIT": 37
+  },
+  "consolidatedAvg": 30.56,
+  "consolidatedRank": 20,
+  "traction": {
+    "tractionRank": 7,
+    "tractionScore": 68,
+    "tractionReason": "Revenue reported, U.S. shipments underway, unnamed Fortune 500 shipper signings"
+  },
+  "paths": {
+    "memo": "winter2027/memos/linklane.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/linklane.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/linklane.md",
+      "exit": "winter2027/evals/exit/linklane.md"
+    }
+  }
+}

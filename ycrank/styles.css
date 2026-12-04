@@ -867,7 +867,7 @@ main {
   }
   .mobile-company-details.has-watchlist { padding-right: 34px; }
 
-  .mobile-company-facts { display: grid; grid-template-columns: max-content minmax(0, 1.35fr) minmax(0, 1fr) max-content; gap: 10px; }
+  .mobile-company-facts { display: grid; grid-template-columns: max-content max-content minmax(0, 1.35fr) minmax(0, 1fr); gap: 10px; }
   .mobile-company-facts dt { color: var(--c-gray); }
   .mobile-company-facts dd { margin-top: 2px; font-weight: 600; overflow-wrap: anywhere; }
   .mobile-company-evidence { margin-top: 8px; color: var(--c-gray); overflow-wrap: anywhere; }

@@ -1,0 +1,61 @@
+{
+  "slug": "care-gp",
+  "name": "Care GP",
+  "oneLiner": "AI agents to run primary healthcare operations",
+  "metadata": {
+    "website": "https://caregp.com.au/",
+    "yc_page": "https://www.ycombinator.com/companies/care-gp",
+    "batch": "Winter 2027 ([YC directory](https://www.ycombinator.com/companies/care-gp))",
+    "industry": "Healthcare / Healthcare",
+    "team_size": "10",
+    "founder_count": "1",
+    "location": "Sydney, NSW, Australia",
+    "tags": "SaaS, Healthcare, AI",
+    "yc_partner": "Jon Xu",
+    "emails": "melvin@caregp.com.au (CEO, [Care GP booking page, via search snippet](https://www.caregp.com.au/book-a-call)), melvin@careaihq.com (privacy officer), ethan@caregp.com.au (data deletion, [Care GP Privacy Policy](https://www.caregp.com.au/privacy-policy)), business@caregp.com.au (business enquiries), support@caregp.com.au (IT support, [Care GP website](https://www.caregp.com.au/)), team@caregp.com.au (referred applicants, [Care GP job listing](https://au.linkedin.com/jobs/view/lead-engineer-at-care-gp-4487984422))"
+  },
+  "tags": [
+    "SaaS",
+    "Healthcare",
+    "AI"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-04T00:06:52.556Z",
+  "evalScores": {
+    "agi": {
+      "score": 27,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 48,
+      "maxScore": 100,
+      "tier": "Neutral"
+    },
+    "exit": {
+      "score": 52,
+      "maxScore": 100,
+      "tier": "Neutral"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 27,
+    "HG": 48,
+    "EXIT": 52
+  },
+  "consolidatedAvg": 39.33,
+  "consolidatedRank": 5,
+  "traction": {
+    "tractionRank": 3,
+    "tractionScore": 85,
+    "tractionReason": "$200K ARR reported in 2025, 400+ clinics reported in 2026"
+  },
+  "paths": {
+    "memo": "winter2027/memos/care-gp.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/care-gp.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/care-gp.md",
+      "exit": "winter2027/evals/exit/care-gp.md"
+    }
+  }
+}

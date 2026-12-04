@@ -1,0 +1,61 @@
+{
+  "slug": "protoflow-ai",
+  "name": "ProtoFlow AI",
+  "oneLiner": "AI Native PCB Design. From prompt to verifiable output.",
+  "metadata": {
+    "website": "https://www.protoflow.ai/",
+    "yc_page": "https://www.ycombinator.com/companies/protoflow-ai",
+    "batch": "Winter 2027",
+    "industry": "B2B / B2B -> Engineering, Product and Design",
+    "team_size": "2",
+    "founder_count": "Unknown",
+    "location": "Austin, TX, USA",
+    "tags": "Design Tools, Electronics, AI",
+    "yc_partner": "Harshita Arora",
+    "emails": "admin@protoflow.ai (shared inbox for support, partnerships, and press, [ProtoFlow Contact](https://www.protoflow.ai/contact))"
+  },
+  "tags": [
+    "Design Tools",
+    "Electronics",
+    "AI"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-04T00:00:42.522Z",
+  "evalScores": {
+    "agi": {
+      "score": 23,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 69,
+      "maxScore": 100,
+      "tier": "Invest"
+    },
+    "exit": {
+      "score": 40,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 23,
+    "HG": 69,
+    "EXIT": 40
+  },
+  "consolidatedAvg": 41.44,
+  "consolidatedRank": 3,
+  "traction": {
+    "tractionRank": 4,
+    "tractionScore": 74,
+    "tractionReason": "25 paying subscribers in July, 800 daily PCB designers in November"
+  },
+  "paths": {
+    "memo": "winter2027/memos/protoflow-ai.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/protoflow-ai.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/protoflow-ai.md",
+      "exit": "winter2027/evals/exit/protoflow-ai.md"
+    }
+  }
+}

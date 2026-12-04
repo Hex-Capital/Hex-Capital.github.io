@@ -1,0 +1,60 @@
+{
+  "slug": "lucebox",
+  "name": "Lucebox",
+  "oneLiner": "Self-improving inference workstation",
+  "metadata": {
+    "website": "https://www.lucebox.com/",
+    "yc_page": "https://www.ycombinator.com/companies/lucebox",
+    "batch": "Winter 2027",
+    "industry": "Consumer / Consumer -> Consumer Electronics",
+    "team_size": "2",
+    "founder_count": "2",
+    "location": "Milan, Lombardy, Italy",
+    "tags": "Hardware, Open Source",
+    "yc_partner": "Jon Xu",
+    "emails": "davide@cifarelli.tech (Davide Cifarelli, [founder website](https://davide221.github.io/)), support@lucebox.com (orders, support and privacy, [Lucebox](https://www.lucebox.com/privacy))"
+  },
+  "tags": [
+    "Hardware",
+    "Open Source"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-04T00:07:13.086Z",
+  "evalScores": {
+    "agi": {
+      "score": 42,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 52,
+      "maxScore": 100,
+      "tier": "Neutral"
+    },
+    "exit": {
+      "score": 37,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 42,
+    "HG": 52,
+    "EXIT": 37
+  },
+  "consolidatedAvg": 39,
+  "consolidatedRank": 7,
+  "traction": {
+    "tractionRank": 11,
+    "tractionScore": 54,
+    "tractionReason": "200,000+ model downloads, 3,000 engine stars, Zero 495 orders open"
+  },
+  "paths": {
+    "memo": "winter2027/memos/lucebox.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/lucebox.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/lucebox.md",
+      "exit": "winter2027/evals/exit/lucebox.md"
+    }
+  }
+}

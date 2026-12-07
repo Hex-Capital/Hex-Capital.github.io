@@ -48,9 +48,9 @@
   "consolidatedAvg": 26.22,
   "consolidatedRank": 27,
   "traction": {
-    "tractionRank": 27,
-    "tractionScore": 0,
-    "tractionReason": "YC directory listing only, no disclosed commercial activity"
+    "tractionRank": 26,
+    "tractionScore": 1,
+    "tractionReason": "Directory listing, with no disclosed customer trials or revenue"
   },
   "paths": {
     "memo": "winter2027/memos/rook-space.md",

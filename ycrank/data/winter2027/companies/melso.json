@@ -46,9 +46,9 @@
   "consolidatedAvg": 35.22,
   "consolidatedRank": 11,
   "traction": {
-    "tractionRank": 8,
-    "tractionScore": 66,
-    "tractionReason": "1,000+ businesses use accounting tools, revenue reported, paid count undisclosed"
+    "tractionRank": 4,
+    "tractionScore": 73,
+    "tractionReason": "1,000+ businesses use Melso, with revenue reported and amount undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/melso.md",

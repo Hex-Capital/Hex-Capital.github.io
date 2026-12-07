@@ -46,8 +46,8 @@
   "consolidatedRank": 25,
   "traction": {
     "tractionRank": 22,
-    "tractionScore": 14,
-    "tractionReason": "Trinity test flight reported, no disclosed current-product customer deployments"
+    "tractionScore": 11,
+    "tractionReason": "Reported a prototype test flight, with no disclosed customer deployments"
   },
   "paths": {
     "memo": "winter2027/memos/colony.md",

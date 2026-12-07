@@ -45,9 +45,9 @@
   "consolidatedAvg": 37.89,
   "consolidatedRank": 9,
   "traction": {
-    "tractionRank": 6,
-    "tractionScore": 70,
-    "tractionReason": "100,000+ RPG signups, 2M+ math problems solved, first paying user reported"
+    "tractionRank": 7,
+    "tractionScore": 66,
+    "tractionReason": "100,000+ signups, 2M+ problems solved, first paying user reported"
   },
   "paths": {
     "memo": "winter2027/memos/infinilearn.md",

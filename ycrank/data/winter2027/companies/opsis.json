@@ -47,8 +47,8 @@
   "consolidatedRank": 12,
   "traction": {
     "tractionRank": 20,
-    "tractionScore": 21,
-    "tractionReason": "Autocomplete launched on Mac and Windows, customer usage undisclosed"
+    "tractionScore": 22,
+    "tractionReason": "Autocomplete launched on Mac and Windows, with usage undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/opsis.md",

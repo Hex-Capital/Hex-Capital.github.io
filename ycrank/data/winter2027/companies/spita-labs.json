@@ -47,9 +47,9 @@
   "consolidatedAvg": 31,
   "consolidatedRank": 17,
   "traction": {
-    "tractionRank": 26,
-    "tractionScore": 1,
-    "tractionReason": "No disclosed customers, pilots, or revenue"
+    "tractionRank": 27,
+    "tractionScore": 0,
+    "tractionReason": "Directory listing, with no disclosed customers, pilots, or revenue"
   },
   "paths": {
     "memo": "winter2027/memos/spita-labs.md",

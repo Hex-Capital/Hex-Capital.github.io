@@ -47,8 +47,8 @@
   "consolidatedRank": 24,
   "traction": {
     "tractionRank": 15,
-    "tractionScore": 44,
-    "tractionReason": "PitchBook reports revenue without figures, waitlist and direct onboarding invitations"
+    "tractionScore": 46,
+    "tractionReason": "PitchBook reports revenue-generating status, with amount and customer count undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/luminary.md",

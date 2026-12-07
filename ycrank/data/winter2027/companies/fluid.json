@@ -1,0 +1,60 @@
+{
+  "slug": "fluid",
+  "name": "Fluid",
+  "oneLiner": "Portable, stateful compute for AI workloads",
+  "metadata": {
+    "website": "https://fluid.sh/",
+    "yc_page": "https://www.ycombinator.com/companies/fluid",
+    "batch": "Winter 2027 ([YC directory](https://www.ycombinator.com/companies/fluid))",
+    "industry": "B2B / B2B -> Infrastructure",
+    "team_size": "3",
+    "founder_count": "3",
+    "location": "San Francisco, CA, USA",
+    "tags": "AIOps, Infrastructure",
+    "yc_partner": "Vivian Midha Shen",
+    "emails": "ju@clusy.io (CEO), fouzil@clusy.io (CPO), eldar@clusy.io (CTO) ([SOMA](https://arxiv.org/html/2611.35142v1), Nov 2026), hi@clusy.io (product feedback) ([Portal launch](https://www.clusy.io/blog/portal-is-live), Nov 2026), support@clusy.io (support), legal@clusy.io (legal), privacy@clusy.io (privacy), security@clusy.io (security) ([Fluid Terms](https://fluid.sh/terms-of-use))"
+  },
+  "tags": [
+    "AIOps",
+    "Infrastructure"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-07T17:05:18.889Z",
+  "evalScores": {
+    "agi": {
+      "score": 45,
+      "maxScore": 150,
+      "tier": "Neutral"
+    },
+    "hypergrowth": {
+      "score": 68,
+      "maxScore": 100,
+      "tier": "Invest"
+    },
+    "exit": {
+      "score": 46,
+      "maxScore": 100,
+      "tier": "Neutral"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 45,
+    "HG": 68,
+    "EXIT": 46
+  },
+  "consolidatedAvg": 48,
+  "consolidatedRank": 1,
+  "traction": {
+    "tractionRank": 13,
+    "tractionScore": 51,
+    "tractionReason": "2,000+ Python jobs on current runtime, revenue undisclosed"
+  },
+  "paths": {
+    "memo": "winter2027/memos/fluid.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/fluid.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/fluid.md",
+      "exit": "winter2027/evals/exit/fluid.md"
+    }
+  }
+}

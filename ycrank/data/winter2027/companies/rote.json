@@ -46,9 +46,9 @@
   "consolidatedAvg": 35.33,
   "consolidatedRank": 10,
   "traction": {
-    "tractionRank": 12,
-    "tractionScore": 51,
-    "tractionReason": "Beta shops reported $14,000 median monthly recoveries, subscription revenue undisclosed"
+    "tractionRank": 14,
+    "tractionScore": 48,
+    "tractionReason": "Private beta shops reported, with subscription revenue undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/rote.md",

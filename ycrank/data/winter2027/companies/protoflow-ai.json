@@ -46,9 +46,9 @@
   "consolidatedAvg": 41.44,
   "consolidatedRank": 3,
   "traction": {
-    "tractionRank": 4,
-    "tractionScore": 74,
-    "tractionReason": "25 paying subscribers in July, 800 daily PCB designers in November"
+    "tractionRank": 5,
+    "tractionScore": 71,
+    "tractionReason": "25 paying subscribers in July, 800 daily users in November"
   },
   "paths": {
     "memo": "winter2027/memos/protoflow-ai.md",

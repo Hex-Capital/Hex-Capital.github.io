@@ -21,6 +21,48 @@
   "table": [
     {
       "rank": 1,
+      "name": "Fluid",
+      "slug": "fluid",
+      "scores": {
+        "AGI": 45,
+        "HG": 68,
+        "EXIT": 46
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Neutral",
+        "HG": "Invest",
+        "EXIT": "Neutral"
+      },
+      "avg": 48,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": 3,
+      "hires": 0,
+      "ycPartner": "Vivian Midha Shen",
+      "oneLiner": "Portable, stateful compute for AI workloads",
+      "industry": "B2B / B2B -> Infrastructure",
+      "location": "San Francisco, CA, USA",
+      "tags": [
+        "AIOps",
+        "Infrastructure"
+      ],
+      "scoreTips": {
+        "AGI": "Fluid’s Winter 2027 case is a building-blocks investment in usable GPU time for long, checkpoint-compatible Python training and fine-tuning jobs.",
+        "HG": "Assuming strong product-market fit among ML engineers running long Python jobs, Fluid can serve the same recurring training, fine-tuning, and simul...",
+        "EXIT": "The strongest route is a strategic sale to a GPU compute platform such as Modal or Runpod."
+      },
+      "memoDate": "2026-12-07",
+      "tractionRank": 13,
+      "tractionScore": 51,
+      "tractionReason": "2,000+ Python jobs on current runtime, revenue undisclosed"
+    },
+    {
+      "rank": 2,
       "name": "Render",
       "slug": "render",
       "scores": {
@@ -60,50 +102,8 @@
       },
       "memoDate": "2026-12-03",
       "tractionRank": 1,
-      "tractionScore": 98,
+      "tractionScore": 99,
       "tractionReason": "$2M ARR, 1,200+ paying businesses, 50% monthly growth"
-    },
-    {
-      "rank": 2,
-      "name": "Clusy Inc.",
-      "slug": "clusy-inc",
-      "scores": {
-        "AGI": 46,
-        "HG": 53,
-        "EXIT": 46
-      },
-      "scoreMaxima": {
-        "AGI": 150,
-        "HG": 100,
-        "EXIT": 100
-      },
-      "tiers": {
-        "AGI": "Neutral",
-        "HG": "Neutral",
-        "EXIT": "Neutral"
-      },
-      "avg": 43.22,
-      "revenue": null,
-      "hasSlide": false,
-      "teamSize": 0,
-      "hires": null,
-      "ycPartner": "Vivian Midha Shen",
-      "oneLiner": "Portable, stateful compute for AI training",
-      "industry": "B2B / B2B -> Infrastructure",
-      "location": "San Francisco, CA, USA",
-      "tags": [
-        "AIOps",
-        "Infrastructure"
-      ],
-      "scoreTips": {
-        "AGI": "Fluid’s building-blocks case is that interruptible GPUs can supply more usable training time for long, stateful Python jobs.",
-        "HG": "Assuming strong fit with ML teams running long Python training jobs, Fluid addresses a recurring problem across markets.",
-        "EXIT": "Fluid’s strongest route is a strategic sale to a GPU execution platform such as Modal."
-      },
-      "memoDate": "2026-12-03",
-      "tractionRank": 14,
-      "tractionScore": 46,
-      "tractionReason": "Fluid’s earlier Portal release recorded 2,000+ Python jobs"
     },
     {
       "rank": 3,
@@ -144,9 +144,9 @@
         "EXIT": "The strongest exit route is a strategic sale to a PCB fabrication platform."
       },
       "memoDate": "2026-12-04",
-      "tractionRank": 4,
-      "tractionScore": 74,
-      "tractionReason": "25 paying subscribers in July, 800 daily PCB designers in November"
+      "tractionRank": 5,
+      "tractionScore": 71,
+      "tractionReason": "25 paying subscribers in July, 800 daily users in November"
     },
     {
       "rank": 4,
@@ -186,8 +186,8 @@
       },
       "memoDate": "2026-12-04",
       "tractionRank": 18,
-      "tractionScore": 29,
-      "tractionReason": "Public launch drew 44,000 post views, customer usage undisclosed"
+      "tractionScore": 33,
+      "tractionReason": "44,000 launch-post views, 245 X followers, revenue undisclosed"
     },
     {
       "rank": 5,
@@ -229,8 +229,8 @@
       },
       "memoDate": "2026-12-04",
       "tractionRank": 3,
-      "tractionScore": 85,
-      "tractionReason": "$200K ARR reported in 2025, 400+ clinics reported in 2026"
+      "tractionScore": 81,
+      "tractionReason": "$200K ARR reported in 2025, 400+ clinics in 2026"
     },
     {
       "rank": 6,
@@ -270,8 +270,8 @@
       },
       "memoDate": "2026-12-04",
       "tractionRank": 2,
-      "tractionScore": 92,
-      "tractionReason": "$2.5M+ pack spend, 240,000+ purchases, 2,102 paid Master openings in ten days"
+      "tractionScore": 93,
+      "tractionReason": "240,000 packs purchased, 2,102 paid $100 openings in ten days"
     },
     {
       "rank": 7,
@@ -311,9 +311,9 @@
         "EXIT": "Lucebox’s strongest exit route is a strategic sale to a workstation vendor that wants to launch or expand an on-premises coding-agent offering."
       },
       "memoDate": "2026-12-04",
-      "tractionRank": 11,
-      "tractionScore": 54,
-      "tractionReason": "200,000+ model downloads, 3,000 engine stars, Zero 495 orders open"
+      "tractionRank": 10,
+      "tractionScore": 58,
+      "tractionReason": "200,000+ model downloads, 3,000 engine stars, $5,999 workstation orders open"
     },
     {
       "rank": 8,
@@ -353,9 +353,9 @@
         "EXIT": "A strategic sale to a browser infrastructure provider such as Browserbase is AgentWeb’s strongest exit route."
       },
       "memoDate": "2026-12-04",
-      "tractionRank": 10,
-      "tractionScore": 57,
-      "tractionReason": "510,000+ reported agent runs, named outreach user, paid usage undisclosed"
+      "tractionRank": 11,
+      "tractionScore": 56,
+      "tractionReason": "510,000+ reported runs, named outreach testimonial, revenue undisclosed"
     },
     {
       "rank": 9,
@@ -395,9 +395,9 @@
         "EXIT": "A strategic sale to an education platform is Infinilearn’s strongest supported route."
       },
       "memoDate": "2026-12-03",
-      "tractionRank": 6,
-      "tractionScore": 70,
-      "tractionReason": "100,000+ RPG signups, 2M+ math problems solved, first paying user reported"
+      "tractionRank": 7,
+      "tractionScore": 66,
+      "tractionReason": "100,000+ signups, 2M+ problems solved, first paying user reported"
     },
     {
       "rank": 10,
@@ -438,9 +438,9 @@
         "EXIT": "A strategic acquisition by a collision-estimating or shop-management platform is Rote’s strongest supported route."
       },
       "memoDate": "2026-12-04",
-      "tractionRank": 12,
-      "tractionScore": 51,
-      "tractionReason": "Beta shops reported $14,000 median monthly recoveries, subscription revenue undisclosed"
+      "tractionRank": 14,
+      "tractionScore": 48,
+      "tractionReason": "Private beta shops reported, with subscription revenue undisclosed"
     },
     {
       "rank": 11,
@@ -481,9 +481,9 @@
         "EXIT": "The strongest route is a strategic sale to a Spanish accounting software provider."
       },
       "memoDate": "2026-12-03",
-      "tractionRank": 8,
-      "tractionScore": 66,
-      "tractionReason": "1,000+ businesses use accounting tools, revenue reported, paid count undisclosed"
+      "tractionRank": 4,
+      "tractionScore": 73,
+      "tractionReason": "1,000+ businesses use Melso, with revenue reported and amount undisclosed"
     },
     {
       "rank": 12,
@@ -525,8 +525,8 @@
       },
       "memoDate": "2026-12-03",
       "tractionRank": 20,
-      "tractionScore": 21,
-      "tractionReason": "Autocomplete launched on Mac and Windows, customer usage undisclosed"
+      "tractionScore": 22,
+      "tractionReason": "Autocomplete launched on Mac and Windows, with usage undisclosed"
     },
     {
       "rank": 13,
@@ -567,8 +567,8 @@
         "EXIT": "The strongest route is a strategic sale to an industrial software vendor."
       },
       "memoDate": "2026-12-04",
-      "tractionRank": 5,
-      "tractionScore": 72,
+      "tractionRank": 6,
+      "tractionScore": 69,
       "tractionReason": "About 20 clients across proofs of concept and full contracts"
     },
     {
@@ -610,9 +610,9 @@
         "EXIT": "The strongest route is a strategic sale to a hospitality robotics vendor such as Pudu or Yunji."
       },
       "memoDate": "2026-12-03",
-      "tractionRank": 13,
-      "tractionScore": 49,
-      "tractionReason": "Hilton property pilot, work with Marriott- and IHG-branded properties"
+      "tractionRank": 12,
+      "tractionScore": 53,
+      "tractionReason": "One Hilton property pilot, work with Marriott- and IHG-branded properties"
     },
     {
       "rank": 15,
@@ -654,7 +654,7 @@
       "memoDate": "2026-12-03",
       "tractionRank": 17,
       "tractionScore": 40,
-      "tractionReason": "Early partners using Base Station preview, refundable reservation count undisclosed"
+      "tractionReason": "Unnamed preview partners, refundable preorders open with volume undisclosed"
     },
     {
       "rank": 16,
@@ -697,8 +697,8 @@
       },
       "memoDate": "2026-12-04",
       "tractionRank": 16,
-      "tractionScore": 42,
-      "tractionReason": "Developing costing-calculator pricing with first shops, payments undisclosed"
+      "tractionScore": 43,
+      "tractionReason": "Building a quoting calculator with first shops, revenue undisclosed"
     },
     {
       "rank": 17,
@@ -740,9 +740,9 @@
         "EXIT": "A strategic acquisition by a connector or embedded-tools vendor is the strongest supported route."
       },
       "memoDate": "2026-12-04",
-      "tractionRank": 26,
-      "tractionScore": 1,
-      "tractionReason": "No disclosed customers, pilots, or revenue"
+      "tractionRank": 27,
+      "tractionScore": 0,
+      "tractionReason": "Directory listing, with no disclosed customers, pilots, or revenue"
     },
     {
       "rank": 18,
@@ -785,7 +785,7 @@
       "memoDate": "2026-12-03",
       "tractionRank": 25,
       "tractionScore": 3,
-      "tractionReason": "46 X followers, no disclosed product usage or revenue"
+      "tractionReason": "46 X followers, with no disclosed customers or revenue"
     },
     {
       "rank": 19,
@@ -827,8 +827,8 @@
       },
       "memoDate": "2026-12-04",
       "tractionRank": 21,
-      "tractionScore": 18,
-      "tractionReason": "Published an agent-evaluation benchmark, customer usage undisclosed"
+      "tractionScore": 17,
+      "tractionReason": "Published a current-product benchmark, with no disclosed customers"
     },
     {
       "rank": 20,
@@ -869,8 +869,8 @@
         "EXIT": "A strategic sale to a freight broker is LinkLane’s strongest plausible route."
       },
       "memoDate": "2026-12-04",
-      "tractionRank": 7,
-      "tractionScore": 68,
+      "tractionRank": 8,
+      "tractionScore": 63,
       "tractionReason": "Revenue reported, U.S. shipments underway, unnamed Fortune 500 shipper signings"
     },
     {
@@ -915,7 +915,7 @@
       "memoDate": "2026-12-04",
       "tractionRank": 24,
       "tractionScore": 5,
-      "tractionReason": "Future maintenance expo booth listed, no disclosed pilots or sales"
+      "tractionReason": "Future expo booth listed, with no disclosed customers or revenue"
     },
     {
       "rank": 22,
@@ -958,8 +958,8 @@
       },
       "memoDate": "2026-12-04",
       "tractionRank": 19,
-      "tractionScore": 24,
-      "tractionReason": "Current finance product launched, customer adoption and revenue undisclosed"
+      "tractionScore": 25,
+      "tractionReason": "Finance product launched, 335 LinkedIn followers, revenue undisclosed"
     },
     {
       "rank": 23,
@@ -1046,8 +1046,8 @@
       },
       "memoDate": "2026-12-03",
       "tractionRank": 15,
-      "tractionScore": 44,
-      "tractionReason": "PitchBook reports revenue without figures, waitlist and direct onboarding invitations"
+      "tractionScore": 46,
+      "tractionReason": "PitchBook reports revenue-generating status, with amount and customer count undisclosed"
     },
     {
       "rank": 25,
@@ -1088,8 +1088,8 @@
       },
       "memoDate": "2026-12-04",
       "tractionRank": 22,
-      "tractionScore": 14,
-      "tractionReason": "Trinity test flight reported, no disclosed current-product customer deployments"
+      "tractionScore": 11,
+      "tractionReason": "Reported a prototype test flight, with no disclosed customer deployments"
     },
     {
       "rank": 26,
@@ -1132,7 +1132,7 @@
       "memoDate": "2026-12-03",
       "tractionRank": 23,
       "tractionScore": 8,
-      "tractionReason": "Student-group collaborations, no disclosed trading revenue"
+      "tractionReason": "Student-group collaborations, with no disclosed trading revenue"
     },
     {
       "rank": 27,
@@ -1175,9 +1175,9 @@
         "EXIT": "The strongest plausible route is a strategic acquisition by a ground-network operator."
       },
       "memoDate": "2026-12-04",
-      "tractionRank": 27,
-      "tractionScore": 0,
-      "tractionReason": "YC directory listing only, no disclosed commercial activity"
+      "tractionRank": 26,
+      "tractionScore": 1,
+      "tractionReason": "Directory listing, with no disclosed customer trials or revenue"
     }
   ],
   "disagreements": [
@@ -1224,23 +1224,23 @@
       "evaluator": "AGI",
       "values": {
         "AGI": null,
-        "HG": 0.22,
+        "HG": 0.32,
         "EXIT": 0.35
       }
     },
     {
       "evaluator": "HG",
       "values": {
-        "AGI": 0.22,
+        "AGI": 0.32,
         "HG": null,
-        "EXIT": 0.18
+        "EXIT": 0.24
       }
     },
     {
       "evaluator": "EXIT",
       "values": {
         "AGI": 0.35,
-        "HG": 0.18,
+        "HG": 0.24,
         "EXIT": null
       }
     }

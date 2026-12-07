@@ -47,8 +47,8 @@
   "consolidatedRank": 19,
   "traction": {
     "tractionRank": 21,
-    "tractionScore": 18,
-    "tractionReason": "Published an agent-evaluation benchmark, customer usage undisclosed"
+    "tractionScore": 17,
+    "tractionReason": "Published a current-product benchmark, with no disclosed customers"
   },
   "paths": {
     "memo": "winter2027/memos/xulux.md",

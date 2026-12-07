@@ -47,8 +47,8 @@
   "consolidatedRank": 5,
   "traction": {
     "tractionRank": 3,
-    "tractionScore": 85,
-    "tractionReason": "$200K ARR reported in 2025, 400+ clinics reported in 2026"
+    "tractionScore": 81,
+    "tractionReason": "$200K ARR reported in 2025, 400+ clinics in 2026"
   },
   "paths": {
     "memo": "winter2027/memos/care-gp.md",

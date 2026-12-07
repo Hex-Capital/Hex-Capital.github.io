@@ -46,8 +46,8 @@
   "consolidatedAvg": 34.78,
   "consolidatedRank": 13,
   "traction": {
-    "tractionRank": 5,
-    "tractionScore": 72,
+    "tractionRank": 6,
+    "tractionScore": 69,
     "tractionReason": "About 20 clients across proofs of concept and full contracts"
   },
   "paths": {

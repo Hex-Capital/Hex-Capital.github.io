@@ -44,11 +44,11 @@
     "EXIT": 35
   },
   "consolidatedAvg": 30.67,
-  "consolidatedRank": 19,
+  "consolidatedRank": 21,
   "traction": {
-    "tractionRank": 21,
-    "tractionScore": 17,
-    "tractionReason": "Published a current-product benchmark, with no disclosed customers"
+    "tractionRank": 22,
+    "tractionScore": 18,
+    "tractionReason": "Published an agent-evaluation benchmark, no disclosed customer usage"
   },
   "paths": {
     "memo": "winter2027/memos/xulux.md",

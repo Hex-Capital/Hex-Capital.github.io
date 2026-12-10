@@ -46,11 +46,11 @@
     "EXIT": 29
   },
   "consolidatedAvg": 26.22,
-  "consolidatedRank": 27,
+  "consolidatedRank": 28,
   "traction": {
-    "tractionRank": 26,
-    "tractionScore": 1,
-    "tractionReason": "Directory listing, with no disclosed customer trials or revenue"
+    "tractionRank": 28,
+    "tractionScore": 0,
+    "tractionReason": "YC listing, no disclosed pilots, customers, or revenue"
   },
   "paths": {
     "memo": "winter2027/memos/rook-space.md",

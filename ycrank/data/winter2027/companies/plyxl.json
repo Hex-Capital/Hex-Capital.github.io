@@ -45,11 +45,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 33.89,
-  "consolidatedRank": 16,
+  "consolidatedRank": 18,
   "traction": {
-    "tractionRank": 16,
-    "tractionScore": 43,
-    "tractionReason": "Building a quoting calculator with first shops, revenue undisclosed"
+    "tractionRank": 18,
+    "tractionScore": 40,
+    "tractionReason": "Developing its quoting calculator with its first manufacturing shops"
   },
   "paths": {
     "memo": "winter2027/memos/plyxl.md",

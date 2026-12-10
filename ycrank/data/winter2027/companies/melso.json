@@ -44,11 +44,11 @@
     "EXIT": 44
   },
   "consolidatedAvg": 35.22,
-  "consolidatedRank": 11,
+  "consolidatedRank": 13,
   "traction": {
-    "tractionRank": 4,
+    "tractionRank": 5,
     "tractionScore": 73,
-    "tractionReason": "1,000+ businesses use Melso, with revenue reported and amount undisclosed"
+    "tractionReason": "Revenue reported, 1,000+ businesses use its accounting product"
   },
   "paths": {
     "memo": "winter2027/memos/melso.md",

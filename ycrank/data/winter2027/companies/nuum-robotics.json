@@ -45,11 +45,11 @@
     "EXIT": 41
   },
   "consolidatedAvg": 29.89,
-  "consolidatedRank": 21,
+  "consolidatedRank": 23,
   "traction": {
-    "tractionRank": 24,
-    "tractionScore": 5,
-    "tractionReason": "Future expo booth listed, with no disclosed customers or revenue"
+    "tractionRank": 25,
+    "tractionScore": 6,
+    "tractionReason": "Trade-show booth listed, no disclosed pilots or sales"
   },
   "paths": {
     "memo": "winter2027/memos/nuum-robotics.md",

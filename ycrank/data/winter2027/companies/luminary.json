@@ -44,11 +44,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 28.67,
-  "consolidatedRank": 24,
+  "consolidatedRank": 25,
   "traction": {
-    "tractionRank": 15,
-    "tractionScore": 46,
-    "tractionReason": "PitchBook reports revenue-generating status, with amount and customer count undisclosed"
+    "tractionRank": 16,
+    "tractionScore": 43,
+    "tractionReason": "PitchBook reports revenue, amount and customer count undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/luminary.md",

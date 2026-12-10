@@ -43,11 +43,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 28.33,
-  "consolidatedRank": 25,
+  "consolidatedRank": 26,
   "traction": {
-    "tractionRank": 22,
-    "tractionScore": 11,
-    "tractionReason": "Reported a prototype test flight, with no disclosed customer deployments"
+    "tractionRank": 23,
+    "tractionScore": 16,
+    "tractionReason": "Reported first Trinity test flight, no disclosed customer deployments"
   },
   "paths": {
     "memo": "winter2027/memos/colony.md",

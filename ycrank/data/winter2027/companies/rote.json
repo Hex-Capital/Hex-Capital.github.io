@@ -44,11 +44,11 @@
     "EXIT": 40
   },
   "consolidatedAvg": 35.33,
-  "consolidatedRank": 10,
+  "consolidatedRank": 12,
   "traction": {
-    "tractionRank": 14,
-    "tractionScore": 48,
-    "tractionReason": "Private beta shops reported, with subscription revenue undisclosed"
+    "tractionRank": 15,
+    "tractionScore": 45,
+    "tractionReason": "Private beta with auto body shops, subscription revenue undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/rote.md",

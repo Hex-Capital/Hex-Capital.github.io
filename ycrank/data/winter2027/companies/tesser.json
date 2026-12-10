@@ -42,11 +42,11 @@
     "EXIT": 41
   },
   "consolidatedAvg": 40.56,
-  "consolidatedRank": 4,
+  "consolidatedRank": 5,
   "traction": {
-    "tractionRank": 18,
-    "tractionScore": 33,
-    "tractionReason": "44,000 launch-post views, 245 X followers, revenue undisclosed"
+    "tractionRank": 20,
+    "tractionScore": 27,
+    "tractionReason": "Public v1.0 release, 245 X followers, no disclosed customers"
   },
   "paths": {
     "memo": "winter2027/memos/tesser.md",

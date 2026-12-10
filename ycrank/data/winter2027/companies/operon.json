@@ -44,10 +44,10 @@
     "EXIT": 43
   },
   "consolidatedAvg": 34.78,
-  "consolidatedRank": 13,
+  "consolidatedRank": 15,
   "traction": {
     "tractionRank": 6,
-    "tractionScore": 69,
+    "tractionScore": 71,
     "tractionReason": "About 20 clients across proofs of concept and full contracts"
   },
   "paths": {

@@ -44,11 +44,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 30.56,
-  "consolidatedRank": 20,
+  "consolidatedRank": 22,
   "traction": {
     "tractionRank": 8,
-    "tractionScore": 63,
-    "tractionReason": "Revenue reported, U.S. shipments underway, unnamed Fortune 500 shipper signings"
+    "tractionScore": 65,
+    "tractionReason": "Revenue reported, active U.S. shipments, reported Fortune 500 shipper signings"
   },
   "paths": {
     "memo": "winter2027/memos/linklane.md",

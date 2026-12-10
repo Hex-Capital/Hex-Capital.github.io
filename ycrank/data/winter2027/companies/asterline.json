@@ -44,11 +44,11 @@
     "EXIT": 34
   },
   "consolidatedAvg": 27.33,
-  "consolidatedRank": 26,
+  "consolidatedRank": 27,
   "traction": {
-    "tractionRank": 23,
-    "tractionScore": 8,
-    "tractionReason": "Student-group collaborations, with no disclosed trading revenue"
+    "tractionRank": 24,
+    "tractionScore": 9,
+    "tractionReason": "Student-group projects, no disclosed trading revenue"
   },
   "paths": {
     "memo": "winter2027/memos/asterline.md",

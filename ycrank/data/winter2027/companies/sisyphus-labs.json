@@ -1,0 +1,61 @@
+{
+  "slug": "sisyphus-labs",
+  "name": "Sisyphus Labs",
+  "oneLiner": "Dori, the super-agent that works like you",
+  "metadata": {
+    "website": "https://sisyphuslabs.ai",
+    "yc_page": "https://www.ycombinator.com/companies/sisyphus-labs",
+    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/sisyphus-labs))",
+    "industry": "B2B / B2B -> Engineering, Product and Design",
+    "team_size": "1",
+    "founder_count": "1",
+    "location": "Seoul, Seoul, South Korea",
+    "tags": "Developer Tools, Open Source, AI Assistant",
+    "yc_partner": "Ankit Gupta",
+    "emails": "public.kim.yeon.gyu@gmail.com (Yeongyu Kim’s public contact, [GitHub](https://github.com/code-yeongyu)), hello@sisyphuslabs.ai (company inquiries and privacy requests, [Sisyphus Labs](https://sisyphuslabs.ai/), [Dori Privacy Policy](https://dori.bot/privacy/))"
+  },
+  "tags": [
+    "Developer Tools",
+    "Open Source",
+    "AI Assistant"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-10T18:45:01.439Z",
+  "evalScores": {
+    "agi": {
+      "score": 21,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 53,
+      "maxScore": 100,
+      "tier": "Neutral"
+    },
+    "exit": {
+      "score": 41,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 21,
+    "HG": 53,
+    "EXIT": 41
+  },
+  "consolidatedAvg": 36,
+  "consolidatedRank": 11,
+  "traction": {
+    "tractionRank": 19,
+    "tractionScore": 36,
+    "tractionReason": "Dori has 295 stars, 73 forks, and a production-use testimonial"
+  },
+  "paths": {
+    "memo": "winter2027/memos/sisyphus-labs.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/sisyphus-labs.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/sisyphus-labs.md",
+      "exit": "winter2027/evals/exit/sisyphus-labs.md"
+    }
+  }
+}

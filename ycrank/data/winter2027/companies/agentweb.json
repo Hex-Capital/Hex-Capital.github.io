@@ -43,11 +43,11 @@
     "EXIT": 43
   },
   "consolidatedAvg": 38.44,
-  "consolidatedRank": 8,
+  "consolidatedRank": 9,
   "traction": {
     "tractionRank": 11,
-    "tractionScore": 56,
-    "tractionReason": "510,000+ reported runs, named outreach testimonial, revenue undisclosed"
+    "tractionScore": 55,
+    "tractionReason": "510,000+ agent runs, named user testimonial, revenue undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/agentweb.md",

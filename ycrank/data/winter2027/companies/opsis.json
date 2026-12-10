@@ -44,11 +44,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 35.22,
-  "consolidatedRank": 12,
+  "consolidatedRank": 14,
   "traction": {
-    "tractionRank": 20,
+    "tractionRank": 21,
     "tractionScore": 22,
-    "tractionReason": "Autocomplete launched on Mac and Windows, with usage undisclosed"
+    "tractionReason": "Current autocomplete launched on Mac and Windows, adoption undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/opsis.md",

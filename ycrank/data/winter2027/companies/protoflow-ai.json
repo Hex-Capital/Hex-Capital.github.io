@@ -44,11 +44,11 @@
     "EXIT": 40
   },
   "consolidatedAvg": 41.44,
-  "consolidatedRank": 3,
+  "consolidatedRank": 4,
   "traction": {
-    "tractionRank": 5,
-    "tractionScore": 71,
-    "tractionReason": "25 paying subscribers in July, 800 daily users in November"
+    "tractionRank": 7,
+    "tractionScore": 69,
+    "tractionReason": "25 paying subscribers, 800 daily users designing circuit boards"
   },
   "paths": {
     "memo": "winter2027/memos/protoflow-ai.md",

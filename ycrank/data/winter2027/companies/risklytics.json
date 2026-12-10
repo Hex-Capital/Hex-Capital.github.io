@@ -46,11 +46,11 @@
     "EXIT": 40
   },
   "consolidatedAvg": 29.67,
-  "consolidatedRank": 23,
+  "consolidatedRank": 24,
   "traction": {
-    "tractionRank": 9,
-    "tractionScore": 60,
-    "tractionReason": "Placed coverage for three companies in one week through commission-based brokerage"
+    "tractionRank": 10,
+    "tractionScore": 58,
+    "tractionReason": "Placed coverage for three companies in one week, commissions undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/risklytics.md",

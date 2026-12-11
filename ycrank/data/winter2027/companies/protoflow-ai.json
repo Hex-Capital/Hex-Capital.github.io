@@ -8,11 +8,11 @@
     "batch": "Winter 2027",
     "industry": "B2B / B2B -> Engineering, Product and Design",
     "team_size": "2",
-    "founder_count": "Unknown",
+    "founder_count": "2",
     "location": "Austin, TX, USA",
     "tags": "Design Tools, Electronics, AI",
     "yc_partner": "Harshita Arora",
-    "emails": "admin@protoflow.ai (shared inbox for support, partnerships, and press, [ProtoFlow Contact](https://www.protoflow.ai/contact))"
+    "emails": "admin@protoflow.ai, support and press ([ProtoFlow Contact](https://www.protoflow.ai/contact)), partners@protoflow.ai, sponsorships ([ProtoFlow Sponsorships](https://www.protoflow.ai/sponsorships))"
   },
   "tags": [
     "Design Tools",
@@ -20,35 +20,35 @@
     "AI"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-04T00:00:42.522Z",
+  "memoGeneratedAt": "2026-12-11T17:34:34.230Z",
   "evalScores": {
     "agi": {
-      "score": 23,
+      "score": 19,
       "maxScore": 150,
-      "tier": "Pass"
+      "tier": "Strong Pass"
     },
     "hypergrowth": {
-      "score": 69,
+      "score": 65,
       "maxScore": 100,
       "tier": "Invest"
     },
     "exit": {
-      "score": 40,
+      "score": 42,
       "maxScore": 100,
       "tier": "Pass"
     }
   },
   "consolidatedScores": {
-    "AGI": 23,
-    "HG": 69,
-    "EXIT": 40
+    "AGI": 19,
+    "HG": 65,
+    "EXIT": 42
   },
-  "consolidatedAvg": 41.44,
-  "consolidatedRank": 4,
+  "consolidatedAvg": 39.89,
+  "consolidatedRank": 6,
   "traction": {
-    "tractionRank": 7,
-    "tractionScore": 69,
-    "tractionReason": "25 paying subscribers, 800 daily users designing circuit boards"
+    "tractionRank": 12,
+    "tractionScore": 57,
+    "tractionReason": "800 daily users, 20,000+ cumulative downloads, current subscriber count undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/protoflow-ai.md",

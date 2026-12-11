@@ -1,27 +1,27 @@
 ﻿# Operon -- Exit Evaluation
 
-**Action:** Watch
+**Action:** Watch  
 **Evidence confidence:** Low
 
 ### Company case
 
-The strongest route is a strategic sale to an industrial software vendor. Operon documents a plant graph that links equipment across drawing sheets and revisions, with a record of engineer verification. The acquisition rationale is that a vendor could use that capability to add engineering review and approval workflows to its existing platform. Early coverage reported more than 200 real drawings uploaded during testing. Operon claims $2.8 million in average annual savings per deployment, but the memo provides no breakdown that connects those savings to a buyer’s incremental revenue, avoided development cost, or willingness to pay. (Defensibility, The Idea, Market & Traction)
+Operon’s strongest route is a strategic sale to an industrial software platform. Operon documents a workflow that traces connections across piping and instrumentation diagrams and records how engineers verified the resulting asset data. A platform such as Cognite could use that workflow to bring scanned plant drawings into its operational data products and expand what it sells to engineering teams. That is an inferred reason to buy. The memo establishes a product fit and leaves buyer interest and willingness to pay open. (The Idea, Defensibility, Market & Traction)
 
-The next milestone is to show repeatable paid production use across multiple plants, including a second site using an existing workflow configuration, with measured customer savings and implementation hours. A 12–18 month test is a planning assumption. Chen reports about 20 clients across proofs of concept and full contracts and a $700,000 pre-seed round. The listed deployment-engineer role carries a $100,000–$150,000 base salary. Those signals make the test plausible, while the paid production count, remaining runway, and cost per rollout are unknown. A sale of the software and associated IP appears structurally plausible given the documented isolated deployment options. Customer contract assignment and continued access to confidential plant data remain unverified. The memo supplies no evidence of an independent liquidity route for this holder. (Market & Traction, The Idea, Key Risks)
+The milestone is repeatable paid production deployment across multiple plants, with customer-verified engineering time savings and measured deployment effort. The memo records a product launch, and the founder reports about 20 clients across proofs of concept and full contracts and a $700,000 pre-seed round. Those signals make the test plausible at seed. The paid production count, rollout cost, and remaining runway are unknown. Operon’s claimed $2.8 million in average annual deployment savings comes without a sample or methodology, so it cannot anchor an acquisition price. Rights to transfer customer contracts and controlled drawing data are unverified. The private-equity pitch describes portfolio deployments and provides no evidence of an independent liquidity route. (Market & Traction, The Idea, Key Risks)
 
-The benchmark assumes a $500,000 check at a $10 million post-money valuation, 5% initial ownership diluted to 3%, and no follow-ons. The eight-year 5× objective requires $2.5 million in gross cash, or about $83.3 million in distributable equity value at 3%. Both sale cases below assume an eligible sale of the holder’s entire stake, paid in cash at closing within eight years, with no senior preference diverting the holder’s pro rata share. The prices and adjustments are illustrative.
+The shared benchmark assumes a $500,000 check at a $10 million post-money valuation, 5% starting ownership diluted to 3%, and no follow-ons. The holder needs $2.5 million in cash within eight years, requiring about $83.3 million in distributable equity at 3% pro rata ownership. The following prices are illustrative assumptions. Both sale cases assume $5 million in net debt and deal costs combined, no senior preference claims, an eligible holder selling its entire stake, and full cash payment at closing within eight years.
 
-| Scenario | Proceeds bridge | Holder cash |
+| Scenario | Enterprise value to distributable equity | Cash to holder |
 |---|---|---|
-| Modest sale | $50M enterprise value less $5M in net debt and deal adjustments leaves $45M for equity holders | $1.35M (2.7×) |
-| Strong sale | $100M enterprise value less the same $5M leaves $95M for equity holders | $2.85M (5.7×) |
-| Prolonged private | Cash is reinvested, with no distribution or eligible share purchase within eight years | $0 |
+| Modest sale | $50 million less $5 million leaves $45 million | $1.35 million, or 2.7× |
+| Strong sale | $100 million less $5 million leaves $95 million | $2.85 million, or 5.7× |
+| Prolonged private | Continued operation with cash reinvested and no eligible share sale or payout | $0 realized within eight years |
 
-Even in the strong sale case, selling only 80% of the holding would realize $2.28 million. The memo supplies no buyer price, comparable transaction, or buyer economics that support either sale value. (Market & Traction, Key Facts)
+The strong case clears the hurdle under those assumptions. At that price, deductions beyond the assumed $5 million could absorb only about $11.7 million more before the pro rata payout falls below target. The memo gives no revenue amount, buyer valuation, or transaction terms that would support that price or payout. (Key Facts)
 
 ### Countercase
 
-Cognite already offers automated diagram parsing, while Operon’s customer-specific integrations and engineer verification may make deployments labor-intensive. A buyer could build the remaining workflow features on its existing parser, especially if confidential plant data and customer permissions are difficult to carry through a sale. That countercase weakens the rationale for paying a strategic premium. The memo establishes neither a structural closing block nor materially inadequate proceeds under every credible sale case, so the Pass gate does not apply. (Defensibility, Market & Traction, Key Risks)
+An incumbent could build enough of the workflow internally. AVEVA’s announced industrial knowledge graph overlaps with Operon’s retrieval and asset modeling, while customer-specific connectors and embedded engineering could make Operon expensive to roll out across a buyer’s installed base. Together, those risks weaken the case for paying a price that clears the holder’s hurdle. The memo leaves open whether an incumbent can replicate cross-sheet verification or whether the strongest credible sale would fall short, so the Pass gate remains untriggered. (Defensibility, Key Risks)
 
 ### Dimension Scores
 
@@ -29,12 +29,12 @@ Cognite already offers automated diagram parsing, while Operon’s customer-spec
 |-----------|-------|
 | Counterparty rationale or source of cash | 16/30 |
 | Plausible investor proceeds | 8/30 |
-| Milestones and capital needed | 11/20 |
-| Transaction feasibility | 6/10 |
+| Milestones and capital needed | 12/20 |
+| Transaction feasibility | 5/10 |
 | Independent alternatives | 2/10 |
 
 **Total Score: 43/100** (Pass)
 
 ### Decisive diligence question
 
-Can an industrial software buyer substantiate a build-versus-buy case for Operon that supports at least $83.3 million in distributable equity value after deal adjustments? Buyer-validated economics grounded in repeatable paid deployments would move the action to Reach out if they support that hurdle. An unsupported valuation leaves the action at Watch.
+Would an industrial software buyer pay enough for Operon’s verified P&ID workflow to leave at least $83.3 million in distributable equity under the benchmark ownership terms? A buyer-side build-versus-buy analysis or an indicative price range grounded in repeat paid deployments and customer-verified savings would answer it. Move to Reach out if that evidence supports clearing the cash hurdle after deal adjustments and the holder’s waterfall. Move to Pass if the strongest credible sale range leaves the holder materially short.

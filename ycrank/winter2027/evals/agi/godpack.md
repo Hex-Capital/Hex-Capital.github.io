@@ -5,13 +5,13 @@
 
 ### Company case
 
-Godpack sells digital packs that reveal physical trading cards. Buyers can vault eligible cards, sell them back in-app, or request shipment. The buyback removes the need for collectors to arrange their own resale. The memo describes a collectibles business and identifies no AI workload that depends on a scarce input Godpack supplies. It also gives no evidence that AI lowers the cost of delivering a successful transaction enough to open a previously uneconomic use. Both AGI paths score zero, triggering Pass. (*The Idea*, *Key Risks*)
+Godpack sells browser-based packs that draw physical collectibles from published pools and let buyers ship or sell back their pulls. The memo identifies no AI workload, scarce input, or role for Godpack in relieving an AI deployment bottleneck. The current delivery model combines online draws, inventory, and buybacks. The memo shows no AI-driven reduction in cost per successful transaction that opens a previously uneconomic buyer segment or purchase frequency. Both AGI paths score zero, triggering Pass. (The Idea, Defensibility)
 
-PackScout lists 2,102 paid openings of the $100 Master pack over 10 days using vendor data, and one collector describes a paid session. The founder separately reports more than $2.5 million in pack spend and 10,000 pack openers. These signals support early paid demand, with limited visibility into repeat purchasing. The live product and Yu’s exchange experience support execution credit. GameStop’s comparable reveal-and-vault workflow limits defensibility, while Godpack’s higher standard buyback gives buyers a reason to choose it today. The disclosed prices and fees leave contribution per pack unknown after card acquisition, buybacks, and fulfillment. (*Market & Traction*, *Founders & Team*, *The Idea*, *Defensibility*)
+The live product and a customer’s account of a $10 purchase support early demand and show the team shipped a working buying experience. PackScout recorded 553 paid pulls across two pack types in a ten-day snapshot using Godpack’s feed. The founder reported more than $2.5 million in pack spending and more than $1 million in net cash deposits. Cohort repeat rates, net revenue, and fulfillment reliability remain unverified. Listed fees show how Godpack charges, while inventory cost, buyback losses, and fulfillment costs remain unknown. Those gaps limit confidence in demand durability and contribution per transaction. (Market & Traction, The Idea, Key Risks)
 
 ### Countercase
 
-The strongest case for reconsidering is that AI-assisted card identification and pricing could make buybacks viable on low-value pulls that collectors would otherwise find too costly to resell. This is a scenario assumption grounded in Godpack’s $1 pack and the memo’s account of errors matching cards to the correct printing. Comparable models would still leave buyers needing a service that holds, buys back, or ships the physical card. The memo supplies no evidence of AI-driven savings or newly viable transactions, so the Pass gate still applies. (*The Idea*, *Key Risks*)
+Godpack’s $1 entry packs, disclosed odds, and 95% standard buyback could make low-ticket collecting more attractive. Creator-curated packs could also give buyers a reason to return. GameStop already offers randomized digital packs with vaulting, buyback, and delivery, and the memo provides no creator-level retention evidence. The case supports a differentiated retail offer at launch, with limited evidence of durable value capture and no basis to clear either AGI gate. (The Idea, Defensibility)
 
 ### Dimension Scores
 
@@ -28,4 +28,4 @@ The strongest case for reconsidering is that AI-assisted card identification and
 
 ### Decisive diligence question
 
-Can AI-assisted identification and pricing make low-value buybacks viable where the existing workflow falls below break-even? A paid pilot comparing the two workflows on comparable cards would change the action to Reach out if buyers use the newly viable buybacks and the AI-assisted workflow earns positive contribution per completed buyback after pricing errors, manual review, and handling.
+Can AI make a specific buyer segment or purchase frequency viable that Godpack’s current workflow cannot serve economically? A paid pilot showing repeat use and a viable fully loaded cost per completed transaction against the current workflow would change the action to Reach out if buyers still need Godpack to supply the inventory and execute draws, buybacks, and fulfillment under model parity.

@@ -5,36 +5,34 @@
 
 ### Company case
 
-Plyxl’s strongest exit path is a strategic sale to a manufacturing ERP vendor. Plyxl says it is developing quoting and costing workflows with its first shops. A buyer could distribute those workflows to its existing customers if Plyxl can show that its software reduces estimator time across shops and that each deployment reuses enough of the same product. The memo provides no measured savings, paid retention, or buyer interest. *(The Idea, Market & Traction)*
+A strategic sale to a shop ERP vendor is Plyxl’s strongest exit route. Plyxl says it maps a manufacturer’s existing workflows and builds a system spanning quoting through invoicing. An incumbent such as ECI could have a reason to buy if Plyxl’s tooling lets it bring spreadsheet-heavy shops onto its software with less engineering work. That buyer benefit is an inference. The memo documents published subscription pricing and a free build before acceptance, but identifies no current ERP customers, pilots, or usage. The CTO reports $500,000 in YC funding, which could support early deployments. Runway and implementation costs remain unknown. (*The Idea*, *Market & Traction*, *Key Risks*)
 
-A plausible seed milestone is several paying shops using the same core quoting workflow for six months, with measured estimator time saved, quote accuracy after manual review, and implementation hours per shop. The reported $500,000 convertible note is a funding signal. Available cash, burn, and deployment costs remain unknown. Plyxl’s stated approach of starting with read-only access and requesting separate writeback permission leaves customer consent and contract transferability open in a sale. *(Market & Traction, Key Risks)*
+The benchmark assumes a $500,000 check at a $10 million post-money valuation, 5% ownership diluted to 3%, and no follow-ons. A 5× return requires $2.5 million in cash within eight years, or about $83.3 million in distributable equity value at 3%. Both sale scenarios below assume an eligible sale of the holder’s entire stake for cash within eight years, with no senior claims diverting proceeds after the stated deductions. The values are illustrative assumptions. The memo’s pricing describes what customers would pay for the software and supplies no basis for a buyer’s valuation. (*The Idea*, *Market & Traction*)
 
-The reported note’s terms are unavailable, so the proceeds bridge uses the shared benchmark of a $500,000 check at a $10 million post-money valuation, with 5% ownership diluted to 3% and no follow-ons. The eight-year objective is $2.5 million in gross cash, which requires about $83.3 million in distributable equity value at 3%. Both sale scenarios assume $5 million in combined debt and deal deductions, an all-cash close within eight years, eligibility to sell the full stake, and pro rata distribution of the remaining equity proceeds without further preference or escrow deductions.
+| Scenario | Enterprise value to distributable equity | Holder cash |
+|---|---|---:|
+| Modest sale | $30M less $5M in net debt and deal adjustments leaves $25M | $750K (1.5×) |
+| Strong sale | $100M less $10M in net debt and deal adjustments leaves $90M | $2.7M (5.4×) |
+| Prolonged private | The company reinvests available cash, with no payout or eligible share purchase within eight years | $0 realized |
 
-| Scenario | Proceeds bridge | Holder cash |
-|-----------|-----------------|-------------|
-| Modest sale | $40M enterprise value less $5M in deductions leaves $35M for equity | $1.05M (2.1×) |
-| Strong sale | $100M enterprise value less $5M in deductions leaves $95M for equity | $2.85M (5.7×) |
-| Prolonged private | Cash is reinvested, with no eligible share purchase or distribution | $0 |
-
-These prices are illustrative assumptions. Even in the strong sale, a transaction that cashes out only half the holder’s stake at the same price yields about $1.43 million. The memo supplies no buyer economics or transaction evidence to anchor either price and no evidence of an independent liquidity route. *(Market & Traction, Key Facts)*
+At 2.5% ownership, even the strong sale yields $2.25 million. Actual ownership, waterfall terms, and sale eligibility are unverified, and the memo supplies no evidence of an independent liquidity route. Watch fits the gap in customer and buyer economics needed to support a sale that clears the hurdle.
 
 ### Countercase
 
-An ERP vendor could build enough quoting functionality internally. Fulcrum already offers an AI assistant that uses shop data inside its suite. Plyxl’s staff still build customer-specific systems, and Plyxl says unmatched quote lines go to a human estimator. If the work stays bespoke, an acquirer has less reason to pay for a product it can roll out across its customer base. That risk supports Watch. The evidence establishes neither a structural barrier to a sale nor a credible price ceiling that would trigger Pass. *(The Idea, Defensibility, Key Risks)*
+ECI already offers AI quoting and reporting inside JobBOSS², and Fulcrum markets tools that learn shop-specific quoting and purchasing rules. An incumbent could extend those features while Plyxl absorbs the engineering cost of bespoke builds before customers accept and pay. That could leave Plyxl with a service-heavy business and give an incumbent little reason to acquire it. The overlap weakens the buyer case, but the memo does not establish a ready substitute for the full workflow replacement, a structural closing barrier, or a supported sale-price ceiling below the holder’s hurdle. The Pass gate is untriggered. (*Defensibility*, *Key Risks*)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Counterparty rationale or source of cash | 12/30 |
+| Counterparty rationale or source of cash | 11/30 |
 | Plausible investor proceeds | 8/30 |
-| Milestones and capital needed | 10/20 |
+| Milestones and capital needed | 9/20 |
 | Transaction feasibility | 5/10 |
 | Independent alternatives | 2/10 |
 
-**Total Score: 37/100** (Pass)
+**Total Score: 35/100** (Pass)
 
 ### Decisive diligence question
 
-Can a manufacturing ERP vendor substantiate a purchase-price range that clears the holder’s cash hurdle using measured quoting savings and deployment costs from several paying shops? Buyer feedback tied to those results and a price range that clears the hurdle after deal deductions would move the action to Reach out. Until then, Watch.
+Can Plyxl demonstrate repeatable implementation savings at paying shops large enough to justify an acquisition that clears the holder’s hurdle? Several paid production rollouts with measured engineering hours and deployment costs would let a prospective buyer compare buying Plyxl with building the capability internally. Move to Reach out if that comparison supports a credible price range that could yield $2.5 million to the holder after deal adjustments and the waterfall.

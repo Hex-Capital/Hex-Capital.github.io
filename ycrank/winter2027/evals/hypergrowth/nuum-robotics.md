@@ -5,28 +5,28 @@
 
 ### Company case
 
-Nuum describes a snake-like robot for maintenance inside machinery. The memo documents a browser demo with segment-by-segment bending and lighting controls, and identifies a recurring job for aircraft engine maintenance teams that need access to internal components while limiting grounded time. Assuming strong fit for one on-wing task, the most plausible growth path is to reuse the same robot configuration and maintenance procedure with providers servicing the same engine family across markets. The controls are a plausible reusable component. Physical task performance and the amount of work needed to transfer the procedure remain uncertain. (The Idea, Key Risks)
+Assuming strong fit with an aircraft engine maintenance crew, Nuum’s most credible growth path is to repeat one in-engine job across service sites that maintain the same engine model. Nuum’s public browser demo shows individual segment steering and light control. Those controls are plausibly reusable across markets, while physical tool performance and the transferability of approved procedures remain uncertain. The demo, contact inbox, and YC listing give buyers a way to discover Nuum. First value would come from completing a maintenance task on an engine, and the memo provides no evidence of a repeatable purchase or deployment process for that step. (The Idea, Key Risks)
 
-The MRO Americas exhibitor listing gives Nuum a concrete way to meet buyers. The memo leaves purchase, qualification, and onboarding for an ordinary buyer unverified. Repeated engine maintenance creates opportunities for reuse, but Nuum’s billing model and ability to expand revenue within an account are unknown. The reported $500K financing leaves paid adoption and its pace unknown. (The Idea, Market & Traction, Key Facts)
+Recurring inspections give a fleet or service organization a reason to use the robot again. Under an assumed per-job model, an account could spend more as it assigns more jobs. The memo gives no actual billing terms, repeat purchases, or account expansion. It reports accelerator funding and public attention, with no usable evidence of realized sales, paying customers, or confirmed pre-revenue status. Initial traction therefore takes the absent-evidence default. (The Idea, Market & Traction, Key Facts)
 
-Under a **per-job billing scenario**, incremental contribution would be the job fee less attributable selling and onboarding, hardware and tooling capacity, field labor, and support. Reusing a qualified setup across jobs could spread deployment costs, especially if customer technicians can operate it independently. The memo gives no prices, utilization, or delivery labor figures to test that scenario. These gaps support Low confidence. (The Idea, Defensibility, Key Risks)
+In the per-job scenario, incremental contribution would be the job fee less attributable selling and onboarding effort, operator and setup time, and hardware deployment and support costs. More volume could require additional robots. The memo identifies a specific potential lever: validated access routes and tool settings for the same engine model could shorten repeat setups. Pricing, field labor, and robot utilization remain unverified, so the direction of contribution is uncertain. (The Idea, Defensibility, Key Risks)
 
 ### Countercase
 
-Existing on-wing borescopes already handle visual checks. A task that justifies buying Nuum may therefore require the robot to perform a physical intervention with enough positioning accuracy and tool stability to satisfy an accepted maintenance procedure. If each engine type or site requires custom tooling, fresh qualification, and ongoing Nuum staffing, those costs could make fast growth infeasible even with strong initial fit. The memo identifies these risks but does not establish that the work is unavoidable across deployments, so the structural downside gate stays open. (The Idea, Defensibility, Key Risks)
+Established digital borescopes already serve blade-imaging jobs. Tasks that justify a robot may demand accurate tool placement under load, which Nuum’s simulation does not demonstrate. The closest documented programs sit within engine manufacturers’ service operations, and U.S. adoption would depend on fitting accepted maintenance procedures and tooling requirements. These dependencies could leave Nuum with a narrow set of jobs and substantial hands-on work at each deployment. The structural gate remains open because the memo leaves a credible route through reuse within one engine model and service network. It does not establish that each market requires a substantial rebuild or that each additional deployment is economically infeasible. (Market & Traction, Key Risks)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
 | Global buyer demand | 11/25 |
-| Repeatable acquisition and onboarding | 9/25 |
-| Retention economics | 7/20 |
+| Repeatable acquisition and onboarding | 4/25 |
+| Retention economics | 8/20 |
 | Initial traction | 7/20 |
-| Cost economics | 4/10 |
+| Cost economics | 5/10 |
 
-**Total Score: 38/100** (Pass)
+**Total Score: 35/100** (Pass)
 
 ### Decisive diligence question
 
-Can a second independent maintenance provider in another market pay to perform the same on-wing task on the same engine family using the first provider’s robot configuration and procedure? A completed paid rollout, repeat jobs run by customer technicians, and a deployment cost breakdown would show how much qualification, setup, and support transfer. Move to Pass if replication requires unavoidable site-specific engineering or staffing that makes incremental contribution unworkable. A successful replication would justify rescoring for Reach out, which requires a score of at least 65 and Medium or High confidence.
+Can one maintenance organization deploy the same robot and approved procedure for a paid, recurring job on the same engine model at a second site in another market, with limited setup and positive incremental contribution? Completed jobs at both sites, with actual fees, training and setup hours, and hardware and support costs, would answer it. Successful replication would support a rescore for Reach out, which requires at least 65 points and Medium confidence. Evidence that each site needs bespoke engineering and qualification with no credible path to positive contribution would move the action to Pass.

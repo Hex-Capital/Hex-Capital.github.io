@@ -7,19 +7,19 @@
     "yc_page": "https://www.ycombinator.com/companies/infinilearn",
     "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/infinilearn))",
     "industry": "Education / Education",
-    "team_size": "0",
+    "team_size": "1 (founder-count minimum)",
     "founder_count": "1",
-    "location": "",
+    "location": "Los Angeles, CA, USA",
     "tags": "Education, Gaming",
     "yc_partner": "Brad Flora",
-    "emails": "adrian@infinilearn.com — founder, school demos, privacy and accessibility ([Infinilearn teacher guide](https://www.infinilearn.com/teachers), [privacy policy via search snippet](https://play.infinilearn.com/privacy?lang=en), [accessibility report](https://www.infinilearn.com/accessibility))"
+    "emails": "adrian@infinilearn.com (Adrian Martinez, founder and published company contact, [Infinilearn accessibility report](https://www.infinilearn.com/accessibility))"
   },
   "tags": [
     "Education",
     "Gaming"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-03T23:56:43.976Z",
+  "memoGeneratedAt": "2026-12-11T17:29:41.930Z",
   "evalScores": {
     "agi": {
       "score": 22,
@@ -27,27 +27,27 @@
       "tier": "Pass"
     },
     "hypergrowth": {
-      "score": 58,
+      "score": 53,
       "maxScore": 100,
       "tier": "Neutral"
     },
     "exit": {
-      "score": 41,
+      "score": 40,
       "maxScore": 100,
       "tier": "Pass"
     }
   },
   "consolidatedScores": {
     "AGI": 22,
-    "HG": 58,
-    "EXIT": 41
+    "HG": 53,
+    "EXIT": 40
   },
-  "consolidatedAvg": 37.89,
+  "consolidatedAvg": 35.89,
   "consolidatedRank": 10,
   "traction": {
-    "tractionRank": 9,
-    "tractionScore": 63,
-    "tractionReason": "First paying RPG user, 100,000+ signups, 2M+ problems solved"
+    "tractionRank": 11,
+    "tractionScore": 59,
+    "tractionReason": "130,000+ signups, up from 50,000+, with 6,900+ teachers"
   },
   "paths": {
     "memo": "winter2027/memos/infinilearn.md",

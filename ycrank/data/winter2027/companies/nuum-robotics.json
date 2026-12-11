@@ -7,12 +7,12 @@
     "yc_page": "https://www.ycombinator.com/companies/nuum-robotics",
     "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/nuum-robotics))",
     "industry": "Industrials / Industrials -> Manufacturing and Robotics",
-    "team_size": "",
+    "team_size": "2 (founder-count minimum)",
     "founder_count": "2",
     "location": "Waterloo, ON, Canada",
     "tags": "Robotics, Energy, Aerospace, Automation",
     "yc_partner": "Jared Friedman",
-    "emails": "founders@nuumrobotics.com, shared founders’ inbox ([Nuum Robotics website](https://nuumrobotics.com/))"
+    "emails": "founders@nuumrobotics.com (shared founder inbox, [Nuum Robotics contact page](https://nuumrobotics.com/))"
   },
   "tags": [
     "Robotics",
@@ -21,7 +21,7 @@
     "Automation"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-04T00:02:40.793Z",
+  "memoGeneratedAt": "2026-12-11T17:35:33.781Z",
   "evalScores": {
     "agi": {
       "score": 16,
@@ -29,27 +29,27 @@
       "tier": "Strong Pass"
     },
     "hypergrowth": {
-      "score": 38,
+      "score": 35,
       "maxScore": 100,
       "tier": "Pass"
     },
     "exit": {
-      "score": 41,
+      "score": 37,
       "maxScore": 100,
       "tier": "Pass"
     }
   },
   "consolidatedScores": {
     "AGI": 16,
-    "HG": 38,
-    "EXIT": 41
+    "HG": 35,
+    "EXIT": 37
   },
-  "consolidatedAvg": 29.89,
-  "consolidatedRank": 23,
+  "consolidatedAvg": 27.56,
+  "consolidatedRank": 26,
   "traction": {
-    "tractionRank": 25,
-    "tractionScore": 6,
-    "tractionReason": "Trade-show booth listed, no disclosed pilots or sales"
+    "tractionRank": 27,
+    "tractionScore": 2,
+    "tractionReason": "No disclosed maintenance robot deployments, pilots, or sales"
   },
   "paths": {
     "memo": "winter2027/memos/nuum-robotics.md",

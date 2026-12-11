@@ -1,19 +1,19 @@
 ﻿# Xulux -- AGI Evaluation
 
 **Action:** Pass  
-**Evidence confidence:** Low
+**Evidence confidence:** Medium
 
 ### Company case
 
-Xulux published a benchmark of how Claude Code and Codex used three scraping tools. The company says its product generates feature-specific app-building tests, runs them across models and agent harnesses, and reruns them as vendors ship changes. This supports a commercial use in release QA. The benchmark shows that the team can run cross-agent comparisons, while the memo leaves customer deployments and conversion gains from the current product unverified. (The Idea, Market & Traction, Key Risks)
+Xulux helps developer-tool vendors find where coding agents abandon setup or implementation. For **Building blocks of superintelligence**, the relevant workload is a coding agent integrating a vendor’s tool. Product-specific tests can expose failures in that workflow, but the memo establishes neither a scarce input limiting agent deployment nor a reason equivalent testing capacity would be slow to add. Vendors already use in-house harnesses and manual trace review, and the memo identifies overlapping testing tools. That leaves this path at zero. (The Idea; Key Risks)
 
-Both AGI paths score zero. For **Building blocks of superintelligence**, the workload is coding-agent integration with third-party tools. Failed integrations suggest a QA need, but the memo identifies no scarce input that constrains AI deployment or would remain scarce as capacity grows. For **Industry enabled by superintelligence**, the documented in-house workflow already uses agents to execute tests while people write tasks and grade results. Xulux’s design could reduce that labor, but the memo leaves the previously excluded buyer or testing cadence and its affordability threshold unestablished. (The Idea, Market & Traction)
+For **Industry enabled by superintelligence**, the assistant-ui repository shows that Xulux delivered product-specific tasks, outcome verifiers, and results across three agent harnesses. The memo describes a workflow for proposing repairs, with production repair accuracy still unverified. It gives no baseline for labor per verified result or evidence that automation brought a previously excluded vendor or testing cadence within budget. This path also scores zero, triggering Pass. (Defensibility; Market & Traction; Key Risks)
 
-Overlapping products and an in-house route limit value capture. Customer-specific failure histories could build switching costs, which remain unproven. The current benchmark and the founders’ developer-tool experience support seed-stage execution credit. The assistant-ui testimonial concerns the earlier Playgrounds product, and the memo supplies no current-product trial, revenue, or cost per reliable regression check. (Defensibility, Market & Traction, Founders & Team, Key Facts)
+The assistant-ui merge is a concrete buyer adoption signal and shows the team can ship a cross-harness suite. Payment, repeat use, and reliable repair delivery remain unverified. The customer-hosted suite and available self-service alternatives limit Xulux’s leverage, while the potential switching cost of an accumulated regression library remains an inference. The memo provides no price or delivery-cost data for the next engagement, so scale economics takes the absent-evidence default. The shipped artifact supports medium confidence despite the commercial gaps. (Market & Traction; Founders & Team; Defensibility; The Idea; Key Facts)
 
 ### Countercase
 
-A small developer-tool vendor might find it too labor-intensive to write, run, and maintain reliable tests across agent harnesses for every release. If AI cuts test authoring and upkeep enough to make that cadence affordable, Xulux could sell the ongoing work of maintaining test environments, validating results, and diagnosing regressions even when buyers have access to comparable models. The described workflow and benchmark make this scenario plausible. The memo supplies no vendor example or cost comparison showing that it crosses the threshold, so the two-zero Pass gate applies. (The Idea, Market & Traction, Defensibility)
+A viable seed case is that smaller vendors could afford regression testing on every release if AI reduced the labor needed to maintain tests and triage failures across harnesses. The assistant-ui suite shows that Xulux can deliver the workflow. Under model parity, vendor-specific outcome verifiers and ongoing maintenance could still give buyers a reason to pay for the service. The affordability threshold and buyer preference remain assumptions, so this case does not clear either path’s decision gate. (The Idea; Defensibility; Key Risks)
 
 ### Dimension Scores
 
@@ -21,13 +21,13 @@ A small developer-tool vendor might find it too labor-intensive to write, run, a
 |-----------|-------|
 | Building blocks of superintelligence | 0/50 |
 | Industry enabled by superintelligence | 0/50 |
-| Durable value capture | 3/20 |
-| Customer demand | 4/15 |
+| Durable value capture | 4/20 |
+| Customer demand | 6/15 |
 | Team and execution | 6/10 |
 | Scale economics | 2/5 |
 
-**Total Score: 15/150** (Strong Pass)
+**Total Score: 18/150** (Strong Pass)
 
 ### Decisive diligence question
 
-Can a paying developer-tool vendor sustain per-release cross-harness testing with Xulux after finding that cadence unaffordable in-house? A paid trial across several releases would change the action to Reach out if it documents the vendor’s prior cost barrier, shows that cost per reliable check falls within budget after setup, compute, maintenance, and review, and confirms that the vendor chooses to keep paying for the managed workflow despite access to comparable models.
+Can Xulux turn an unaffordable per-release testing workflow into a recurring paid engagement for a developer-tool vendor? A vendor that previously skipped per-release cross-harness testing would need to document that Xulux’s AI-assisted workflow lowered the fully loaded cost per verified regression result at comparable coverage enough to fit its budget, then pay to use it across multiple releases despite access to comparable models. That result would change the action to Reach out.

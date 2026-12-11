@@ -5,29 +5,29 @@
 
 ### Company case
 
-The memo identifies no AI workload that Origin supplies with a scarce input. HIRO applies robot-learning models to factory tasks, so the building-blocks path earns zero. (The Idea, Market & Traction)
+Origin supports a plausible AI-enabled industry path in manual packing for small and midsize manufacturers. HIRO says these buyers still pack by hand when conventional automation demands too much equipment or robotics engineering. Base Station records operator demonstrations and trains policies that Origin runs under supervision. The memo records a supervised physical demo and HIRO’s report of 100 successful simulated pick-and-place tests. The seed-stage inference is that learning from demonstrations could reduce custom programming and make a packing station economical for a buyer that currently relies on manual labor. The demo leaves labor savings, cycle time, and intervention rates unmeasured. Under model parity, the buyer would still need hardware, workstation integration, and support to get products packed. (*The Idea*, *Market & Traction*, *Key Risks*)
 
-The supported path is making automation viable for small and midsize manufacturers that still pack by hand because conventional equipment and specialist integration are too expensive. The memo describes public packing demos and a $9,950 listing. HIRO says Base Station learns from teleoperated demonstrations and runs the resulting policies under supervision. The seed hypothesis is that teaching a human-height, dual-arm unit by demonstration reduces setup and reprogramming labor enough to make an existing packing station economical to automate. That assumes operators can handle exceptions without giving back the labor savings. Even with equivalent models, a buyer still needs hardware, workstation integration, and reliable physical execution. The demos show task feasibility, while the cost per acceptable pack and the buyer’s adoption threshold remain unmeasured. (The Idea, Key Risks)
+The building-blocks path scores zero. The memo describes a robot that can collect training demonstrations and run policies. It supplies no evidence that Origin addresses a scarce input for a specific AI workload. (*The Idea*, *Defensibility*)
 
-HIRO’s integrated robot, controls, and software provide some differentiation, though competing dual-arm systems already offer similar learning workflows. HIRO reports that unnamed partners use its desktop preview. That is early trial activity, with refundable reservations offered and no disclosed paid deployment or purchase commitment. The public demos and the founders’ prior industrial robotics and controls work support prototype execution. The list price alone leaves the cost of building, delivering, and supporting each additional unit unknown. These gaps keep evidence confidence low. (Defensibility, Market & Traction, Founders & Team, Key Risks)
+The packing case assumes a buyer can spread the $9,950 hardware purchase over enough acceptable packs to recover the upfront cost. The relevant comparison is fully loaded cost per acceptable pack, including setup, changeovers, supervision, recovery, and maintenance, against the buyer’s manual baseline. The founders’ robotics experience and integrated prototype support execution at the current stage and provide a modest integration advantage. The unnamed partner preview and refundable reservation offer establish no buyer commitment. The memo supplies no unit costs for manufacturing and supporting the next robot. (*The Idea*, *Founders & Team*, *Defensibility*, *Market & Traction*, *Key Facts*)
 
 ### Countercase
 
-Supervised packing may still require enough operator time, retraining, and recovery work to keep the fully loaded cost per acceptable pack above manual packing. The demos leave throughput, intervention frequency, and uptime unverified. Overlapping robot platforms also give buyers alternatives if the workflow becomes economical. The unresolved cost threshold makes this a Watch, with a customer deployment able to test it directly. (The Idea, Defensibility, Key Risks)
+Origin could leave the manufacturer staffing the station for interventions and changeovers, erasing the savings that would make automation viable. The supervised demo and simulation leave that possibility open. Competing platforms already offer overlapping training and deployment workflows, and Galaxea lists a $7,699 desktop system for buyers whose tasks fit it. The production cost gap triggers Watch. The supervised physical run gives the packing mechanism enough support to clear the gate for companies with zero fit on both paths. (*Defensibility*, *Market & Traction*, *Key Risks*)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
 | Building blocks of superintelligence | 0/50 |
-| Industry enabled by superintelligence | 18/50 |
-| Durable value capture | 7/20 |
-| Customer demand | 5/15 |
-| Team and execution | 7/10 |
+| Industry enabled by superintelligence | 11/50 |
+| Durable value capture | 6/20 |
+| Customer demand | 4/15 |
+| Team and execution | 6/10 |
 | Scale economics | 2/5 |
 
-**Total Score: 39/150** (Pass)
+**Total Score: 29/150** (Pass)
 
 ### Decisive diligence question
 
-Can Origin make automation pay for a small manufacturer that currently packs by hand? Move to Reach out if a paid pilot confirms that Origin meets the buyer’s throughput and quality requirements across representative shifts and product changeovers at a lower fully loaded cost per acceptable pack, including equipment, setup, supervision, downtime, and rework. (The Idea, Key Risks)
+Can Origin lower the fully loaded cost per acceptable pack for a manufacturer that currently packs by hand because conventional automation is out of reach? A paid on-site pilot that meets the buyer’s throughput and quality requirements across normal changeovers, with measured setup, supervision, and recovery costs below the manual baseline on a per-pack basis, would move the action to Reach out.

@@ -1,32 +1,32 @@
 ﻿# SPITA Labs -- Hypergrowth Evaluation
 
-**Action:** Watch  
+**Action:** Watch
 **Evidence confidence:** Low
 
 ### Company case
 
-Assuming strong fit with robotics teams that frequently revise custom electronics, SPARC has a plausible path to serving the same prototyping job across markets. SPITA describes a common backplane with plug-in cards, software-configurable power and data pins, and schematic export. Those features could let teams reuse the same kit across design revisions and could give them a reason to buy additional cards as projects change. Cross-market compatibility, repeat purchases, and recurring billing remain unverified. (The Idea, Defensibility)
+Assuming strong product-market fit with robotics prototyping teams, SPARC has a credible path to serving the same bench workflow across markets. Its modular backplane and KiCad netlist import suggest teams can reuse the core product to reroute digital connections as designs change. That supports broad portability for the current robotics use case. The server opportunity is still on the roadmap. (The Idea, Defensibility)
 
-The memo identifies robotics teams as the intended first buyers. It leaves the acquisition channel, purchase and setup flow, commercial launch timing, and paid adoption unknown. The reported academic work covers subsystem prototypes, with the integrated architecture described as conceptual. (The Idea, Market & Traction, Key Facts, Key Risks)
+The public waitlist provides a way for teams to express interest, and starter cards and software-configured routing provide a reusable path to first value. Pricing requires follow-up, and independent purchase and activation remain unverified. The company announced January 1, 2027 availability and listed four starter cards as in stock. The memo establishes neither realized sales nor confirmed pre-revenue status, so initial traction takes the default. (The Idea, Market & Traction, Key Facts)
 
-Under an assumed kit-and-add-on sales model, incremental contribution would be the proceeds from each kit or card sale less hardware, assembly and testing, fulfillment, and attributable acquisition, setup, and support costs. A common kit could limit per-customer engineering if standard cards cover typical designs. Prices, unit costs, and required support effort are unknown. (The Idea, Key Risks)
+A plausible retention scenario is that teams keep the backplane in use across projects and buy additional compatible cards as their needs change. That is an inference from the modular design. Recurring billing and same-account spending remain unknown. Pricing, hardware and fulfillment costs, and support effort are also unquantified, leaving incremental contribution unresolved. (The Idea, Defensibility, Key Facts)
 
 ### Countercase
 
-SPARC could see most of its use during early prototyping. Teams still face board layout and validation after schematic export, and fixed-pin designs can use hybrid connectors once pin assignments stabilize. The reported switch pin-count limit also raises the possibility that denser projects need custom hardware or hands-on integration. Together, these risks could limit repeat purchases and weaken contribution. The structural gate remains open because whether typical robotics teams require that custom work is unresolved. (Key Risks)
+SPARC could become an occasional bench purchase. Its stated workflow ends with a schematic export to a custom production PCB, which could end hardware spending once a design stabilizes. The launch cards route data, power/data switching remains in development, and the company’s limited tests reported 400 Mb/s over one hop and 200 Mb/s over three. Those constraints narrow the workflows the current kit can serve. The structural gate stays open because the documented bench workflow uses a standard kit, and the cost and frequency of any required hands-on support remain unresolved. (The Idea, Key Risks)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Global buyer demand | 12/25 |
-| Repeatable acquisition and onboarding | 9/25 |
-| Retention economics | 10/20 |
+| Global buyer demand | 19/25 |
+| Repeatable acquisition and onboarding | 11/25 |
+| Retention economics | 9/20 |
 | Initial traction | 7/20 |
 | Cost economics | 4/10 |
 
-**Total Score: 42/100** (Pass)
+**Total Score: 50/100** (Neutral)
 
 ### Decisive diligence question
 
-Can a cohort of paying robotics teams in more than one market buy and set up the same SPARC kit independently, then purchase standard cards for later projects at healthy incremental contribution? Documented purchase and activation records, follow-on invoices, and actual fulfillment and support costs would answer it. Reach out if those results establish a repeatable path and raise the reassessment to at least 65 with Medium or High confidence. Pass if the deployments show unavoidable customization that makes faster growth uneconomic.
+Can a launch cohort of paying robotics teams buy the standard kit and route a first prototype with minimal staff help while generating positive incremental contribution? Completed purchases, activation records, and per-order costs covering hardware, fulfillment, and attributable sales and support would answer it. Move to Reach out if the cohort shows repeatable paid adoption and lifts the reassessment to at least 65 with Medium confidence or higher.

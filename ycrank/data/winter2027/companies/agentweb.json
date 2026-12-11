@@ -1,33 +1,33 @@
 {
   "slug": "agentweb",
   "name": "AgentWeb",
-  "oneLiner": "we build reliable web infrastructure for agents",
+  "oneLiner": "Reliable web infrastructure for agents",
   "metadata": {
     "website": "https://www.agentweb.us",
     "yc_page": "https://www.ycombinator.com/companies/agentweb",
-    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/agentweb))",
+    "batch": "Winter 2027 ([YC directory](https://www.ycombinator.com/companies/agentweb))",
     "industry": "B2B / B2B -> Infrastructure",
-    "team_size": "4",
-    "founder_count": "2",
+    "team_size": "4 ([YC directory](https://www.ycombinator.com/companies/agentweb))",
+    "founder_count": "1",
     "location": "London, England, United Kingdom",
     "tags": "Infrastructure, APIs",
     "yc_partner": "Ankit Gupta",
-    "emails": "egor.kzmv@gmail.com, Egor Kuzmichev’s published Relay developer contact ([Chrome Web Store](https://chromewebstore.google.com/detail/agentweb-relay/mmmenkiiajagmejcnoganfjnkhfpkdfj)); support@agentweb.us, shared support and sales inquiries ([AgentWeb Pricing](https://www.agentweb.us/pricing))"
+    "emails": "egor@agentweb.us, Egor Kuzmichev’s SDK maintainer address ([npm registry](https://registry.npmjs.org/@agentweb-labs%2Fpartner)), egor.kzmv@gmail.com, his AgentWeb Relay publisher contact ([Chrome Web Store](https://chromewebstore.google.com/detail/agentweb-relay/mmmenkiiajagmejcnoganfjnkhfpkdfj)), support@agentweb.us, shared support inbox ([AgentWeb About](https://www.agentweb.us/about))"
   },
   "tags": [
     "Infrastructure",
     "APIs"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-04T00:01:22.554Z",
+  "memoGeneratedAt": "2026-12-11T17:34:58.099Z",
   "evalScores": {
     "agi": {
-      "score": 23,
+      "score": 29,
       "maxScore": 150,
       "tier": "Pass"
     },
     "hypergrowth": {
-      "score": 57,
+      "score": 62,
       "maxScore": 100,
       "tier": "Neutral"
     },
@@ -38,16 +38,16 @@
     }
   },
   "consolidatedScores": {
-    "AGI": 23,
-    "HG": 57,
+    "AGI": 29,
+    "HG": 62,
     "EXIT": 43
   },
-  "consolidatedAvg": 38.44,
-  "consolidatedRank": 9,
+  "consolidatedAvg": 41.44,
+  "consolidatedRank": 5,
   "traction": {
-    "tractionRank": 11,
-    "tractionScore": 55,
-    "tractionReason": "510,000+ agent runs, named user testimonial, revenue undisclosed"
+    "tractionRank": 5,
+    "tractionScore": 73,
+    "tractionReason": "Five-figure ARR, hundreds of reported customers, 510,000+ agent runs"
   },
   "paths": {
     "memo": "winter2027/memos/agentweb.md",

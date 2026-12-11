@@ -1,34 +1,32 @@
 ﻿# Operon -- Hypergrowth Evaluation
 
 **Action:** Watch  
-**Evidence confidence:** Medium
+**Evidence confidence:** Low
 
 ### Company case
 
-Assuming strong product-market fit, Operon’s best growth path is to configure a P&ID workflow at one plant and reuse it across an industrial sponsor’s portfolio. Plant engineers and contractors have a recurring job tracing connections across drawings and reconciling revisions. Operon documents reusable components for that job, including PDF parsing, cross-sheet plant graphs, and revision tracking. Those components plausibly travel across markets. How much work each plant needs for drawing conventions, system connections, and confidential data remains uncertain. (The Idea, Defensibility, Key Risks)
+Assuming strong product-market fit with plant and project engineers, Operon’s most portable entry point is tracing connections and comparing revisions in piping and instrumentation diagrams. The memo documents a reusable extraction and verification workflow for a job that plausibly recurs across markets. Operon markets reuse across companies owned by the same private-equity sponsor, which gives it a plausible channel for reaching additional plants. The documented sales and deployment motion relies on demos and embedded engineers. The work required to adapt the product to new plants and markets remains uncertain. (The Idea, Key Risks)
 
-Direct demos and embedded engineering make the current route to first value high-touch. The advertised portfolio agreement gives Operon a way to reach follow-on sites through one sponsor. Verified graphs, revision histories, and approval records give customers a reason to keep using the product. Contracted organizational subscriptions support a recurring revenue path, while the separately advertised upfront deployment fee and unclear pricing for added seats or sites leave paid expansion uncertain. (The Idea, Defensibility, Key Risks)
+The customer-specific asset graph, verified records, and approval history could support repeat use as drawings change and engineers prepare new bids and safety reviews. Operon advertises upfront deployment fees and also documents invoiced organizational subscriptions with contract-specific seats. The memo leaves open how often deployments lead to recurring billing and whether existing accounts increase spend. The founder reported about 20 clients across proofs of concept and full contracts and a five-person team in November, near the October agent launch. The mix leaves realized revenue, paid production use, and the commercial growth rate unverified. (The Idea, Defensibility, Market & Traction, Founders & Team)
 
-The memo records an October P&ID agent launch. In November, Chen reported about 20 clients across proofs of concept and full contracts and a five-person team. That is an early adoption signal. The memo gives no paid breakdown, realized revenue, or comparable commercial periods, so initial traction receives the default. (Market & Traction, Founders & Team)
-
-For a follow-on plant, the contribution bridge starts with its deployment fee and any subscription revenue from that site, then deducts attributable sales, integration, deployment, infrastructure, and support costs. Reusing a configured workflow could reduce integration and setup labor. The fee amounts and labor required per site are unknown. (The Idea, Key Risks)
+In a follow-on portfolio rollout, incremental contribution would equal the deployment fee and subscription revenue earned from the new company, less attributable sales effort, connector and deployment labor, infrastructure, and ongoing support. If workflow reuse materially reduces engineering hours, the next rollout could contribute more. The memo identifies that lever but gives no deployment prices, labor hours, or serving costs to establish its effect. (The Idea, Key Risks)
 
 ### Countercase
 
-Even with strong demand, each plant could require enough custom integration, sheet-level verification, and deployment inside customer networks to keep rollout capacity tied to engineering headcount. That would trigger the structural downside gate if the work proved unavoidable and made faster growth economically infeasible. The memo documents the deployment risks and an offer to reuse configured workflows across portfolio companies. The gate remains open because the labor required at follow-on sites is unresolved and workflow reuse is a concrete improvement lever. (The Idea, Key Risks)
+Operon could become a deployment-heavy business even if engineers value the product. Customer-specific connectors, embedded engineering, and in-network deployment for controlled drawings can make each new plant costly to activate. Human approval is part of the engineering workflow and can remain customer-side. The decisive risk is recurring work for Operon’s own team. The structural downside gate stays open because the memo shows a plausible reuse path and does not establish that bespoke work is unavoidable or makes additional deployments uneconomic. (The Idea, Key Risks)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Global buyer demand | 14/25 |
+| Global buyer demand | 13/25 |
 | Repeatable acquisition and onboarding | 6/25 |
-| Retention economics | 12/20 |
+| Retention economics | 11/20 |
 | Initial traction | 7/20 |
 | Cost economics | 5/10 |
 
-**Total Score: 44/100** (Pass)
+**Total Score: 42/100** (Pass)
 
 ### Decisive diligence question
 
-Can one industrial sponsor expand a paid P&ID deployment to plants in another market using the same configured workflow? A rollout record showing recurring fees rising as sites go live, minimal Operon engineering to bring each site into production, and positive incremental contribution after deployment and support costs would move the action to Reach out. If the rollout instead establishes that unavoidable plant-specific work makes faster growth economically infeasible, the action moves to Pass.
+Can a second company under the same sponsor reach paid production by reusing the first company’s P&ID workflow at positive incremental contribution? A completed rollout with earned fees, a record of what was reused or rebuilt, and attributable sales, engineering, infrastructure, and support costs would answer it. If the rollout shows that plant-specific work remains unavoidable and consumes the contribution, with no credible way to reduce it, move to Pass. Positive contribution with materially less deployment work would strengthen the case for outreach, subject to the score and confidence thresholds.

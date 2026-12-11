@@ -5,14 +5,14 @@
   "metadata": {
     "website": "",
     "yc_page": "https://www.ycombinator.com/companies/rook-space",
-    "batch": "Winter 2027",
+    "batch": "Winter 2027 ([YC company profile](https://www.ycombinator.com/companies/rook-space))",
     "industry": "Industrials / Industrials -> Aviation and Space",
-    "team_size": "0",
+    "team_size": "2 (founder-count minimum)",
     "founder_count": "2",
     "location": "San Francisco, CA, USA",
     "tags": "Hard Tech, Hardware, Space Exploration, Satellites, Telecommunications",
     "yc_partner": "Vivian Midha Shen",
-    "emails": "No public data found"
+    "emails": "bryan@rook.space, CEO ([Company Launch Tracker founder profile](https://companylaunchtracker.substack.com/p/company-launch-tracker-128), Nov 2026)"
   },
   "tags": [
     "Hard Tech",
@@ -22,10 +22,10 @@
     "Telecommunications"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-04T00:02:19.080Z",
+  "memoGeneratedAt": "2026-12-11T17:34:29.653Z",
   "evalScores": {
     "agi": {
-      "score": 16,
+      "score": 15,
       "maxScore": 150,
       "tier": "Strong Pass"
     },
@@ -41,16 +41,16 @@
     }
   },
   "consolidatedScores": {
-    "AGI": 16,
+    "AGI": 15,
     "HG": 39,
     "EXIT": 29
   },
-  "consolidatedAvg": 26.22,
+  "consolidatedAvg": 26,
   "consolidatedRank": 28,
   "traction": {
     "tractionRank": 28,
     "tractionScore": 0,
-    "tractionReason": "YC listing, no disclosed pilots, customers, or revenue"
+    "tractionReason": "No disclosed optical ground station pilots, contracts, or revenue"
   },
   "paths": {
     "memo": "winter2027/memos/rook-space.md",

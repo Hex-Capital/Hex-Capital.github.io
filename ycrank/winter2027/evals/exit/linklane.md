@@ -5,23 +5,23 @@
 
 ### Company case
 
-A strategic sale to a freight broker is LinkLane’s strongest plausible route. The memo documents a quote-and-book brokerage that handles carrier selection, negotiation, and shipment tracking. LinkLane says it moves freight for U.S. shippers, and a trade-show recap describes signings with unnamed Fortune 500 shippers. A buyer could gain repeat shipper volume and a workflow that lowers handling costs. The memo provides no retention, load-volume, or cost data to establish either benefit. The reported 10–15% fuel savings came from the earlier load-chaining product. (The Idea, Market & Traction)
+The strongest supported route is a strategic sale to a freight broker or managed transportation platform. LinkLane’s published terms document a per-shipment brokerage fee, and LinkLane reports moving freight for shippers across the U.S. A buyer could gain repeat shipper volume and improve carrier utilization by linking loads on dense lanes. That benefit remains an inference. The reported 10–15% fuel savings came from a one-month pre-brokerage prototype, and the reported Fortune 500 signings lack customer confirmation. The memo gives no live lane-level contribution margins or repeat-booking rates. (The Idea, Defensibility, Market & Traction)
 
-The listed $500,000 accelerator financing and reported shipments make a repeat-lane test plausible. The milestone is sustained repeat volume with positive contribution per load and lower handling costs after carrier-rate changes and manual exception work. Runway and the capital required to reach that milestone are undisclosed. The memo also leaves buyer funding, contract and data transfer rights, and holder eligibility unverified. It provides no evidence of a separate liquidity route. (Market & Traction, Defensibility, Key Risks, Key Facts)
+A production test on repeat lanes could measure contribution profit after carrier costs and manual exception handling. Reported freight activity makes that test plausible at seed. The funding available for the test and the working capital needed to carry booked-rate exposure are unknown. The memo supplies no evidence on transaction consents or holder eligibility, and it supports no independent liquidity route. (Market & Traction, Key Risks)
 
-The shared benchmark assumes a $500,000 check at a $10 million post-money valuation, 5% starting ownership diluted to 3%, and no follow-ons. A 5× gross cash return within eight years requires $2.5 million to the holder, or about $83.3 million in distributable equity. Both illustrative sale cases assume a fully cash-funded sale that closes within eight years, $5 million in net debt and deal adjustments, full participation by the holder, and a pro rata waterfall with no preference diversion.
+**Proceeds bridge.** The shared benchmark assumes a $500,000 check at a $10 million post-money valuation, 5% initial ownership diluted to 3%, and no follow-ons. The 5× gross cash target is $2.5 million within eight years, requiring about $83.3 million in distributable equity at 3%. The sale cases below are illustrative hurdle tests. Both assume an all-cash close within eight years, full participation by the holder, and a pro rata waterfall after the stated deductions, with no additional senior claims.
 
-| Scenario | Proceeds bridge | Holder cash |
-|---|---|---:|
-| Modest sale | $40M enterprise value − $5M = $35M distributable equity | $1.05M (2.1×) |
-| Strong sale | $100M enterprise value − $5M = $95M distributable equity | $2.85M (5.7×) |
-| Prolonged private | Cash is reinvested throughout the eight-year horizon, with no eligible share sale or payout | $0 (0×) |
+| Scenario | Enterprise-to-equity bridge | Gross holder cash |
+|-----------|-----------------------------|-------------------|
+| Modest sale | $50M enterprise value less $5M of net debt and deal adjustments leaves $45M | $1.35M (2.7×) |
+| Strong sale | $100M enterprise value less $10M of net debt and deal adjustments leaves $90M | $2.70M (5.4×). Cashing out 80% of the stake would yield $2.16M (4.32×). |
+| Prolonged private | The business continues operating and reinvests available cash, with no distribution or eligible share purchase | $0 realized |
 
-At 2.5% ownership, the strong case falls to $2.375 million (4.75×). The sale prices are scenario assumptions. The memo provides no buyer economics, acquisition comparables, or deal terms that support either price for LinkLane. (Market & Traction, Key Facts)
+The memo provides no LinkLane-specific pricing evidence or holder terms to establish that the strong case is realizable. (Market & Traction, Key Facts)
 
 ### Countercase
 
-C.H. Robinson reported more than one million AI-generated quotes, showing that an incumbent can automate a core part of LinkLane’s workflow internally. LinkLane still assigns specialists to handle shipment exceptions, and locking the shipper’s rate exposes its margin to carrier-cost changes. A buyer could therefore see little incremental value unless LinkLane demonstrates durable shipper volume or savings across the full brokerage workflow. The evidence establishes neither a structural closing block nor materially inadequate proceeds under the strongest credible route. The unresolved buyer economics support Watch. (Defensibility, Key Risks)
+A strategic buyer can already get much of the quoting and dispatch automation in-house. C.H. Robinson deploys overlapping email quoting, order entry, and scheduling, and Uber Freight offers instant pricing. LinkLane also says a specialist monitors each load, and carrier rates can rise after a shipper’s price is booked. Those facts weaken the case that buying LinkLane would improve a broker’s margins. The Pass gate remains unmet because the evidence leaves open whether profitable repeat-lane volume could command a price that clears the holder’s objective. (The Idea, Defensibility, Key Risks)
 
 ### Dimension Scores
 
@@ -29,12 +29,12 @@ C.H. Robinson reported more than one million AI-generated quotes, showing that a
 |-----------|-------|
 | Counterparty rationale or source of cash | 12/30 |
 | Plausible investor proceeds | 8/30 |
-| Milestones and capital needed | 10/20 |
+| Milestones and capital needed | 9/20 |
 | Transaction feasibility | 5/10 |
 | Independent alternatives | 2/10 |
 
-**Total Score: 37/100** (Pass)
+**Total Score: 36/100** (Pass)
 
 ### Decisive diligence question
 
-What acquisition price could a freight broker justify from LinkLane’s repeat shipper volume and incremental workflow savings? Verified repeat-lane volumes and contribution margins, together with a buyer-side estimate of savings after integration costs, would answer it. Move to Reach out if those economics support a price that clears the holder’s cash hurdle after deal adjustments. Move to Pass if they show the strongest credible sale would leave the holder materially short.
+Can LinkLane demonstrate enough incremental contribution profit on repeat lanes to justify a strategic acquisition that clears the holder’s cash hurdle? A paid production pilot with a plausible acquirer could answer this by measuring sustained contribution profit after carrier costs and exception handling against the buyer’s current workflow. Move to Reach out if those results support buyer economics consistent with about $83.3 million in distributable equity within eight years. Move to Pass if they establish that the strongest credible sale would leave the holder materially short.

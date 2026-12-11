@@ -1,32 +1,32 @@
 ﻿# Asterline -- Hypergrowth Evaluation
 
-**Action:** Watch  
+**Action:** Pass  
 **Evidence confidence:** Low
 
 ### Company case
 
-Even assuming strong fit on an initial venue, Asterline’s growth depends on reusing its trading systems across eligible venues. The company describes automated proprietary trading in newly listed event contracts, and the memo reports in-house backtesting. Traders’ recurring need for liquidity gives the strategy a plausible use across markets. Reuse of the backtesting and quoting systems is an inference. The memo leaves cross-border venue access and the scope of integration work unresolved. (The Idea, Defensibility, Market & Traction)
+Asterline reports that its agents develop most of its trading strategies and that it tests strategies in live prediction markets. The memo records a November 2026 directory listing for the two-person company. Realized trading results and customer revenue are undisclosed, so the listing and reported live activity establish no measurable commercial growth rate. (Market & Traction, Key Facts, Founders & Team)
 
-For the proprietary trading model described in the memo, adding a venue is the closest analogue to acquisition and onboarding. Asterline’s process for gaining access and going live is undocumented. Repeated quoting could generate recurring trading income, but the memo identifies no recurring customer payments or way for an existing customer to spend more. The two-person team has reported financing and recruiting activity. Its commercial launch date, live trading volume, and realized trading revenue are unknown. (The Idea, Market & Traction, Key Facts)
+The memo’s inferred business model is trading gains on firm capital. Even assuming the research system works well for Asterline’s own desk, the current workflow supplies too little evidence to assess how it would transfer to external buyers across markets, how those buyers would discover and pay for it, or how their spending could grow with repeat use. Those dimensions and initial traction receive their absent-evidence defaults. (The Idea, Market & Traction, Key Facts)
 
-In a scenario where the same system handles more volume, incremental contribution would come from captured spreads and any venue incentives, less fees, adverse-selection and inventory losses, added infrastructure and operating labor, and the cost of additional trading capital. Automation could limit added labor. The memo provides no live fills, inventory results, or operating costs to establish whether contribution improves with volume. (The Idea, Key Risks)
+Under the own-capital scenario, the incremental contribution from a larger position would be its realized trading gain at actual fills, less attributable fees, research compute, data, and operating effort. Larger orders could erode gains through worse fills and tie up more capital. The memo identifies those sensitivities but gives no Asterline-specific inputs to estimate contribution, so cost economics also receives its default. (The Idea, Key Risks)
 
 ### Countercase
 
-Even with strong initial fit, expansion could require venue-by-venue execution work and more capital at risk. The memo describes a competitor using venue-specific execution controls, potential restrictions on contract availability, and a venue tying fee relief and position-limit benefits to quoting and volume requirements. These constraints could erode returns as Asterline expands. The structural downside gate stays open because the memo leaves the extent of Asterline’s integration work and capital requirements unresolved. (Market & Traction, Key Risks)
+Asterline’s tailored research tools could form the basis of a product for other prediction-market traders. The memo identifies a recurring research job and adjacent products for strategy automation and cross-venue execution. That supports a productization hypothesis, while the current system is described as built for Asterline’s own trading. Liquidity and contract availability matter, but the memo does not establish that they make scaling infeasible or require a market-by-market rebuild. The structural downside gate therefore stays open. The Pass reflects the lack of a demonstrated buyer-facing path for the current product. (The Idea, Defensibility, Market & Traction, Key Risks)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Global buyer demand | 11/25 |
+| Global buyer demand | 9/25 |
 | Repeatable acquisition and onboarding | 9/25 |
 | Retention economics | 7/20 |
 | Initial traction | 7/20 |
 | Cost economics | 4/10 |
 
-**Total Score: 38/100** (Pass)
+**Total Score: 36/100** (Pass)
 
 ### Decisive diligence question
 
-Can Asterline reuse its core system on an eligible venue in a second jurisdiction and earn positive incremental contribution as volume rises? A live deployment with documented integration effort and trading results after fees, losses, operating costs, and capital costs would answer it. Bounded integration work and positive contribution would support rescoring for Reach out. Evidence that required venue work or capital makes expansion uneconomic would change the action to Pass.
+Can an external trading team independently buy and repeatedly use a standard version of Asterline’s research workflow across venues in different markets where it is eligible to trade? A paid production deployment that demonstrates this with standard setup and bounded venue adaptation would move the action to Watch.

@@ -5,14 +5,14 @@
   "metadata": {
     "website": "https://www.spitalabs.com",
     "yc_page": "https://www.ycombinator.com/companies/spita-labs",
-    "batch": "Winter 2027",
+    "batch": "Winter 2027 ([YC](https://www.ycombinator.com/companies/spita-labs))",
     "industry": "Industrials / Industrials -> Manufacturing and Robotics",
-    "team_size": "0",
+    "team_size": "3 (founder-count minimum)",
     "founder_count": "3",
     "location": "",
     "tags": "Developer Tools, Hardware, Robotics, Aerospace",
     "yc_partner": "Vivian Midha Shen",
-    "emails": "sparcdevsys@gmail.com (SPARC inquiries, [Legit.Show](https://legit.show/s/spitalabs-com), Nov 2026 via search snippet)"
+    "emails": "founders@spitalabs.com, shared product and careers inbox ([SPITA Labs](https://www.spitalabs.com/careers)); sparcdevsys@gmail.com, organization contact ([GitHub](https://api.github.com/orgs/sparcdevsys-org))"
   },
   "tags": [
     "Developer Tools",
@@ -21,35 +21,35 @@
     "Aerospace"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-04T00:02:33.841Z",
+  "memoGeneratedAt": "2026-12-11T17:33:34.140Z",
   "evalScores": {
     "agi": {
-      "score": 18,
+      "score": 19,
       "maxScore": 150,
       "tier": "Strong Pass"
     },
     "hypergrowth": {
-      "score": 42,
+      "score": 50,
       "maxScore": 100,
-      "tier": "Pass"
+      "tier": "Neutral"
     },
     "exit": {
-      "score": 39,
+      "score": 37,
       "maxScore": 100,
       "tier": "Pass"
     }
   },
   "consolidatedScores": {
-    "AGI": 18,
-    "HG": 42,
-    "EXIT": 39
+    "AGI": 19,
+    "HG": 50,
+    "EXIT": 37
   },
-  "consolidatedAvg": 31,
-  "consolidatedRank": 19,
+  "consolidatedAvg": 33.22,
+  "consolidatedRank": 16,
   "traction": {
-    "tractionRank": 27,
-    "tractionScore": 1,
-    "tractionReason": "No disclosed deployments, customer commitments, or revenue"
+    "tractionRank": 23,
+    "tractionScore": 15,
+    "tractionReason": "Starter cards listed, with no disclosed orders"
   },
   "paths": {
     "memo": "winter2027/memos/spita-labs.md",

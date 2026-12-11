@@ -5,15 +5,15 @@
 
 ### Company case
 
-Dori coordinates separate Claude Code or Codex sessions, records user corrections, and checks work before reporting completion, according to its product documentation. Usage caps can pause jobs, and users can configure fallback models or API keys. That shows Dori depends on access to third-party models. The memo identifies no scarce AI input that Dori supplies or frees up, so the building-block path scores zero. (The Idea; Key Risks)
+Dori coordinates parallel coding jobs across user-connected machines. The company describes delegating to Claude Code or Codex, carrying forward saved corrections, and checking results before reporting completion. That design addresses developer coordination and review. The memo leaves unsubstantiated whether either input constrains AI deployment as demand grows or would remain scarce as alternatives expand. The building-block path scores zero. (The Idea, Key Risks)
 
-One user reported running parallel engineering tasks through Dori, reviewing changes, and deploying to production. That is evidence of use in a real workflow. The prior workflow already supported parallel coding sessions, with engineers opening, monitoring, and checking each one. The memo gives no example of a team that previously had to forgo a specific task or cadence because supervision made it uneconomic. It also gives no comparison of human review time or cost per successful deployment. The industry-enabled path therefore scores zero, triggering Pass. (The Idea; Market & Traction)
+The current workflow requires developers to carry context across sessions, reconcile conflicting changes, and verify work before merging. Dori could reduce that labor. The memo identifies an existing workflow but gives no concrete instance of a buyer or recurring job excluded by its cost. It also leaves the fully loaded cost per accepted change unmeasured. The enabled-industry path scores zero, triggering Pass. (The Idea, Key Risks)
 
-OmO gives Dori an established distribution channel, and Dori’s reviewable workflow memory could create switching costs if teams come to rely on it. Retention is unmeasured, and competitors already offer overlapping orchestration. The user testimonial earns early demand credit, with paid or repeat use still unestablished. Kim shipped OmO, and Dori’s public harness implements a review and merge gate. The company says the public version omits cross-machine scheduling and full test-suite receipts, leaving dependable delivery of the full workflow unverified. Users bring their own model access, but undisclosed pricing and delivery costs leave the economics of the next paid deployment unproven. (The Idea; Defensibility; Market & Traction; Founders & Team; Key Risks)
+OmO’s 71.5K stars and 5.9K forks give Dori an established distribution channel. Saved corrections could raise switching costs if developers come to rely on them, while native agent coordination and messaging already overlap with parts of Dori. The company-reported 18K signups were for an earlier free waitlist. Trials, paid commitments, and repeat use remain unverified, so customer demand stays at its default. Kim’s delivery of OmO and the Doriterm launch support execution credit, with dependable cross-tool verification still open. Users supply a model subscription or API key, but pricing, support, and recovery costs per successful job remain unmeasured, leaving scale economics at its default. The shipped releases and public repository activity support medium confidence in the assessment. (Defensibility, Market & Traction, Founders & Team, The Idea, Key Risks)
 
 ### Countercase
 
-A small engineering team might defer routine maintenance because someone has to supervise each parallel job. If Dori’s workflow memory and review gates reduced that supervision enough, the team could ship maintenance changes every week and still need an orchestration product even with access to equally capable models. The reported production deployment makes that scenario plausible. Whether the user previously deferred the work, saved enough review time to change its cadence, or would choose Dori under model parity remains unknown. The countercase leaves the Pass gate in force. (The Idea; Defensibility; Market & Traction; Key Risks)
+A plausible seed case is that teams could run routine maintenance jobs they currently defer because coordinating and verifying agents costs too much developer time. Dori’s use of connected machines, saved corrections, and result checks gives it a plausible way to deliver an accepted change even when buyers have access to the same models. That scenario is an inference. The memo provides no buyer example of deferred work becoming viable, and existing native tools already cover parts of the workflow. The Pass gate still applies. (The Idea, Defensibility, Key Risks)
 
 ### Dimension Scores
 
@@ -21,8 +21,8 @@ A small engineering team might defer routine maintenance because someone has to 
 |-----------|-------|
 | Building blocks of superintelligence | 0/50 |
 | Industry enabled by superintelligence | 0/50 |
-| Durable value capture | 7/20 |
-| Customer demand | 5/15 |
+| Durable value capture | 8/20 |
+| Customer demand | 4/15 |
 | Team and execution | 7/10 |
 | Scale economics | 2/5 |
 
@@ -30,4 +30,4 @@ A small engineering team might defer routine maintenance because someone has to 
 
 ### Decisive diligence question
 
-Can one early-access team use Dori to ship a recurring class of maintenance changes it previously deferred because supervision took too long? A paid trial against the team’s existing workflow using the same underlying models would answer it. Track successful production changes, human review and rework time, and total cost including model usage and Dori’s fee. Sustained use below the team’s affordability threshold would move the action to Reach out. (The Idea; Market & Traction; Key Risks)
+Can Dori make a recurring maintenance job that a team previously deferred economical enough for the team to pay to keep running it? A paid pilot that compares Dori with native tools using the same models, measures cost per accepted change including review and rework at comparable quality, and ends with the team paying to continue would move the action to Reach out.

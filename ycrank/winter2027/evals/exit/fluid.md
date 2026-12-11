@@ -5,32 +5,34 @@
 
 ### Company case
 
-The strongest route is a strategic sale to a GPU compute platform such as Modal or Runpod. Fluid launched a standalone runtime that can restore supported Python jobs across clouds and compatible GPU types. Fluid reports more than 2,000 Python jobs and average compute savings above 41% for the production spot jobs it measured against on-demand machines. A GPU platform could use that capability to offer cheaper compute for interruption-sensitive jobs. The reported savings support the product’s value to users. The value of owning it remains an inference. (The Idea, Market & Traction)
+A strategic acquisition by a managed GPU platform such as Modal is Fluid’s strongest supported route. Owning Fluid’s live Python migration engine could help a platform keep long training jobs on lower-cost spot capacity while preserving more work through interruptions. Fluid’s founders report over 41% average compute savings against equivalent on-demand instances in their spot-job cohort. That comparison leaves the incremental benefit over a buyer’s existing recovery tools unmeasured. A paid production pilot against those tools is a plausible seed-stage milestone given the reported 2,000-plus runtime jobs and disclosed backing. The round size, runway, and cost of expanding workload support are unknown. (The Idea, Market & Traction, Key Risks)
 
-The next milestone is repeat paid production use that measures completed-job cost and recovery reliability against existing checkpoint-based recovery. The live product, published hosted and Team pricing, and reported job volume make that test plausible at seed. Paid usage, margins, and the capital needed to scale the test remain unknown. Fluid built the runtime in-house, which makes an asset transfer plausible, with IP rights and integration requirements still to verify. (The Idea, Market & Traction, Defensibility, Key Facts)
+Fluid’s in-house engine gives a buyer a defined asset to acquire. IP assignment, contract consents, and the handling of connected-cloud credentials would need verification. The memo provides no evidence for an independent route to holder liquidity. (Defensibility, Key Risks, Key Facts)
 
-Under the shared benchmark, a $500,000 check at a $10 million post-money valuation starts at 5% ownership and dilutes to 3% with no follow-ons. The 5× objective requires $2.5 million in cash within eight years, or about $83.3 million in distributable equity value. Both sale scenarios below assume $5 million in combined net debt and deal deductions, no senior claims ahead of the holder, eligibility to sell the full 3% stake, and cash paid at closing within eight years. The memo supports no acquisition price range, so these scenarios show what the holder would receive at illustrative prices. (Market & Traction, Key Facts)
+With investor terms undisclosed, the benchmark is a $500,000 check at a $10 million post-money valuation, 5% initial ownership diluted to 3%, and no follow-ons. The 5× objective requires $2.5 million in cash within eight years, or about $83.3 million in distributable equity. Fluid’s posted $10,000 annual Team price anchors the revenue unit. The customer counts and 5× revenue multiple below are sensitivities. Paid adoption and buyer pricing remain unverified. Both sale cases assume an all-cash close within eight years, $5 million in net debt and deal costs, no preference diversion, and an eligible holder selling its entire stake pro rata. (The Idea, Market & Traction, Key Facts)
 
-- **Modest sale.** $50 million in enterprise value leaves $45 million for equity and pays the holder $1.35 million in cash, or 2.7×.
-- **Strong sale.** $100 million in enterprise value leaves $95 million for equity and pays the holder $2.85 million in cash, or 5.7×. The modeled hurdle is about $88.3 million in enterprise value.
-- **Prolonged private.** Continued operation with reinvested cash yields zero realized proceeds within eight years. The memo provides no evidence of a funded payout or eligible secondary. (Market & Traction, Key Facts)
+| Scenario | Holder proceeds |
+|---|---|
+| Modest sale | 500 Team-equivalent accounts imply $5 million in annual revenue and $25 million in enterprise value. After adjustments, $20 million in equity yields $600,000, or 1.2×. |
+| Strong sale | 2,000 Team-equivalent accounts imply $20 million in annual revenue and $100 million in enterprise value. After adjustments, $95 million in equity yields $2.85 million, or 5.7×. |
+| Prolonged private | With operating cash reinvested and no payout or eligible share purchase, the holder realizes $0 within eight years. |
 
 ### Countercase
 
-A GPU platform could build around published SOMA research code or rely on existing recovery features. SkyPilot already supports multi-cloud restarts from application checkpoints, and Modal offers worker-specific snapshots. Unsupported live state and short reclamation windows also limit the workloads Fluid can move. The reported savings leave Fluid’s incremental benefit over these options unmeasured. That makes a buy-versus-build decision uncertain. The Pass gate remains untriggered because the memo establishes neither a structural barrier to a sale nor a credible price ceiling below the holder’s hurdle. (Defensibility, Key Risks, Market & Traction)
+A platform may find its existing recovery tools sufficient. SkyPilot already restores jobs from application checkpoints, Modal offers GPU memory snapshots, and Fluid’s migration excludes open sockets and running threads. If those limits leave few workloads with a material incremental benefit, a buyer could decline to acquire Fluid or pay below the holder’s hurdle. The memo establishes neither a structural block nor a ceiling on credible sale proceeds, so the Pass gate does not trigger. (Defensibility, Market & Traction, Key Risks)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Counterparty rationale or source of cash | 18/30 |
-| Plausible investor proceeds | 8/30 |
-| Milestones and capital needed | 12/20 |
+| Counterparty rationale or source of cash | 17/30 |
+| Plausible investor proceeds | 9/30 |
+| Milestones and capital needed | 11/20 |
 | Transaction feasibility | 6/10 |
 | Independent alternatives | 2/10 |
 
-**Total Score: 46/100** (Neutral)
+**Total Score: 45/100** (Neutral)
 
 ### Decisive diligence question
 
-Would a GPU platform’s measured gains from owning Fluid, compared with building or using existing recovery tools, justify an acquisition near or above the modeled $88.3 million enterprise-value hurdle? A production comparison on the platform’s workloads, tied to buyer-side economics that support that price range, would move the action from Watch to Reach out. (The Idea, Defensibility, Market & Traction)
+What acquisition value would a managed GPU platform’s buy-versus-build analysis support after a paid production pilot measures Fluid’s savings and recovery performance against the platform’s existing tools? A buyer-backed case supporting roughly $88.3 million or more in enterprise value under the modeled adjustments would move Watch to Reach out.

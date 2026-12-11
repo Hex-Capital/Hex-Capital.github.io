@@ -24,9 +24,9 @@
       "name": "Fluid",
       "slug": "fluid",
       "scores": {
-        "AGI": 45,
-        "HG": 68,
-        "EXIT": 46
+        "AGI": 44,
+        "HG": 69,
+        "EXIT": 45
       },
       "scoreMaxima": {
         "AGI": 150,
@@ -34,11 +34,11 @@
         "EXIT": 100
       },
       "tiers": {
-        "AGI": "Neutral",
+        "AGI": "Pass",
         "HG": "Invest",
         "EXIT": "Neutral"
       },
-      "avg": 48,
+      "avg": 47.78,
       "revenue": null,
       "hasSlide": false,
       "teamSize": 3,
@@ -52,23 +52,23 @@
         "Infrastructure"
       ],
       "scoreTips": {
-        "AGI": "Fluid’s Winter 2027 case is a building-blocks investment in usable GPU time for long, checkpoint-compatible Python training and fine-tuning jobs.",
-        "HG": "Assuming strong product-market fit among ML engineers running long Python jobs, Fluid can serve the same recurring training, fine-tuning, and simul...",
-        "EXIT": "The strongest route is a strategic sale to a GPU compute platform such as Modal or Runpod."
+        "AGI": "Fluid has a supported building-blocks mechanism for long-running Python training jobs that can resume on compatible GPUs.",
+        "HG": "Conditional on strong product-market fit, Fluid can serve ML engineers running long Python training jobs across markets wherever compatible cloud c...",
+        "EXIT": "A strategic acquisition by a managed GPU platform such as Modal is Fluid’s strongest supported route."
       },
-      "memoDate": "2026-12-07",
-      "tractionRank": 14,
-      "tractionScore": 47,
-      "tractionReason": "2,000+ Python jobs on its current compute runtime"
+      "memoDate": "2026-12-11",
+      "tractionRank": 15,
+      "tractionScore": 49,
+      "tractionReason": "Current runtime processed 2,000+ Python jobs, paid usage undisclosed"
     },
     {
       "rank": 2,
       "name": "Render",
       "slug": "render",
       "scores": {
-        "AGI": 38,
-        "HG": 75,
-        "EXIT": 43
+        "AGI": 35,
+        "HG": 76,
+        "EXIT": 44
       },
       "scoreMaxima": {
         "AGI": 150,
@@ -96,149 +96,23 @@
         "AI"
       ],
       "scoreTips": {
-        "AGI": "Render has a plausible industry-enabled path.",
-        "HG": "Render gives small-business owners a reusable way to create, launch, and manage campaigns through common ad platforms.",
-        "EXIT": "A strategic acquisition by a commerce or small-business software platform is Render’s strongest exit path."
+        "AGI": "Render has a plausible **industry enabled by superintelligence** path for small businesses that lack a marketing team and may be priced out of ongo...",
+        "HG": "Conditional on strong product-market fit, Render has a credible path to scale the same recurring job across markets.",
+        "EXIT": "A strategic acquisition by a small-business software platform is Render’s strongest supported route."
       },
-      "memoDate": "2026-12-03",
+      "memoDate": "2026-12-11",
       "tractionRank": 1,
-      "tractionScore": 98,
-      "tractionReason": "$2M ARR, 1,200+ paying businesses, 50% monthly growth"
+      "tractionScore": 99,
+      "tractionReason": "$2M ARR, 1,200+ paying businesses, 50% monthly ARR growth"
     },
     {
       "rank": 3,
-      "name": "Jog",
-      "slug": "jog",
-      "scores": {
-        "AGI": 22,
-        "HG": 73,
-        "EXIT": 41
-      },
-      "scoreMaxima": {
-        "AGI": 150,
-        "HG": 100,
-        "EXIT": 100
-      },
-      "tiers": {
-        "AGI": "Pass",
-        "HG": "Invest",
-        "EXIT": "Pass"
-      },
-      "avg": 42.89,
-      "revenue": null,
-      "hasSlide": false,
-      "teamSize": 2,
-      "hires": 0,
-      "ycPartner": "Ankit Gupta",
-      "oneLiner": "Jog is a faster, cheaper, and more reliable way to run CI",
-      "industry": "B2B / B2B -> Infrastructure",
-      "location": "San Francisco, CA, USA",
-      "tags": [
-        "B2B",
-        "Infrastructure"
-      ],
-      "scoreTips": {
-        "AGI": "Jog’s strongest commercial case is lower-cost Linux CI for engineering teams with variable build and test demand.",
-        "HG": "Assuming strong product-market fit with engineering teams running frequent Linux CI jobs in GitHub Actions, Jog can serve the same recurring job ac...",
-        "EXIT": "A strategic acquisition by a CI infrastructure vendor is Jog’s strongest liquidity route."
-      },
-      "memoDate": "2026-12-10",
-      "tractionRank": 2,
-      "tractionScore": 93,
-      "tractionReason": "$1M revenue run rate in three weeks, hundreds of customers"
-    },
-    {
-      "rank": 4,
-      "name": "ProtoFlow AI",
-      "slug": "protoflow-ai",
-      "scores": {
-        "AGI": 23,
-        "HG": 69,
-        "EXIT": 40
-      },
-      "scoreMaxima": {
-        "AGI": 150,
-        "HG": 100,
-        "EXIT": 100
-      },
-      "tiers": {
-        "AGI": "Pass",
-        "HG": "Invest",
-        "EXIT": "Pass"
-      },
-      "avg": 41.44,
-      "revenue": null,
-      "hasSlide": false,
-      "teamSize": 2,
-      "hires": null,
-      "ycPartner": "Harshita Arora",
-      "oneLiner": "AI Native PCB Design. From prompt to verifiable output.",
-      "industry": "B2B / B2B -> Engineering, Product and Design",
-      "location": "Austin, TX, USA",
-      "tags": [
-        "Design Tools",
-        "Electronics",
-        "AI"
-      ],
-      "scoreTips": {
-        "AGI": "ProtoFlow has shipped a PCB design editor for an existing engineering workflow.",
-        "HG": "Assuming strong fit with KiCad users, ProtoFlow’s best growth path is bottom-up adoption by hardware engineers who design boards repeatedly.",
-        "EXIT": "The strongest exit route is a strategic sale to a PCB fabrication platform."
-      },
-      "memoDate": "2026-12-04",
-      "tractionRank": 7,
-      "tractionScore": 69,
-      "tractionReason": "25 paying subscribers, 800 daily users designing circuit boards"
-    },
-    {
-      "rank": 5,
-      "name": "Tesser",
-      "slug": "tesser",
-      "scores": {
-        "AGI": 19,
-        "HG": 68,
-        "EXIT": 41
-      },
-      "scoreMaxima": {
-        "AGI": 150,
-        "HG": 100,
-        "EXIT": 100
-      },
-      "tiers": {
-        "AGI": "Strong Pass",
-        "HG": "Invest",
-        "EXIT": "Pass"
-      },
-      "avg": 40.56,
-      "revenue": null,
-      "hasSlide": false,
-      "teamSize": 2,
-      "hires": 0,
-      "ycPartner": "Vivian Midha Shen",
-      "oneLiner": "Disposable cloud VMs for development",
-      "industry": "B2B / B2B -> Infrastructure",
-      "location": "",
-      "tags": [
-        "Developer Tools"
-      ],
-      "scoreTips": {
-        "AGI": "Tesser sells isolated development environments for running tests, builds, and dev servers across parallel coding-agent worktrees.",
-        "HG": "Assuming strong initial product-market fit, Tesser can serve developers running parallel coding-agent workloads across markets with the same Git wo...",
-        "EXIT": "A strategic sale to an agent-sandbox provider is Tesser’s strongest plausible liquidity route."
-      },
-      "memoDate": "2026-12-04",
-      "tractionRank": 20,
-      "tractionScore": 27,
-      "tractionReason": "Public v1.0 release, 245 X followers, no disclosed customers"
-    },
-    {
-      "rank": 6,
       "name": "Care GP",
       "slug": "care-gp",
       "scores": {
-        "AGI": 27,
-        "HG": 48,
-        "EXIT": 52
+        "AGI": 50,
+        "HG": 44,
+        "EXIT": 54
       },
       "scoreMaxima": {
         "AGI": 150,
@@ -246,11 +120,11 @@
         "EXIT": 100
       },
       "tiers": {
-        "AGI": "Pass",
-        "HG": "Neutral",
+        "AGI": "Neutral",
+        "HG": "Pass",
         "EXIT": "Neutral"
       },
-      "avg": 39.33,
+      "avg": 43.78,
       "revenue": null,
       "hasSlide": false,
       "teamSize": 10,
@@ -265,23 +139,23 @@
         "AI"
       ],
       "scoreTips": {
-        "AGI": "Both AGI paths score zero, triggering Pass.",
-        "HG": "Assuming strong fit with Australian GP clinics, Care GP has a credible domestic growth path.",
-        "EXIT": "A strategic sale to Best Practice is the strongest supported route."
+        "AGI": "Care GP has no supported building-blocks path.",
+        "HG": "Assuming strong fit with Australian GP clinics, Samantha addresses a recurring job with a portable core.",
+        "EXIT": "A strategic acquisition by a practice-software vendor is Care GP’s strongest supported route."
       },
-      "memoDate": "2026-12-04",
+      "memoDate": "2026-12-11",
       "tractionRank": 4,
-      "tractionScore": 82,
-      "tractionReason": "$200K ARR reported in 2025, 400+ clinics in 2026"
+      "tractionScore": 79,
+      "tractionReason": "$200K ARR in 2025, currency unstated, and 400+ clinics by 2026"
     },
     {
-      "rank": 7,
-      "name": "Godpack",
-      "slug": "godpack",
+      "rank": 4,
+      "name": "Jog",
+      "slug": "jog",
       "scores": {
-        "AGI": 23,
-        "HG": 70,
-        "EXIT": 32
+        "AGI": 22,
+        "HG": 77,
+        "EXIT": 36
       },
       "scoreMaxima": {
         "AGI": 150,
@@ -293,77 +167,36 @@
         "HG": "Invest",
         "EXIT": "Pass"
       },
-      "avg": 39.11,
-      "revenue": null,
-      "hasSlide": false,
-      "teamSize": 3,
-      "hires": 1,
-      "ycPartner": "Diana Hu",
-      "oneLiner": "Internet money.",
-      "industry": "Consumer / Consumer",
-      "location": "New York City, NY, USA",
-      "tags": [
-        "Consumer"
-      ],
-      "scoreTips": {
-        "AGI": "Godpack sells digital packs that reveal physical trading cards.",
-        "HG": "Assuming strong product-market fit with trading-card collectors, Godpack’s digital pack reveal, vault, and sell-back flow can serve the same collec...",
-        "EXIT": "Godpack’s strongest liquidity route is a strategic sale to an established collectibles platform such as Courtyard."
-      },
-      "memoDate": "2026-12-04",
-      "tractionRank": 3,
-      "tractionScore": 87,
-      "tractionReason": "$2.5M+ customer pack spend, 240,000+ packs purchased"
-    },
-    {
-      "rank": 8,
-      "name": "Lucebox",
-      "slug": "lucebox",
-      "scores": {
-        "AGI": 42,
-        "HG": 52,
-        "EXIT": 37
-      },
-      "scoreMaxima": {
-        "AGI": 150,
-        "HG": 100,
-        "EXIT": 100
-      },
-      "tiers": {
-        "AGI": "Pass",
-        "HG": "Neutral",
-        "EXIT": "Pass"
-      },
-      "avg": 39,
+      "avg": 42.56,
       "revenue": null,
       "hasSlide": false,
       "teamSize": 2,
       "hires": 0,
-      "ycPartner": "Jon Xu",
-      "oneLiner": "Self-improving inference workstation",
-      "industry": "Consumer / Consumer -> Consumer Electronics",
-      "location": "Milan, Lombardy, Italy",
+      "ycPartner": "Ankit Gupta",
+      "oneLiner": "Jog is a faster, cheaper, and more reliable way to run CI",
+      "industry": "B2B / B2B -> Infrastructure",
+      "location": "San Francisco, CA, USA",
       "tags": [
-        "Hardware",
-        "Open Source"
+        "B2B",
+        "Infrastructure"
       ],
       "scoreTips": {
-        "AGI": "Lucebox targets a specific constraint in local inference for coding agents.",
-        "HG": "Assuming strong product-market fit with developers who run coding agents on their own networks, the Zero 495 has a credible path across markets.",
-        "EXIT": "Lucebox’s strongest exit route is a strategic sale to a workstation vendor that wants to launch or expand an on-premises coding-agent offering."
+        "AGI": "Jog sells hosted Linux x64 runners for GitHub Actions.",
+        "HG": "Conditional on strong product-market fit, Jog can serve engineering teams running Linux x64 jobs on GitHub Actions across markets with the same Git...",
+        "EXIT": "A strategic acquisition is Jog’s strongest plausible liquidity route."
       },
-      "memoDate": "2026-12-04",
-      "tractionRank": 12,
-      "tractionScore": 53,
-      "tractionReason": "200,000+ model downloads, 3,000 engine stars, Zero 495 orders open"
+      "memoDate": "2026-12-11",
+      "tractionRank": 2,
+      "tractionScore": 93,
+      "tractionReason": "$1M run rate in three weeks, hundreds of customers within a month"
     },
     {
-      "rank": 9,
+      "rank": 5,
       "name": "AgentWeb",
       "slug": "agentweb",
       "scores": {
-        "AGI": 23,
-        "HG": 57,
+        "AGI": 29,
+        "HG": 62,
         "EXIT": 43
       },
       "scoreMaxima": {
@@ -376,13 +209,13 @@
         "HG": "Neutral",
         "EXIT": "Pass"
       },
-      "avg": 38.44,
+      "avg": 41.44,
       "revenue": null,
       "hasSlide": false,
       "teamSize": 4,
-      "hires": 2,
+      "hires": 3,
       "ycPartner": "Ankit Gupta",
-      "oneLiner": "we build reliable web infrastructure for agents",
+      "oneLiner": "Reliable web infrastructure for agents",
       "industry": "B2B / B2B -> Infrastructure",
       "location": "London, England, United Kingdom",
       "tags": [
@@ -390,194 +223,23 @@
         "APIs"
       ],
       "scoreTips": {
-        "AGI": "AgentWeb turns authenticated workflows on sites without public APIs into maintained Action Maps that agents can call and receive verification recei...",
-        "HG": "Assuming strong product-market fit with developers who repeatedly automate logged-in website tasks, AgentWeb could serve developers across markets ...",
-        "EXIT": "A strategic sale to a browser infrastructure provider such as Browserbase is AgentWeb’s strongest exit route."
+        "AGI": "The supported building-block mechanism is verified execution for signed-in agent workflows on sites without vendor APIs.",
+        "HG": "Conditional on strong product-market fit with developers building agents for signed-in web workflows, AgentWeb can serve the same recurring job acr...",
+        "EXIT": "A strategic acquisition by a browser infrastructure provider is AgentWeb’s strongest supported route."
       },
-      "memoDate": "2026-12-04",
-      "tractionRank": 11,
-      "tractionScore": 55,
-      "tractionReason": "510,000+ agent runs, named user testimonial, revenue undisclosed"
-    },
-    {
-      "rank": 10,
-      "name": "Infinilearn",
-      "slug": "infinilearn",
-      "scores": {
-        "AGI": 22,
-        "HG": 58,
-        "EXIT": 41
-      },
-      "scoreMaxima": {
-        "AGI": 150,
-        "HG": 100,
-        "EXIT": 100
-      },
-      "tiers": {
-        "AGI": "Pass",
-        "HG": "Neutral",
-        "EXIT": "Pass"
-      },
-      "avg": 37.89,
-      "revenue": null,
-      "hasSlide": false,
-      "teamSize": 0,
-      "hires": null,
-      "ycPartner": "Brad Flora",
-      "oneLiner": "Infinilearn is a math RPG for 3rd–9th graders.",
-      "industry": "Education / Education",
-      "location": "",
-      "tags": [
-        "Education",
-        "Gaming"
-      ],
-      "scoreTips": {
-        "AGI": "Infinilearn’s grades 3–9 math RPG uses correct answers to drive combat, crafting, and story progression.",
-        "HG": "Assuming strong initial product-market fit, Infinilearn’s best growth path runs from free classroom adoption to paid family subscriptions.",
-        "EXIT": "A strategic sale to an education platform is Infinilearn’s strongest supported route."
-      },
-      "memoDate": "2026-12-03",
-      "tractionRank": 9,
-      "tractionScore": 63,
-      "tractionReason": "First paying RPG user, 100,000+ signups, 2M+ problems solved"
-    },
-    {
-      "rank": 11,
-      "name": "Sisyphus Labs",
-      "slug": "sisyphus-labs",
-      "scores": {
-        "AGI": 21,
-        "HG": 53,
-        "EXIT": 41
-      },
-      "scoreMaxima": {
-        "AGI": 150,
-        "HG": 100,
-        "EXIT": 100
-      },
-      "tiers": {
-        "AGI": "Pass",
-        "HG": "Neutral",
-        "EXIT": "Pass"
-      },
-      "avg": 36,
-      "revenue": null,
-      "hasSlide": false,
-      "teamSize": 1,
-      "hires": 0,
-      "ycPartner": "Ankit Gupta",
-      "oneLiner": "Dori, the super-agent that works like you",
-      "industry": "B2B / B2B -> Engineering, Product and Design",
-      "location": "Seoul, Seoul, South Korea",
-      "tags": [
-        "Developer Tools",
-        "Open Source",
-        "AI Assistant"
-      ],
-      "scoreTips": {
-        "AGI": "Dori coordinates separate Claude Code or Codex sessions, records user corrections, and checks work before reporting completion, according to its pr...",
-        "HG": "Assuming strong fit with engineers who run several coding agents in parallel, Dori’s coordination workflow looks portable across markets where user...",
-        "EXIT": "A strategic acquisition by a coding-agent platform is the strongest supported route."
-      },
-      "memoDate": "2026-12-10",
-      "tractionRank": 19,
-      "tractionScore": 36,
-      "tractionReason": "Dori has 295 stars, 73 forks, and a production-use testimonial"
-    },
-    {
-      "rank": 12,
-      "name": "Rote",
-      "slug": "rote",
-      "scores": {
-        "AGI": 36,
-        "HG": 42,
-        "EXIT": 40
-      },
-      "scoreMaxima": {
-        "AGI": 150,
-        "HG": 100,
-        "EXIT": 100
-      },
-      "tiers": {
-        "AGI": "Pass",
-        "HG": "Pass",
-        "EXIT": "Pass"
-      },
-      "avg": 35.33,
-      "revenue": null,
-      "hasSlide": false,
-      "teamSize": 0,
-      "hires": null,
-      "ycPartner": "Diana Hu",
-      "oneLiner": "AI-native insurance department for auto body shops",
-      "industry": "B2B / B2B -> Operations",
-      "location": "Ithaca, NY, USA",
-      "tags": [
-        "B2B",
-        "Workflow Automation",
-        "Insurance"
-      ],
-      "scoreTips": {
-        "AGI": "Rote has a plausible industry-enabled path in small repair disputes that collision shops may leave unpursued because the expected recovery does not...",
-        "HG": "Assuming strong fit with its initial collision shops, Rote could serve the same recurring job in other markets where shops dispute short-paid carri...",
-        "EXIT": "A strategic acquisition by a collision-estimating or shop-management platform is Rote’s strongest supported route."
-      },
-      "memoDate": "2026-12-04",
-      "tractionRank": 15,
-      "tractionScore": 45,
-      "tractionReason": "Private beta with auto body shops, subscription revenue undisclosed"
-    },
-    {
-      "rank": 13,
-      "name": "Melso",
-      "slug": "melso",
-      "scores": {
-        "AGI": 22,
-        "HG": 47,
-        "EXIT": 44
-      },
-      "scoreMaxima": {
-        "AGI": 150,
-        "HG": 100,
-        "EXIT": 100
-      },
-      "tiers": {
-        "AGI": "Pass",
-        "HG": "Neutral",
-        "EXIT": "Pass"
-      },
-      "avg": 35.22,
-      "revenue": null,
-      "hasSlide": false,
-      "teamSize": 4,
-      "hires": 3,
-      "ycPartner": "Gustaf Alstromer",
-      "oneLiner": "Self-driving accounting, tax and payroll",
-      "industry": "B2B / B2B -> Finance and Accounting",
-      "location": "Barcelona, CT, Spain",
-      "tags": [
-        "Fintech",
-        "SaaS",
-        "AI"
-      ],
-      "scoreTips": {
-        "AGI": "Melso earns zero on **Building blocks of superintelligence**.",
-        "HG": "Even assuming strong product-market fit with Spanish freelancers and small businesses, Melso’s direct offering depends on Spain-specific tax calcul...",
-        "EXIT": "The strongest route is a strategic sale to a Spanish accounting software provider."
-      },
-      "memoDate": "2026-12-03",
+      "memoDate": "2026-12-11",
       "tractionRank": 5,
       "tractionScore": 73,
-      "tractionReason": "Revenue reported, 1,000+ businesses use its accounting product"
+      "tractionReason": "Five-figure ARR, hundreds of reported customers, 510,000+ agent runs"
     },
     {
-      "rank": 14,
-      "name": "Opsis",
-      "slug": "opsis",
+      "rank": 6,
+      "name": "ProtoFlow AI",
+      "slug": "protoflow-ai",
       "scores": {
         "AGI": 19,
-        "HG": 57,
-        "EXIT": 36
+        "HG": 65,
+        "EXIT": 42
       },
       "scoreMaxima": {
         "AGI": 150,
@@ -586,10 +248,135 @@
       },
       "tiers": {
         "AGI": "Strong Pass",
+        "HG": "Invest",
+        "EXIT": "Pass"
+      },
+      "avg": 39.89,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": 2,
+      "hires": 0,
+      "ycPartner": "Harshita Arora",
+      "oneLiner": "AI Native PCB Design. From prompt to verifiable output.",
+      "industry": "B2B / B2B -> Engineering, Product and Design",
+      "location": "Austin, TX, USA",
+      "tags": [
+        "Design Tools",
+        "Electronics",
+        "AI"
+      ],
+      "scoreTips": {
+        "AGI": "ProtoFlow automates PCB design work.",
+        "HG": "Assuming strong product-market fit with hardware engineers, ProtoFlow can plausibly serve the same recurring PCB design job across markets.",
+        "EXIT": "The strongest supported route is a strategic acquisition by a PCB manufacturer."
+      },
+      "memoDate": "2026-12-11",
+      "tractionRank": 12,
+      "tractionScore": 57,
+      "tractionReason": "800 daily users, 20,000+ cumulative downloads, current subscriber count undisclosed"
+    },
+    {
+      "rank": 7,
+      "name": "Godpack",
+      "slug": "godpack",
+      "scores": {
+        "AGI": 23,
+        "HG": 69,
+        "EXIT": 35
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Pass",
+        "HG": "Invest",
+        "EXIT": "Pass"
+      },
+      "avg": 39.78,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": 3,
+      "hires": 1,
+      "ycPartner": "Diana Hu",
+      "oneLiner": "Gamified shopping",
+      "industry": "Consumer / Consumer",
+      "location": "San Francisco, CA, USA",
+      "tags": [
+        "Consumer"
+      ],
+      "scoreTips": {
+        "AGI": "Godpack sells browser-based packs that draw physical collectibles from published pools and let buyers ship or sell back their pulls.",
+        "HG": "Assuming strong fit with collectors who want a surprise pull and an easy resale option, Godpack’s browser-based product can serve the same job acro...",
+        "EXIT": "The strongest route is a strategic sale to a collectibles marketplace."
+      },
+      "memoDate": "2026-12-11",
+      "tractionRank": 3,
+      "tractionScore": 88,
+      "tractionReason": "240,000+ packs purchased, $2.5M+ in customer spending"
+    },
+    {
+      "rank": 8,
+      "name": "Tesser",
+      "slug": "tesser",
+      "scores": {
+        "AGI": 17,
+        "HG": 68,
+        "EXIT": 37
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Strong Pass",
+        "HG": "Invest",
+        "EXIT": "Pass"
+      },
+      "avg": 38.78,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": 2,
+      "hires": 0,
+      "ycPartner": "Vivian Midha Shen",
+      "oneLiner": "Disposable cloud VMs for development",
+      "industry": "B2B / B2B -> Infrastructure",
+      "location": "",
+      "tags": [
+        "Developer Tools"
+      ],
+      "scoreTips": {
+        "AGI": "Tesser’s strongest commercial case is a managed development environment for teams running coding agents in parallel.",
+        "HG": "Assuming strong product-market fit with teams running coding agents in parallel, Tesser can serve the same recurring job across markets.",
+        "EXIT": "The strongest exit route is a strategic sale to a developer-workspace platform such as Coder."
+      },
+      "memoDate": "2026-12-11",
+      "tractionRank": 20,
+      "tractionScore": 32,
+      "tractionReason": "Public signup and one user testimonial, paid adoption undisclosed"
+    },
+    {
+      "rank": 9,
+      "name": "Opsis",
+      "slug": "opsis",
+      "scores": {
+        "AGI": 21,
+        "HG": 60,
+        "EXIT": 38
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Pass",
         "HG": "Neutral",
         "EXIT": "Pass"
       },
-      "avg": 35.22,
+      "avg": 37.33,
       "revenue": null,
       "hasSlide": false,
       "teamSize": 2,
@@ -604,23 +391,23 @@
         "AI Assistant"
       ],
       "scoreTips": {
-        "AGI": "Opsis uses AI to retrieve work context and suggest source-linked text at the cursor.",
-        "HG": "Assuming strong fit with freelancers and other users who can install their own desktop tools, Opsis has a credible route to global demand.",
-        "EXIT": "The strongest route is a strategic acquisition by a writing platform such as Superhuman."
+        "AGI": "Opsis has a seed-stage productivity case for people who interrupt writing to retrieve prices, dates, and links across apps.",
+        "HG": "Assuming strong product-market fit with founders and freelancers, Opsis has a credible path to serving the same recurring writing job across markets.",
+        "EXIT": "The strongest route is a strategic acquisition by a desktop productivity platform such as Superhuman."
       },
-      "memoDate": "2026-12-03",
-      "tractionRank": 21,
-      "tractionScore": 22,
-      "tractionReason": "Current autocomplete launched on Mac and Windows, adoption undisclosed"
+      "memoDate": "2026-12-11",
+      "tractionRank": 14,
+      "tractionScore": 52,
+      "tractionReason": "One disclosed annual-plan customer and reported weekly beta use"
     },
     {
-      "rank": 15,
-      "name": "Operon",
-      "slug": "operon",
+      "rank": 10,
+      "name": "Infinilearn",
+      "slug": "infinilearn",
       "scores": {
-        "AGI": 26,
-        "HG": 44,
-        "EXIT": 43
+        "AGI": 22,
+        "HG": 53,
+        "EXIT": 40
       },
       "scoreMaxima": {
         "AGI": 150,
@@ -629,41 +416,40 @@
       },
       "tiers": {
         "AGI": "Pass",
-        "HG": "Pass",
+        "HG": "Neutral",
         "EXIT": "Pass"
       },
-      "avg": 34.78,
+      "avg": 35.89,
       "revenue": null,
       "hasSlide": false,
-      "teamSize": 0,
-      "hires": null,
-      "ycPartner": "Jon Xu",
-      "oneLiner": "Agentic data layer for manufacturing & process industries.",
-      "industry": "Industrials / Industrials",
-      "location": "San Francisco, CA, USA",
+      "teamSize": 1,
+      "hires": 0,
+      "ycPartner": "Brad Flora",
+      "oneLiner": "Infinilearn is a math RPG for 3rd–9th graders.",
+      "industry": "Education / Education",
+      "location": "Los Angeles, CA, USA",
       "tags": [
-        "Computer Vision",
-        "Manufacturing",
-        "Infrastructure"
+        "Education",
+        "Gaming"
       ],
       "scoreTips": {
-        "AGI": "Operon earns zero for building blocks of superintelligence.",
-        "HG": "Assuming strong product-market fit, Operon’s best growth path is to configure a P&ID workflow at one plant and reuse it across an industrial sponso...",
-        "EXIT": "The strongest route is a strategic sale to an industrial software vendor."
+        "AGI": "Infinilearn delivers supplemental math practice for grades 3–9 through a multiplayer RPG with classroom mastery dashboards.",
+        "HG": "Assuming strong product-market fit with families seeking supplemental math practice, Infinilearn could reuse its browser RPG, problem-solving mecha...",
+        "EXIT": "A strategic acquisition by a school-focused learning-game platform is the strongest supported route."
       },
-      "memoDate": "2026-12-04",
-      "tractionRank": 6,
-      "tractionScore": 71,
-      "tractionReason": "About 20 clients across proofs of concept and full contracts"
+      "memoDate": "2026-12-11",
+      "tractionRank": 11,
+      "tractionScore": 59,
+      "tractionReason": "130,000+ signups, up from 50,000+, with 6,900+ teachers"
     },
     {
-      "rank": 16,
-      "name": "Vibe Robotics",
-      "slug": "vibe-robotics",
+      "rank": 11,
+      "name": "Lucebox",
+      "slug": "lucebox",
       "scores": {
-        "AGI": 32,
-        "HG": 41,
-        "EXIT": 42
+        "AGI": 25,
+        "HG": 53,
+        "EXIT": 38
       },
       "scoreMaxima": {
         "AGI": 150,
@@ -672,82 +458,82 @@
       },
       "tiers": {
         "AGI": "Pass",
-        "HG": "Pass",
+        "HG": "Neutral",
         "EXIT": "Pass"
       },
-      "avg": 34.78,
-      "revenue": null,
-      "hasSlide": false,
-      "teamSize": 4,
-      "hires": null,
-      "ycPartner": "Harshita Arora",
-      "oneLiner": "Robotics workforce for hotels",
-      "industry": "Industrials / Industrials -> Manufacturing and Robotics",
-      "location": "San Francisco, CA, USA",
-      "tags": [
-        "Hard Tech",
-        "Robotics",
-        "AI"
-      ],
-      "scoreTips": {
-        "AGI": "Vibe earns credit for an industry enabled by superintelligence.",
-        "HG": "Assuming strong product-market fit at the first hotels, Vibe 01’s most portable starting point is towel folding.",
-        "EXIT": "The strongest route is a strategic sale to a hospitality robotics vendor such as Pudu or Yunji."
-      },
-      "memoDate": "2026-12-03",
-      "tractionRank": 13,
-      "tractionScore": 49,
-      "tractionReason": "One Hilton property pilot, work with Marriott- and IHG-branded properties"
-    },
-    {
-      "rank": 17,
-      "name": "HIRO Industries",
-      "slug": "hiro-industries",
-      "scores": {
-        "AGI": 39,
-        "HG": 40,
-        "EXIT": 36
-      },
-      "scoreMaxima": {
-        "AGI": 150,
-        "HG": 100,
-        "EXIT": 100
-      },
-      "tiers": {
-        "AGI": "Pass",
-        "HG": "Pass",
-        "EXIT": "Pass"
-      },
-      "avg": 34,
+      "avg": 35.89,
       "revenue": null,
       "hasSlide": false,
       "teamSize": 2,
       "hires": 0,
-      "ycPartner": "Gustaf Alstromer",
-      "oneLiner": "We’re building an American robotics platform, starting with Origin,…",
-      "industry": "Industrials / Industrials -> Manufacturing and Robotics",
-      "location": "San Francisco, CA, USA",
+      "ycPartner": "Jon Xu",
+      "oneLiner": "Self-improving inference workstation",
+      "industry": "Consumer / Consumer -> Consumer Electronics",
+      "location": "Milan, Lombardy, Italy",
       "tags": [
         "Hardware",
-        "AI"
+        "Open Source"
       ],
       "scoreTips": {
-        "AGI": "The memo identifies no AI workload that Origin supplies with a scarce input.",
-        "HG": "Conditional on strong fit with small and midsize manufacturers that pack by hand, Origin has a plausible path to serving the same recurring job abr...",
-        "EXIT": "A strategic acquisition by an industrial automation vendor is HIRO’s strongest exit route."
+        "AGI": "Lucebox has a narrow building-blocks case in local inference for long coding-agent jobs.",
+        "HG": "Assuming strong product-market fit with developers running long coding-agent jobs, the Zero 495 can serve the same recurring workflow across markets.",
+        "EXIT": "The strongest route is a strategic sale to a workstation maker seeking to shorten the time it takes to launch and support a local inference product."
       },
-      "memoDate": "2026-12-03",
-      "tractionRank": 17,
-      "tractionScore": 42,
-      "tractionReason": "Base Station preview with early partners, Origin reservations open"
+      "memoDate": "2026-12-11",
+      "tractionRank": 7,
+      "tractionScore": 68,
+      "tractionReason": "Prior workstation batch sold out, current batch 73% sold, named buyers"
     },
     {
-      "rank": 18,
-      "name": "Plyxl",
-      "slug": "plyxl",
+      "rank": 12,
+      "name": "Sisyphus Labs",
+      "slug": "sisyphus-labs",
       "scores": {
-        "AGI": 34,
-        "HG": 42,
+        "AGI": 21,
+        "HG": 50,
+        "EXIT": 41
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Pass",
+        "HG": "Neutral",
+        "EXIT": "Pass"
+      },
+      "avg": 35,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": 1,
+      "hires": 0,
+      "ycPartner": "Ankit Gupta",
+      "oneLiner": "Dori, the super-agent that works like you",
+      "industry": "B2B / B2B -> Engineering, Product and Design",
+      "location": "Seoul, Seoul, South Korea",
+      "tags": [
+        "Developer Tools",
+        "Open Source",
+        "AI Assistant"
+      ],
+      "scoreTips": {
+        "AGI": "Dori coordinates parallel coding jobs across user-connected machines.",
+        "HG": "Assuming strong product-market fit with developers who already run coding agents, Dori has a credible path to portable demand.",
+        "EXIT": "A strategic sale to a developer-tools platform is the strongest supported route."
+      },
+      "memoDate": "2026-12-11",
+      "tractionRank": 13,
+      "tractionScore": 54,
+      "tractionReason": "Earlier Dori waitlist drew 18,000 signups, current companion has 295 stars"
+    },
+    {
+      "rank": 13,
+      "name": "Rote",
+      "slug": "rote",
+      "scores": {
+        "AGI": 36,
+        "HG": 43,
         "EXIT": 37
       },
       "scoreMaxima": {
@@ -760,7 +546,180 @@
         "HG": "Pass",
         "EXIT": "Pass"
       },
-      "avg": 33.89,
+      "avg": 34.67,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": 2,
+      "hires": 0,
+      "ycPartner": "Diana Hu",
+      "oneLiner": "AI-native insurance department for auto body shops",
+      "industry": "B2B / B2B -> Operations",
+      "location": "Ithaca, NY, USA",
+      "tags": [
+        "B2B",
+        "Workflow Automation",
+        "Insurance"
+      ],
+      "scoreTips": {
+        "AGI": "Rote’s potential AGI path is making it economical for collision shops to dispute short-pays they would otherwise absorb.",
+        "HG": "Assuming strong product-market fit with collision shops, Rote could grow by handling a recurring job each time an insurer short-pays a repair.",
+        "EXIT": "A strategic sale to a collision estimating or shop software platform is Rote’s strongest potential liquidity route."
+      },
+      "memoDate": "2026-12-11",
+      "tractionRank": 16,
+      "tractionScore": 46,
+      "tractionReason": "Private-beta auto body shops using claims workflow, paid adoption undisclosed"
+    },
+    {
+      "rank": 14,
+      "name": "Melso",
+      "slug": "melso",
+      "scores": {
+        "AGI": 22,
+        "HG": 42,
+        "EXIT": 44
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Pass",
+        "HG": "Pass",
+        "EXIT": "Pass"
+      },
+      "avg": 33.56,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": 4,
+      "hires": 3,
+      "ycPartner": "Gustaf Alstromer",
+      "oneLiner": "Self-driving accounting, tax and payroll",
+      "industry": "B2B / B2B -> Finance and Accounting",
+      "location": "Barcelona, CT, Spain",
+      "tags": [
+        "Fintech",
+        "SaaS",
+        "AI"
+      ],
+      "scoreTips": {
+        "AGI": "Melso earns zero on both AGI paths.",
+        "HG": "Even assuming strong product-market fit with Spanish freelancers and small companies, Melso’s full service is tied to Spain’s filing workflow.",
+        "EXIT": "Strategic acquisition by a Spanish small-business accounting or ERP platform is Melso’s best-supported route."
+      },
+      "memoDate": "2026-12-11",
+      "tractionRank": 8,
+      "tractionScore": 65,
+      "tractionReason": "1,000+ businesses using accounting tools, paid share undisclosed"
+    },
+    {
+      "rank": 15,
+      "name": "Operon",
+      "slug": "operon",
+      "scores": {
+        "AGI": 22,
+        "HG": 42,
+        "EXIT": 43
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Pass",
+        "HG": "Pass",
+        "EXIT": "Pass"
+      },
+      "avg": 33.22,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": 1,
+      "hires": 0,
+      "ycPartner": "Jon Xu",
+      "oneLiner": "Agentic data layer for manufacturing & process industries.",
+      "industry": "Industrials / Industrials",
+      "location": "San Francisco, CA, USA",
+      "tags": [
+        "Computer Vision",
+        "Manufacturing",
+        "Infrastructure"
+      ],
+      "scoreTips": {
+        "AGI": "Operon’s strongest commercial case is reducing the engineering time needed to prepare plant changes and safety reviews.",
+        "HG": "Assuming strong product-market fit with plant and project engineers, Operon’s most portable entry point is tracing connections and comparing revisi...",
+        "EXIT": "Operon’s strongest route is a strategic sale to an industrial software platform."
+      },
+      "memoDate": "2026-12-11",
+      "tractionRank": 6,
+      "tractionScore": 70,
+      "tractionReason": "About 20 clients across proofs of concept and full contracts"
+    },
+    {
+      "rank": 16,
+      "name": "SPITA Labs",
+      "slug": "spita-labs",
+      "scores": {
+        "AGI": 19,
+        "HG": 50,
+        "EXIT": 37
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Strong Pass",
+        "HG": "Neutral",
+        "EXIT": "Pass"
+      },
+      "avg": 33.22,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": 3,
+      "hires": 0,
+      "ycPartner": "Vivian Midha Shen",
+      "oneLiner": "Networking for power and data in robots and servers",
+      "industry": "Industrials / Industrials -> Manufacturing and Robotics",
+      "location": "",
+      "tags": [
+        "Developer Tools",
+        "Hardware",
+        "Robotics",
+        "Aerospace"
+      ],
+      "scoreTips": {
+        "AGI": "SPARC addresses a documented robotics prototyping problem.",
+        "HG": "Assuming strong product-market fit with robotics prototyping teams, SPARC has a credible path to serving the same bench workflow across markets.",
+        "EXIT": "A strategic acquisition by a robotics component supplier such as NXP is the strongest supported route."
+      },
+      "memoDate": "2026-12-11",
+      "tractionRank": 23,
+      "tractionScore": 15,
+      "tractionReason": "Starter cards listed, with no disclosed orders"
+    },
+    {
+      "rank": 17,
+      "name": "Plyxl",
+      "slug": "plyxl",
+      "scores": {
+        "AGI": 35,
+        "HG": 39,
+        "EXIT": 35
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Pass",
+        "HG": "Pass",
+        "EXIT": "Pass"
+      },
+      "avg": 32.44,
       "revenue": null,
       "hasSlide": false,
       "teamSize": 4,
@@ -776,23 +735,65 @@
         "AI"
       ],
       "scoreTips": {
-        "AGI": "Plyxl has an early industry-enabled path in custom quoting for small manufacturers whose pricing rules and approval processes leave them relying on...",
-        "HG": "Assuming strong initial product-market fit, Plyxl’s most plausible growth path starts with quoting for small manufacturers.",
-        "EXIT": "Plyxl’s strongest exit path is a strategic sale to a manufacturing ERP vendor."
+        "AGI": "Plyxl uses AI to map manufacturers’ workflows.",
+        "HG": "Conditional on strong product-market fit with small manufacturers, Plyxl addresses recurring jobs that plausibly transfer across markets, including...",
+        "EXIT": "A strategic sale to a shop ERP vendor is Plyxl’s strongest exit route."
       },
-      "memoDate": "2026-12-04",
-      "tractionRank": 18,
+      "memoDate": "2026-12-11",
+      "tractionRank": 22,
+      "tractionScore": 18,
+      "tractionReason": "Current ERP pricing published, with no disclosed users or pilots"
+    },
+    {
+      "rank": 18,
+      "name": "HIRO Industries",
+      "slug": "hiro-industries",
+      "scores": {
+        "AGI": 29,
+        "HG": 39,
+        "EXIT": 37
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Pass",
+        "HG": "Pass",
+        "EXIT": "Pass"
+      },
+      "avg": 31.78,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": 2,
+      "hires": 0,
+      "ycPartner": "Gustaf Alstromer",
+      "oneLiner": "We’re building an American robotics platform, starting with Origin,…",
+      "industry": "Industrials / Industrials -> Manufacturing and Robotics",
+      "location": "San Francisco, CA, USA",
+      "tags": [
+        "Hardware",
+        "AI"
+      ],
+      "scoreTips": {
+        "AGI": "Origin supports a plausible AI-enabled industry path in manual packing for small and midsize manufacturers.",
+        "HG": "Assuming strong fit with small and midsize manufacturers that pack by hand, Origin could serve the same recurring job abroad.",
+        "EXIT": "The strongest supported route is a strategic sale to an industrial automation OEM."
+      },
+      "memoDate": "2026-12-11",
+      "tractionRank": 19,
       "tractionScore": 40,
-      "tractionReason": "Developing its quoting calculator with its first manufacturing shops"
+      "tractionReason": "Early-partner preview and $950 refundable reservations, order count undisclosed"
     },
     {
       "rank": 19,
-      "name": "SPITA Labs",
-      "slug": "spita-labs",
+      "name": "Vibe Robotics",
+      "slug": "vibe-robotics",
       "scores": {
-        "AGI": 18,
-        "HG": 42,
-        "EXIT": 39
+        "AGI": 29,
+        "HG": 38,
+        "EXIT": 37
       },
       "scoreMaxima": {
         "AGI": 150,
@@ -800,86 +801,42 @@
         "EXIT": 100
       },
       "tiers": {
-        "AGI": "Strong Pass",
+        "AGI": "Pass",
         "HG": "Pass",
         "EXIT": "Pass"
       },
-      "avg": 31,
+      "avg": 31.44,
       "revenue": null,
       "hasSlide": false,
-      "teamSize": 0,
-      "hires": null,
-      "ycPartner": "Vivian Midha Shen",
-      "oneLiner": "Networking for power and data in robots and servers",
+      "teamSize": 4,
+      "hires": 1,
+      "ycPartner": "Harshita Arora",
+      "oneLiner": "Robotics workforce for hotels",
       "industry": "Industrials / Industrials -> Manufacturing and Robotics",
-      "location": "",
+      "location": "San Francisco, CA, USA",
       "tags": [
-        "Developer Tools",
-        "Hardware",
+        "Hard Tech",
         "Robotics",
-        "Aerospace"
+        "AI"
       ],
       "scoreTips": {
-        "AGI": "SPITA’s strongest commercial case is helping robotics teams iterate on custom electronics.",
-        "HG": "Assuming strong fit with robotics teams that frequently revise custom electronics, SPARC has a plausible path to serving the same prototyping job a...",
-        "EXIT": "A strategic acquisition by a connector or embedded-tools vendor is the strongest supported route."
+        "AGI": "Vibe 01 has no supported building-blocks path.",
+        "HG": "Assuming strong product-market fit for towel folding, Vibe’s strongest path is to deploy the same Vibe 01 configuration across hotels with recurrin...",
+        "EXIT": "Vibe Robotics’ strongest exit path is a strategic sale to a hotel-robotics vendor."
       },
-      "memoDate": "2026-12-04",
-      "tractionRank": 27,
-      "tractionScore": 1,
-      "tractionReason": "No disclosed deployments, customer commitments, or revenue"
+      "memoDate": "2026-12-11",
+      "tractionRank": 17,
+      "tractionScore": 44,
+      "tractionReason": "One towel-folding pilot at a Hilton-branded hotel, payment undisclosed"
     },
     {
       "rank": 20,
-      "name": "DataNode",
-      "slug": "datanode",
-      "scores": {
-        "AGI": 15,
-        "HG": 43,
-        "EXIT": 39
-      },
-      "scoreMaxima": {
-        "AGI": 150,
-        "HG": 100,
-        "EXIT": 100
-      },
-      "tiers": {
-        "AGI": "Strong Pass",
-        "HG": "Pass",
-        "EXIT": "Pass"
-      },
-      "avg": 30.67,
-      "revenue": null,
-      "hasSlide": false,
-      "teamSize": 3,
-      "hires": 1,
-      "ycPartner": "Brad Flora",
-      "oneLiner": "Quantitative intelligence layer for event risk",
-      "industry": "Fintech / Fintech",
-      "location": "",
-      "tags": [
-        "Machine Learning",
-        "Analytics",
-        "Investments"
-      ],
-      "scoreTips": {
-        "AGI": "DataNode says its API estimates event probabilities and asset-price impacts, then prices tailored hedges using prediction-market contracts and trad...",
-        "HG": "Assuming strong fit with an initial fund buyer, DataNode’s most plausible growth path is a shared API for monitoring event exposure and pricing hed...",
-        "EXIT": "A strategic acquisition by an institutional data distributor is DataNode’s strongest exit route."
-      },
-      "memoDate": "2026-12-03",
-      "tractionRank": 26,
-      "tractionScore": 3,
-      "tractionReason": "46 X followers, no disclosed product usage or revenue"
-    },
-    {
-      "rank": 21,
-      "name": "Xulux",
-      "slug": "xulux",
+      "name": "LinkLane",
+      "slug": "linklane",
       "scores": {
         "AGI": 15,
         "HG": 47,
-        "EXIT": 35
+        "EXIT": 36
       },
       "scoreMaxima": {
         "AGI": 150,
@@ -891,50 +848,7 @@
         "HG": "Neutral",
         "EXIT": "Pass"
       },
-      "avg": 30.67,
-      "revenue": null,
-      "hasSlide": false,
-      "teamSize": 2,
-      "hires": 0,
-      "ycPartner": "Brad Flora",
-      "oneLiner": "Prepare your devtool for agents",
-      "industry": "B2B / B2B -> Engineering, Product and Design",
-      "location": "San Francisco, CA, USA",
-      "tags": [
-        "Developer Tools",
-        "Reinforcement Learning",
-        "AI"
-      ],
-      "scoreTips": {
-        "AGI": "Xulux published a benchmark of how Claude Code and Codex used three scraping tools.",
-        "HG": "Conditional on strong product-market fit, Xulux has a credible route to global demand.",
-        "EXIT": "A strategic acquisition by a developer-tool or MCP infrastructure vendor is the strongest supported route."
-      },
-      "memoDate": "2026-12-04",
-      "tractionRank": 22,
-      "tractionScore": 18,
-      "tractionReason": "Published an agent-evaluation benchmark, no disclosed customer usage"
-    },
-    {
-      "rank": 22,
-      "name": "LinkLane",
-      "slug": "linklane",
-      "scores": {
-        "AGI": 16,
-        "HG": 44,
-        "EXIT": 37
-      },
-      "scoreMaxima": {
-        "AGI": 150,
-        "HG": 100,
-        "EXIT": 100
-      },
-      "tiers": {
-        "AGI": "Strong Pass",
-        "HG": "Pass",
-        "EXIT": "Pass"
-      },
-      "avg": 30.56,
+      "avg": 31,
       "revenue": null,
       "hasSlide": false,
       "teamSize": 2,
@@ -949,67 +863,23 @@
         "Workflow Automation"
       ],
       "scoreTips": {
-        "AGI": "**Building blocks of superintelligence.** LinkLane uses AI to quote and coordinate freight for shippers.",
-        "HG": "Assuming strong fit with U.S.",
-        "EXIT": "A strategic sale to a freight broker is LinkLane’s strongest plausible route."
+        "AGI": "LinkLane uses AI agents and staff to quote, book, and track truckload and less-than-truckload shipments.",
+        "HG": "Assuming strong product-market fit with U.S.",
+        "EXIT": "The strongest supported route is a strategic sale to a freight broker or managed transportation platform."
       },
-      "memoDate": "2026-12-04",
-      "tractionRank": 8,
-      "tractionScore": 65,
-      "tractionReason": "Revenue reported, active U.S. shipments, reported Fortune 500 shipper signings"
+      "memoDate": "2026-12-11",
+      "tractionRank": 10,
+      "tractionScore": 61,
+      "tractionReason": "Nationwide freight activity, reported Fortune 500 signings with shippers unnamed"
     },
     {
-      "rank": 23,
-      "name": "Nuum Robotics",
-      "slug": "nuum-robotics",
-      "scores": {
-        "AGI": 16,
-        "HG": 38,
-        "EXIT": 41
-      },
-      "scoreMaxima": {
-        "AGI": 150,
-        "HG": 100,
-        "EXIT": 100
-      },
-      "tiers": {
-        "AGI": "Strong Pass",
-        "HG": "Pass",
-        "EXIT": "Pass"
-      },
-      "avg": 29.89,
-      "revenue": null,
-      "hasSlide": false,
-      "teamSize": null,
-      "hires": null,
-      "ycPartner": "Jared Friedman",
-      "oneLiner": "Snake-like robots for maintenance inside machinery.",
-      "industry": "Industrials / Industrials -> Manufacturing and Robotics",
-      "location": "Waterloo, ON, Canada",
-      "tags": [
-        "Robotics",
-        "Energy",
-        "Aerospace",
-        "Automation"
-      ],
-      "scoreTips": {
-        "AGI": "Nuum describes a snake-like robot for maintenance inside machinery.",
-        "HG": "Nuum describes a snake-like robot for maintenance inside machinery.",
-        "EXIT": "The strongest route is a strategic sale to an aircraft engine manufacturer or a major maintenance, repair, and overhaul provider."
-      },
-      "memoDate": "2026-12-04",
-      "tractionRank": 25,
-      "tractionScore": 6,
-      "tractionReason": "Trade-show booth listed, no disclosed pilots or sales"
-    },
-    {
-      "rank": 24,
+      "rank": 21,
       "name": "Risklytics",
       "slug": "risklytics",
       "scores": {
-        "AGI": 21,
-        "HG": 35,
-        "EXIT": 40
+        "AGI": 22,
+        "HG": 34,
+        "EXIT": 44
       },
       "scoreMaxima": {
         "AGI": 150,
@@ -1021,7 +891,7 @@
         "HG": "Pass",
         "EXIT": "Pass"
       },
-      "avg": 29.67,
+      "avg": 30.89,
       "revenue": null,
       "hasSlide": false,
       "teamSize": 2,
@@ -1038,22 +908,22 @@
         "AI"
       ],
       "scoreTips": {
-        "AGI": "Risklytics helps robotics and autonomy startups obtain coverage before customer pilots.",
-        "HG": "Assuming strong product-market fit with robotics and autonomy startups, Risklytics has a clear entry point when a customer pilot requires insurance.",
-        "EXIT": "Risklytics’ strongest exit route is a sale to a commercial insurance brokerage seeking a robotics and autonomy book."
+        "AGI": "**Building blocks.** Liability coverage can be a prerequisite for an on-site robotics pilot.",
+        "HG": "Assuming strong fit with robotics and autonomy companies that need liability coverage for on-site pilots, Risklytics has a reusable intake workflow.",
+        "EXIT": "A strategic sale to a specialty commercial broker is the strongest supported route."
       },
-      "memoDate": "2026-12-04",
-      "tractionRank": 10,
-      "tractionScore": 58,
-      "tractionReason": "Placed coverage for three companies in one week, commissions undisclosed"
+      "memoDate": "2026-12-11",
+      "tractionRank": 9,
+      "tractionScore": 63,
+      "tractionReason": "Three insurance placements in one week, commission revenue undisclosed"
     },
     {
-      "rank": 25,
-      "name": "Luminary",
-      "slug": "luminary",
+      "rank": 22,
+      "name": "Xulux",
+      "slug": "xulux",
       "scores": {
         "AGI": 18,
-        "HG": 38,
+        "HG": 43,
         "EXIT": 36
       },
       "scoreMaxima": {
@@ -1066,13 +936,56 @@
         "HG": "Pass",
         "EXIT": "Pass"
       },
-      "avg": 28.67,
+      "avg": 30.33,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": 2,
+      "hires": 0,
+      "ycPartner": "Brad Flora",
+      "oneLiner": "Prepare your devtool for agents",
+      "industry": "B2B / B2B -> Engineering, Product and Design",
+      "location": "San Francisco, CA, USA",
+      "tags": [
+        "Developer Tools",
+        "Reinforcement Learning",
+        "AI"
+      ],
+      "scoreTips": {
+        "AGI": "Xulux helps developer-tool vendors find where coding agents abandon setup or implementation.",
+        "HG": "Assuming strong product-market fit with developer-tool vendors, Xulux has a credible path to serving the same recurring job across markets.",
+        "EXIT": "A strategic acquisition by an evaluation platform such as Braintrust is the strongest supported route."
+      },
+      "memoDate": "2026-12-11",
+      "tractionRank": 18,
+      "tractionScore": 43,
+      "tractionReason": "First eval package merged into assistant-ui’s public repository"
+    },
+    {
+      "rank": 23,
+      "name": "Luminary",
+      "slug": "luminary",
+      "scores": {
+        "AGI": 17,
+        "HG": 42,
+        "EXIT": 36
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Strong Pass",
+        "HG": "Pass",
+        "EXIT": "Pass"
+      },
+      "avg": 29.78,
       "revenue": null,
       "hasSlide": false,
       "teamSize": 2,
       "hires": 0,
       "ycPartner": "Diana Hu",
-      "oneLiner": "AI CEO that leads human & agent teams on company-wide missions",
+      "oneLiner": "The single OS to run an AI-native startup",
       "industry": "B2B / B2B",
       "location": "San Francisco, CA, USA",
       "tags": [
@@ -1081,23 +994,23 @@
         "AI Assistant"
       ],
       "scoreTips": {
-        "AGI": "Luminary proposes using shared company context to coordinate people and agents.",
-        "HG": "Assuming strong fit with startups already using coding agents, Luminary’s most portable use case is maintaining shared company context and coordina...",
-        "EXIT": "Luminary’s strongest exit route is a strategic sale to an agent-workflow platform."
+        "AGI": "**Building blocks of superintelligence.** Luminary says it retrieves company context and dispatches tasks to existing agents.",
+        "HG": "Assuming strong product-market fit with startups that already run multiple AI agents, Luminary has a plausible global use case.",
+        "EXIT": "A strategic sale to a workflow platform is Luminary’s strongest supported exit route."
       },
-      "memoDate": "2026-12-03",
-      "tractionRank": 16,
-      "tractionScore": 43,
-      "tractionReason": "PitchBook reports revenue, amount and customer count undisclosed"
+      "memoDate": "2026-12-11",
+      "tractionRank": 26,
+      "tractionScore": 4,
+      "tractionReason": "No disclosed customers or usage for current startup OS"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "name": "Colony",
       "slug": "colony",
       "scores": {
-        "AGI": 18,
+        "AGI": 21,
         "HG": 37,
-        "EXIT": 36
+        "EXIT": 37
       },
       "scoreMaxima": {
         "AGI": 150,
@@ -1105,11 +1018,11 @@
         "EXIT": 100
       },
       "tiers": {
-        "AGI": "Strong Pass",
+        "AGI": "Pass",
         "HG": "Pass",
         "EXIT": "Pass"
       },
-      "avg": 28.33,
+      "avg": 29.33,
       "revenue": null,
       "hasSlide": false,
       "teamSize": 3,
@@ -1123,23 +1036,23 @@
         "Aerospace"
       ],
       "scoreTips": {
-        "AGI": "Colony’s strongest commercial case is repeat mapping for infrastructure and construction teams on remote corridors.",
-        "HG": "Assuming strong product-market fit with infrastructure and construction teams, Colony’s best growth path is repeat mapping of remote corridors.",
-        "EXIT": "Colony’s strongest exit route is a strategic sale to an aerial mapping provider such as Volatus."
+        "AGI": "**Building blocks of superintelligence.** Colony proposes supplying aerial survey data for spatial AI models.",
+        "HG": "Assuming strong product-market fit with infrastructure survey and construction teams, Colony could grow by selling repeat corridor mapping and prog...",
+        "EXIT": "A strategic sale to a corridor mapping and inspection operator such as Volatus is Colony’s strongest potential liquidity route."
       },
-      "memoDate": "2026-12-04",
-      "tractionRank": 23,
-      "tractionScore": 16,
-      "tractionReason": "Reported first Trinity test flight, no disclosed customer deployments"
+      "memoDate": "2026-12-11",
+      "tractionRank": 25,
+      "tractionScore": 6,
+      "tractionReason": "No disclosed deployments or customers for current drone-data offering"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "name": "Asterline",
       "slug": "asterline",
       "scores": {
-        "AGI": 15,
-        "HG": 38,
-        "EXIT": 34
+        "AGI": 16,
+        "HG": 36,
+        "EXIT": 37
       },
       "scoreMaxima": {
         "AGI": 150,
@@ -1151,36 +1064,123 @@
         "HG": "Pass",
         "EXIT": "Pass"
       },
-      "avg": 27.33,
+      "avg": 27.89,
       "revenue": null,
       "hasSlide": false,
       "teamSize": 2,
       "hires": 0,
       "ycPartner": "Vivian Midha Shen",
-      "oneLiner": "Quantitative trading of prediction markets",
+      "oneLiner": "Autonomous AI research for prediction markets",
       "industry": "Fintech / Fintech -> Asset Management",
       "location": "New York City, NY, USA",
       "tags": [
         "Fintech",
-        "Finance",
-        "Trading"
+        "Trading",
+        "AI"
       ],
       "scoreTips": {
-        "AGI": "Asterline describes automated proprietary trading in new event contracts, and the memo reports in-house strategy backtesting.",
-        "HG": "Even assuming strong fit on an initial venue, Asterline’s growth depends on reusing its trading systems across eligible venues.",
-        "EXIT": "A strategic acquisition by an exchange operator or established trading desk is the strongest plausible route."
+        "AGI": "Asterline reports that agents develop most of its strategies and that it tests strategies in live prediction markets.",
+        "HG": "Asterline reports that its agents develop most of its trading strategies and that it tests strategies in live prediction markets.",
+        "EXIT": "A strategic acquisition by an institutional trading desk is Asterline’s strongest supported exit route."
       },
-      "memoDate": "2026-12-03",
+      "memoDate": "2026-12-11",
+      "tractionRank": 21,
+      "tractionScore": 23,
+      "tractionReason": "Live prediction-market trading, with no disclosed returns or customers"
+    },
+    {
+      "rank": 26,
+      "name": "Nuum Robotics",
+      "slug": "nuum-robotics",
+      "scores": {
+        "AGI": 16,
+        "HG": 35,
+        "EXIT": 37
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Strong Pass",
+        "HG": "Pass",
+        "EXIT": "Pass"
+      },
+      "avg": 27.56,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": 2,
+      "hires": 0,
+      "ycPartner": "Jared Friedman",
+      "oneLiner": "Snake-like robots for maintenance inside machinery.",
+      "industry": "Industrials / Industrials -> Manufacturing and Robotics",
+      "location": "Waterloo, ON, Canada",
+      "tags": [
+        "Robotics",
+        "Energy",
+        "Aerospace",
+        "Automation"
+      ],
+      "scoreTips": {
+        "AGI": "Nuum has no supported building-blocks path.",
+        "HG": "Assuming strong fit with an aircraft engine maintenance crew, Nuum’s most credible growth path is to repeat one in-engine job across service sites ...",
+        "EXIT": "Nuum’s strongest exit route is a strategic acquisition by an aircraft engine manufacturer’s service business."
+      },
+      "memoDate": "2026-12-11",
+      "tractionRank": 27,
+      "tractionScore": 2,
+      "tractionReason": "No disclosed maintenance robot deployments, pilots, or sales"
+    },
+    {
+      "rank": 27,
+      "name": "DataNode",
+      "slug": "datanode",
+      "scores": {
+        "AGI": 14,
+        "HG": 40,
+        "EXIT": 33
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Strong Pass",
+        "HG": "Pass",
+        "EXIT": "Pass"
+      },
+      "avg": 27.44,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": 3,
+      "hires": 1,
+      "ycPartner": "Brad Flora",
+      "oneLiner": "Quantitative models for physical markets",
+      "industry": "Fintech / Fintech",
+      "location": "London, England, United Kingdom",
+      "tags": [
+        "Machine Learning",
+        "Analytics",
+        "Investments"
+      ],
+      "scoreTips": {
+        "AGI": "DataNode says it combines land, maritime, and satellite observations with supply-chain simulations to forecast how disruptions affect individual co...",
+        "HG": "Assuming strong product-market fit with its first commodity trading and risk desks, DataNode’s strongest path is a forecast feed that serves the sa...",
+        "EXIT": "A strategic acquisition by a physical-market intelligence provider is DataNode’s strongest plausible route."
+      },
+      "memoDate": "2026-12-11",
       "tractionRank": 24,
-      "tractionScore": 9,
-      "tractionReason": "Student-group projects, no disclosed trading revenue"
+      "tractionScore": 10,
+      "tractionReason": "Commodity-model offering recently relaunched, no disclosed customers or usage"
     },
     {
       "rank": 28,
       "name": "Rook Space",
       "slug": "rook-space",
       "scores": {
-        "AGI": 16,
+        "AGI": 15,
         "HG": 39,
         "EXIT": 29
       },
@@ -1194,11 +1194,11 @@
         "HG": "Pass",
         "EXIT": "Pass"
       },
-      "avg": 26.22,
+      "avg": 26,
       "revenue": null,
       "hasSlide": false,
-      "teamSize": 0,
-      "hires": null,
+      "teamSize": 2,
+      "hires": 0,
       "ycPartner": "Vivian Midha Shen",
       "oneLiner": "Unlocking fast laser downlink for satellites",
       "industry": "Industrials / Industrials -> Aviation and Space",
@@ -1211,61 +1211,61 @@
         "Telecommunications"
       ],
       "scoreTips": {
-        "AGI": "The memo documents a downlink bottleneck for Earth-observation satellites.",
-        "HG": "Rook describes its product as an optical ground station for satellite laser downlink.",
-        "EXIT": "The strongest plausible route is a strategic acquisition by a ground-network operator."
+        "AGI": "Neither AGI path is supported.",
+        "HG": "Rook says it is developing Earth-based optical ground stations for satellite laser downlink.",
+        "EXIT": "Rook says it is developing optical ground stations for satellite laser downlink."
       },
-      "memoDate": "2026-12-04",
+      "memoDate": "2026-12-11",
       "tractionRank": 28,
       "tractionScore": 0,
-      "tractionReason": "YC listing, no disclosed pilots, customers, or revenue"
+      "tractionReason": "No disclosed optical ground station pilots, contracts, or revenue"
     }
   ],
   "disagreements": [
     {
       "company": "Jog",
       "slug": "jog",
-      "avg": 42.89,
-      "stddev": 23.85,
-      "high": "HG (73)",
+      "avg": 42.56,
+      "stddev": 25.87,
+      "high": "HG (77)",
       "low": "AGI (22)",
-      "keyTension": "Hypergrowth (73): \"Assuming strong product-market fit with engineering teams running frequent Linux CI jobs in GitHub Actions, Jog can serve the same recurring job ac...\" vs AGI (22): \"Jog’s strong..."
-    },
-    {
-      "company": "Godpack",
-      "slug": "godpack",
-      "avg": 39.11,
-      "stddev": 22.88,
-      "high": "HG (70)",
-      "low": "AGI (23)",
-      "keyTension": "Hypergrowth (70): \"Assuming strong product-market fit with trading-card collectors, Godpack’s digital pack reveal, vault, and sell-back flow can serve the same collec...\" vs AGI (23): \"Godpack sell..."
+      "keyTension": "Hypergrowth (77): \"Conditional on strong product-market fit, Jog can serve engineering teams running Linux x64 jobs on GitHub Actions across markets with the same Git...\" vs AGI (22): \"Jog sells ho..."
     },
     {
       "company": "Tesser",
       "slug": "tesser",
-      "avg": 40.56,
-      "stddev": 22.59,
+      "avg": 38.78,
+      "stddev": 23.17,
       "high": "HG (68)",
-      "low": "AGI (19)",
-      "keyTension": "Hypergrowth (68): \"Assuming strong initial product-market fit, Tesser can serve developers running parallel coding-agent workloads across markets with the same Git wo...\" vs AGI (19): \"Tesser sells..."
+      "low": "AGI (17)",
+      "keyTension": "Hypergrowth (68): \"Assuming strong product-market fit with teams running coding agents in parallel, Tesser can serve the same recurring job across markets.\" vs AGI (17): \"Tesser’s strongest commerc..."
     },
     {
-      "company": "ProtoFlow AI",
-      "slug": "protoflow-ai",
-      "avg": 41.44,
-      "stddev": 21.93,
+      "company": "Godpack",
+      "slug": "godpack",
+      "avg": 39.78,
+      "stddev": 22.17,
       "high": "HG (69)",
       "low": "AGI (23)",
-      "keyTension": "Hypergrowth (69): \"Assuming strong fit with KiCad users, ProtoFlow’s best growth path is bottom-up adoption by hardware engineers who design boards repeatedly.\" vs AGI (23): \"ProtoFlow has shipped ..."
+      "keyTension": "Hypergrowth (69): \"Assuming strong fit with collectors who want a surprise pull and an easy resale option, Godpack’s browser-based product can serve the same job acro...\" vs AGI (23): \"Godpack sell..."
     },
     {
       "company": "Render",
       "slug": "render",
       "avg": 47.78,
-      "stddev": 20.56,
-      "high": "HG (75)",
-      "low": "AGI (38)",
-      "keyTension": "Hypergrowth (75): \"Render gives small-business owners a reusable way to create, launch, and manage campaigns through common ad platforms.\" vs AGI (38): \"Render has a plausible industry-enabled path.\""
+      "stddev": 21.67,
+      "high": "HG (76)",
+      "low": "AGI (35)",
+      "keyTension": "Hypergrowth (76): \"Conditional on strong product-market fit, Render has a credible path to scale the same recurring job across markets.\" vs AGI (35): \"Render has a plausible **industry enabled by s..."
+    },
+    {
+      "company": "ProtoFlow AI",
+      "slug": "protoflow-ai",
+      "avg": 39.89,
+      "stddev": 21.42,
+      "high": "HG (65)",
+      "low": "AGI (19)",
+      "keyTension": "Hypergrowth (65): \"Assuming strong product-market fit with hardware engineers, ProtoFlow can plausibly serve the same recurring PCB design job across markets.\" vs AGI (19): \"ProtoFlow automates PCB..."
     }
   ],
   "convergenceWarnings": [],
@@ -1274,23 +1274,23 @@
       "evaluator": "AGI",
       "values": {
         "AGI": null,
-        "HG": 0.26,
-        "EXIT": 0.33
+        "HG": 0.19,
+        "EXIT": 0.64
       }
     },
     {
       "evaluator": "HG",
       "values": {
-        "AGI": 0.26,
+        "AGI": 0.19,
         "HG": null,
-        "EXIT": 0.25
+        "EXIT": 0.18
       }
     },
     {
       "evaluator": "EXIT",
       "values": {
-        "AGI": 0.33,
-        "HG": 0.25,
+        "AGI": 0.64,
+        "HG": 0.18,
         "EXIT": null
       }
     }

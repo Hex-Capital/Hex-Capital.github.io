@@ -1,33 +1,31 @@
 ﻿# Lucebox -- AGI Evaluation
 
 **Action:** Watch  
-**Evidence confidence:** Medium
+**Evidence confidence:** Low
 
 ### Company case
 
-Lucebox targets a specific constraint in local inference for coding agents. Larger models need enough fast memory to serve interactive workloads without repeatedly reading model weights from SSD. The Zero 495’s engine puts frequently used layers on a discrete Radeon GPU and less-used experts in Ryzen unified memory. Lucebox’s benchmark suggests that the 192 GB configuration can keep the tested model’s experts in memory. If more teams run coding agents on their own networks, demand for this kind of memory capacity could rise. The memo provides limited evidence that suitable capacity will remain scarce as hardware improves. (The Idea, Market & Traction, Key Risks)
+Lucebox has a narrow building-blocks case in local inference for long coding-agent jobs. The company cites hosted API bills and rate limits as reasons developers look for local capacity. The Zero 495 puts frequently used weights on a discrete Radeon GPU and keeps the other experts in unified memory. As developers run more or longer jobs, this design could help keep larger models available locally at usable throughput. That inference depends on how often jobs need the experts in unified memory. The memo gives no representative workload results or buyer evidence that comparable capacity is hard to obtain. The industry-enabled path scores zero because the memo identifies an existing workflow and gives no concrete example of a buyer or use that becomes economically viable through Lucebox. (The Idea; Market & Traction)
 
-A separate path is making routine coding-agent use economical for teams that currently rely on manual work because source code must stay on their network. This scenario assumes that approved local alternatives cannot handle the team’s tasks at the required quality and cadence, and that the agent saves enough engineering time after review and rework to cover hardware and upkeep. Lucebox’s configured workstation and fleet support could still have value when buyers can access equally capable models. The memo offers no measured savings per accepted coding task or evidence that a previously excluded team has adopted the product. (The Idea, Key Risks)
-
-The prior 395’s reported third-batch sellout supports early workstation demand, and a customer’s Blender result confirms use of the prior hardware for rendering. The founders’ relevant experience and delivery of the earlier workstation support execution credit. Hardware-specific tuning gives Lucebox an implementation advantage whose durability remains untested. The $5,999 starting price and utilization-sensitive savings calculator leave both fleet payback and Lucebox’s contribution after assembly, fulfillment, and support unverified. (Market & Traction, Founders & Team, Defensibility, The Idea, Key Risks, Key Facts)
+The earlier workstation batch was reported sold out. Lucebox lists the Zero 495 batch as 73% sold, with capacity undisclosed, shipment still scheduled, and orders refundable. Those signals support early demand, while fulfilled volume and repeat purchases remain unknown. The public inference engine and the founders’ prior coding-model work support technical execution. At the $5,999 US starting price, the buyer case depends on completed jobs over the machine’s useful life, including power, setup, and retries. The memo gives no unit costs to assess Lucebox’s contribution per workstation. (Market & Traction; Key Risks; Defensibility; Founders & Team; The Idea)
 
 ### Countercase
 
-The strongest countercase is that suitable local inference becomes readily available on competing workstations. Lucebox has run its Apache-licensed engine on NVIDIA DGX Spark, and AMD’s increase in unified memory shows how a component upgrade can ease the capacity constraint. Lucebox’s memory comparison also changes hardware generations between the 128 GB and 192 GB runs, leaving performance on the base Zero 495 uncertain. The product design supports a plausible path for a specific workload, so the automatic Pass gate does not apply. The open question is whether that path holds up in a buyer’s actual workflow. (Defensibility, Market & Traction, Key Risks)
+Lucebox may be selling convenience in a market where equivalent capacity is readily available. Framework offers a desktop with the same Ryzen processor, the Apache-licensed engine runs on AMD and NVIDIA hardware, and Geometric has already used a fork. The custom integration provides some differentiation, but the proposed switching costs from continual learning remain unproven. The available substitutes weaken value capture. Equivalent results on those substitutes for the target workload would also erase the building-blocks case and trigger Pass. (Defensibility; Market & Traction; Key Risks)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Building blocks of superintelligence | 16/50 |
-| Industry enabled by superintelligence | 4/50 |
-| Durable value capture | 6/20 |
-| Customer demand | 7/15 |
+| Building blocks of superintelligence | 4/50 |
+| Industry enabled by superintelligence | 0/50 |
+| Durable value capture | 4/20 |
+| Customer demand | 8/15 |
 | Team and execution | 7/10 |
 | Scale economics | 2/5 |
 
-**Total Score: 42/150** (Pass)
+**Total Score: 25/150** (Pass)
 
 ### Decisive diligence question
 
-Can a paid trial on the base Zero 495 make daily coding-agent use viable for a team that keeps source code on its own network? Move to **Reach out** if the trial shows sustained use on representative tasks, meets the team’s quality and response-time requirements, and lowers fully loaded cost per accepted task against its current workflow while the best approved local alternative misses those requirements.
+Can a buyer whose long coding-agent jobs hit hosted limits complete those same jobs reliably on a Zero 495 at a lower fully loaded cost per successful job than on readily available alternatives? A buyer-run comparison should measure completion quality, throughput, retries, hosted charges and limits, and local costs including amortized hardware, power, and setup. Move to Reach out if the Zero 495 clears the buyer’s cost and throughput requirements while the alternatives cannot. Move to Pass if a readily available substitute delivers equivalent results on comparable terms.

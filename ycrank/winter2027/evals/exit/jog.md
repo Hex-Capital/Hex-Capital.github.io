@@ -5,28 +5,34 @@
 
 ### Company case
 
-A strategic acquisition by a CI infrastructure vendor is Jog’s strongest liquidity route. Jog documents a shared cache across hosts and lists its base Linux runner at $0.0012 per minute. Gain AI reported that its monthly CI bill fell from $1,700 to under $450 after combining self-hosted runners with Jog for overflow. That result suggests demand for cheaper burst capacity, though Jog’s share of the savings is unmeasured. A buyer could acquire Jog to add those workloads and the infrastructure serving them. The memo provides no buyer-side estimate of that value. (*The Idea, Defensibility, Market & Traction*)
+A strategic acquisition is Jog’s strongest plausible liquidity route. A CI or developer-tools platform could buy Jog to add a working GitHub Actions runner fleet and caching system faster than building equivalent capacity. Jog documents fresh VMs, a cache spanning host disks, nearby machines, and object storage, and a listed 2-vCPU Linux rate 80% below GitHub’s before free allowances. That price gap supports a customer value proposition. A buyer’s cost savings and reason to acquire remain unverified. (*The Idea*, *Defensibility*)
 
-The founders report hundreds of customers and a $1 million run rate reached in three weeks. A milestone that would strengthen the acquisition case is two consecutive quarters of repeat paid usage and positive runner margins after hardware and operating costs, while expanding capacity enough to reduce onboarding waitlists. Early usage supports testing that milestone. The capital needed to reach it remains unclear. A whole-company acquisition could keep Jog operating its fleet, with GitHub App continuity and change-of-control terms still unverified. The memo supports no independent liquidity route. (*Key Facts, The Idea, Key Risks*)
+Dividend Solo reported running 6,027 jobs and 187 CI hours on Jog. Jog separately claims hundreds of customers within a month, and its CEO reported reaching a $1 million run rate in three weeks. The next operating milestone is several months of repeat paid usage at a measurable gross margin after compute, caching, and spare capacity costs. Existing usage gives Jog a cohort to measure. The capital needed to expand capacity remains unknown, and some new organizations already wait for access. (*Market & Traction*, *Key Facts*, *Key Risks*)
 
-The benchmark assumes a $500,000 check at a $10 million post-money valuation, 5% starting ownership diluted to 3%, and no follow-ons. The 5× objective is $2.5 million in cash within eight years, requiring about $83.3 million in distributable equity. Illustrative sale scenarios assume a fully cash-funded sale of 100% of the equity within eight years and an eligible holder receiving 3% pro rata with no preference or other waterfall reduction. A modest $40 million enterprise value less $5 million in assumed debt and deal adjustments yields $35 million in distributable equity and $1.05 million to the holder (2.1×). A strong $100 million enterprise value less $10 million yields $90 million and $2.7 million (5.4×). At 2.5% ownership, that strong case pays $2.25 million (4.5×). In the prolonged-private case, reinvestment with no payout or share sale yields zero realized cash by year eight. The sale prices are sensitivity assumptions. The memo provides no basis for treating either as realizable.
+The shared benchmark assumes a $500,000 check at a $10 million post-money valuation, 5% ownership diluted to 3%, and no follow-ons. A 5× gross return requires $2.5 million in cash within eight years, or about $83.3 million in distributable equity value. The sale scenarios below assume a full cash acquisition within that window, an eligible holder selling its entire stake, and pro rata distributions after net debt and deal costs, with no further preference claims, escrow, or earnout.
+
+- **Modest sale.** An illustrative $40 million enterprise value less $5 million in net debt and deal costs leaves $35 million for equity holders. Jog’s investor receives $1.05 million, or 2.1×.
+- **Strong sale.** An illustrative $100 million enterprise value less $10 million in net debt and deal costs leaves $90 million for equity holders. The investor receives $2.7 million, or 5.4×. If those deductions reach $20 million, the payout falls to $2.4 million, or 4.8×.
+- **Prolonged private.** Continued operation with cash reinvested yields zero realized proceeds within the window. The memo gives no evidence of an eligible secondary or funded payout.
+
+The sale values are scenario assumptions. The reported run rate leaves the realizable acquisition price unresolved, and the memo supplies no evidence on transaction consents, holder eligibility, or the actual waterfall. (*Key Facts*, *Key Risks*)
 
 ### Countercase
 
-Rival vendors already offer drop-in runners, and customers can test them by changing a workflow label. GitHub also controls scheduling and third-party runner billing. A buyer could serve the same workloads with its existing runners, while a future GitHub fee could weaken Jog’s price advantage. These risks leave the acquisition premium uncertain. The fee was postponed, and the memo establishes neither a structural closing block nor a ceiling on credible proceeds. Watch fits that unresolved gap. (*Defensibility, Market & Traction, Key Risks*)
+GitHub controls runner registration and scheduling and sells overlapping compute. Blacksmith already offers colocated caching, and several competitors support the same simple runner-label swap. Jog could retain customers at attractive prices while a prospective buyer builds equivalent capacity or sees little reason to pay for a customer base that can switch easily. The memo establishes credible substitutes but leaves both an unavoidable closing barrier and a ceiling on realizable proceeds unproven. The Pass gate therefore stays open pending evidence on buyer economics. (*Defensibility*, *Market & Traction*, *Key Risks*)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Counterparty rationale or source of cash | 13/30 |
+| Counterparty rationale or source of cash | 11/30 |
 | Plausible investor proceeds | 8/30 |
-| Milestones and capital needed | 12/20 |
-| Transaction feasibility | 6/10 |
+| Milestones and capital needed | 10/20 |
+| Transaction feasibility | 5/10 |
 | Independent alternatives | 2/10 |
 
-**Total Score: 41/100** (Pass)
+**Total Score: 36/100** (Pass)
 
 ### Decisive diligence question
 
-Would a strategic buyer value Jog’s retained workloads and runner economics enough to leave at least $83.3 million in distributable equity within eight years? Buyer feedback that supports such a price using repeat paid usage and fully loaded runner margins would move the action to Reach out. Evidence that the strongest credible sale falls materially short after deal adjustments and the waterfall would trigger Pass.
+What would a credible strategic buyer pay for Jog after comparing acquisition with building or buying equivalent runner capacity? Buyer-validated economics supporting a price that leaves at least $83.3 million in distributable equity within eight years would move the action to Reach out. Evidence that the strongest credible buyer case falls materially short would move it to Pass.

@@ -5,30 +5,28 @@
 
 ### Company case
 
-Assuming strong product-market fit with trading-card collectors, Godpack’s digital pack reveal, vault, and sell-back flow can serve the same collecting job across markets. The documented product ships to both the U.S. and Canada. Shipping coverage and location-dependent withdrawal eligibility limit how broadly collectors can use the full product. PackScout discovery, creator-curated packs, and a customer’s reported $10 purchase and opening within about 20 minutes support a self-serve path to first value. The founder described acquisition as organic. The creator channel’s ability to generate buyers consistently remains unproven. (The Idea; Market & Traction; Key Risks)
+Assuming strong fit with collectors who want a surprise pull and an easy resale option, Godpack’s browser-based product can serve the same job across markets. Buyers see the odds before opening a pack and can sell back the pull or request delivery. The memo documents card shipping to the US and Canada. The browser workflow is reusable, while broader physical delivery and access to buybacks remain uncertain. Collectors can discover packs through PackScout, streamers, or referrals and buy and open them without a sales call or custom setup. A customer reported completing a $10 purchase and pull. The referral offer provides a way for buyers to bring in others, with its effect on paid acquisition still unclear. (The Idea, Market & Traction)
 
-The three-person team reached meaningful paid volume quickly. Roughly a month after the reported October launch, the founder reported more than $1 million in net cash deposits and $2.5 million in pack spend. December vendor data showed 2,102 paid openings of the $100 Master pack over ten days, equivalent to $210,200 at list price. Those figures establish early transaction volume. Godpack’s realized revenue, buyer concentration, and growth across comparable paid periods remain uncertain. (Godpack; Market & Traction)
+Godpack’s founder reported more than 240,000 packs purchased and $2.5 million in customer pack spending by November 11, within roughly a month of the October launch, with a listed team of three. The reported $1 million in net cash deposits measures account funding. Recognized revenue is undisclosed. A December snapshot recorded 553 paid pulls across two pack types over ten days, corroborating continued paid activity without establishing a comparable growth rate. Instant sell-back gives buyers a reason to keep opening packs, and higher-priced packs give retained buyers room to spend more. Recycled balances can fund repeat openings, so durable repeat cash spending and net revenue retention remain uncertain. (Godpack, The Idea, Market & Traction)
 
-Vaulted cards and in-app sell-back give collectors reasons to return. Buyers can spend more by opening packs more often or moving to higher-priced packs. Billing is discretionary and transaction-based. The memo gives no account-level evidence that spending expands enough to offset customers who cut back or stop buying. (The Idea; Defensibility; Market & Traction)
-
-In an illustrative scenario, a $100 pack yields a card valued at $100 that the buyer immediately sells back. If Godpack can reuse the card at its original inventory cost, the $95 standard buyback credit leaves $5 before payment processing, vaulting, support, and acquisition costs. At the top VIP tier, that spread falls to $1.50 before referral discounts. Reusing cards could reduce replacement purchases, and shipping charges could offset fulfillment costs. Actual contribution depends on inventory costs, valuation losses, and the working capital needed to keep packs stocked. (The Idea; Key Risks)
+For a shipped pull, incremental contribution depends on the pack price and shipping charge less item cost, fulfillment, payment processing, and attributable support and referral rewards. In a sell-back scenario, a pull Godpack values at $100 creates a $95 payout under the posted terms. Godpack can reuse the retained item, potentially reducing fresh inventory purchases and outbound shipments. The resulting contribution depends on inventory cost and turnover, payout patterns, and how often the 3% withdrawal fee applies. The memo supports a plausible improvement lever with margins still unverified. (The Idea, Key Risks)
 
 ### Countercase
 
-Early spending could come from launch-driven buyers repeatedly recycling balances while Godpack earns thin spreads and funds the card inventory. Valuation errors could erode those spreads, and location-dependent withdrawals and limited shipping could restrict access to the full product abroad. The structural downside gate stays open. The memo leaves room for card reuse to improve contribution and shows a shared workflow across the two supported shipping markets. It does not establish that growth requires uneconomic inventory commitments or bespoke rebuilding in each new market. (The Idea; Market & Traction; Key Risks)
+The reported launch volume could reflect novelty, free-pack incentives, and repeated spending of the same balances. If repeat buyers add little fresh cash, inventory and payout costs could absorb the fees Godpack collects. Pending New York legislation could also restrict buybacks if enacted and applied to digital card packs, weakening the feature that encourages repeat openings. The structural downside gate remains open because the memo establishes neither a need for substantial market-by-market rebuilding nor unavoidable negative contribution. (The Idea, Market & Traction, Key Risks)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Global buyer demand | 16/25 |
-| Repeatable acquisition and onboarding | 21/25 |
+| Global buyer demand | 15/25 |
+| Repeatable acquisition and onboarding | 22/25 |
 | Retention economics | 11/20 |
-| Initial traction | 17/20 |
+| Initial traction | 16/20 |
 | Cost economics | 5/10 |
 
-**Total Score: 70/100** (Invest)
+**Total Score: 69/100** (Invest)
 
 ### Decisive diligence question
 
-Do successive cohorts of first-time depositors generate positive 90-day contribution from repeat purchases after buybacks, inventory losses, fulfillment, payment processing, support, and acquisition costs? Reconciled cohort and inventory records would answer it. Consistently positive contribution would sustain **Reach out**. Repeat spending that fails to cover those costs would move the action to **Watch** pending evidence of a workable margin improvement.
+Can a cohort of cash-funded buyers acquired after the launch period generate positive contribution from repeat activity over its first 90 days? A cohort ledger that reconciles new deposits, recycled balances, withdrawals, and attributable inventory, fulfillment, payment, support, and referral costs would answer it. Positive repeat contribution would sustain Reach out. If repeat activity loses money after those costs, move to Watch for evidence that the economics can improve.

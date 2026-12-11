@@ -5,23 +5,23 @@
   "metadata": {
     "website": "https://tesser.sh/",
     "yc_page": "https://www.ycombinator.com/companies/tesser",
-    "batch": "Winter 2027",
+    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/tesser))",
     "industry": "B2B / B2B -> Infrastructure",
     "team_size": "2",
     "founder_count": "2",
     "location": "",
     "tags": "Developer Tools",
     "yc_partner": "Vivian Midha Shen",
-    "emails": "jeffrey@tesser.sh (Jeffrey Lin, CEO and company contact, [Tesser](https://tesser.sh/), [Lin’s profile](https://www.jeffreylin.dev/))"
+    "emails": "jeffrey@tesser.sh (Jeffrey Lin, [Tesser](https://tesser.sh/), [founder website](https://www.jeffreylin.dev/)), rgodha3@gatech.edu (Rohan Godha’s published résumé contact, [founder résumé](https://www.rohangodha.com/Resume.pdf))"
   },
   "tags": [
     "Developer Tools"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-04T00:03:10.662Z",
+  "memoGeneratedAt": "2026-12-11T17:35:04.110Z",
   "evalScores": {
     "agi": {
-      "score": 19,
+      "score": 17,
       "maxScore": 150,
       "tier": "Strong Pass"
     },
@@ -31,22 +31,22 @@
       "tier": "Invest"
     },
     "exit": {
-      "score": 41,
+      "score": 37,
       "maxScore": 100,
       "tier": "Pass"
     }
   },
   "consolidatedScores": {
-    "AGI": 19,
+    "AGI": 17,
     "HG": 68,
-    "EXIT": 41
+    "EXIT": 37
   },
-  "consolidatedAvg": 40.56,
-  "consolidatedRank": 5,
+  "consolidatedAvg": 38.78,
+  "consolidatedRank": 8,
   "traction": {
     "tractionRank": 20,
-    "tractionScore": 27,
-    "tractionReason": "Public v1.0 release, 245 X followers, no disclosed customers"
+    "tractionScore": 32,
+    "tractionReason": "Public signup and one user testimonial, paid adoption undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/tesser.md",

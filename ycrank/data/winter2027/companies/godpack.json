@@ -1,24 +1,24 @@
 {
   "slug": "godpack",
   "name": "Godpack",
-  "oneLiner": "Internet money.",
+  "oneLiner": "Gamified shopping",
   "metadata": {
     "website": "http://godpack.com",
     "yc_page": "https://www.ycombinator.com/companies/godpack",
-    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/godpack))",
+    "batch": "Winter 2027 ([YC](https://www.ycombinator.com/companies/godpack))",
     "industry": "Consumer / Consumer",
-    "team_size": "3",
+    "team_size": "3 ([YC](https://www.ycombinator.com/companies/godpack))",
     "founder_count": "2",
-    "location": "New York City, NY, USA",
+    "location": "San Francisco, CA, USA",
     "tags": "Consumer",
     "yc_partner": "Diana Hu",
-    "emails": "support@godpack.gg, customer support and terms inquiries ([Godpack Terms, Nov 14, 2026, via search snippet](https://godpack.com/?p=terms))"
+    "emails": "support@godpack.com, customer support and privacy requests ([Godpack About](https://godpack.com/about/), [Privacy Policy](https://godpack.com/?p=privacy))"
   },
   "tags": [
     "Consumer"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-04T00:02:41.076Z",
+  "memoGeneratedAt": "2026-12-11T17:36:13.890Z",
   "evalScores": {
     "agi": {
       "score": 23,
@@ -26,27 +26,27 @@
       "tier": "Pass"
     },
     "hypergrowth": {
-      "score": 70,
+      "score": 69,
       "maxScore": 100,
       "tier": "Invest"
     },
     "exit": {
-      "score": 32,
+      "score": 35,
       "maxScore": 100,
       "tier": "Pass"
     }
   },
   "consolidatedScores": {
     "AGI": 23,
-    "HG": 70,
-    "EXIT": 32
+    "HG": 69,
+    "EXIT": 35
   },
-  "consolidatedAvg": 39.11,
+  "consolidatedAvg": 39.78,
   "consolidatedRank": 7,
   "traction": {
     "tractionRank": 3,
-    "tractionScore": 87,
-    "tractionReason": "$2.5M+ customer pack spend, 240,000+ packs purchased"
+    "tractionScore": 88,
+    "tractionReason": "240,000+ packs purchased, $2.5M+ in customer spending"
   },
   "paths": {
     "memo": "winter2027/memos/godpack.md",

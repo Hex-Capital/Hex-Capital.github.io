@@ -5,14 +5,14 @@
   "metadata": {
     "website": "https://tryrote.com/",
     "yc_page": "https://www.ycombinator.com/companies/rote",
-    "batch": "Winter 2027",
+    "batch": "Winter 2027 ([YC directory](https://www.ycombinator.com/companies/rote))",
     "industry": "B2B / B2B -> Operations",
-    "team_size": "0",
+    "team_size": "2 (founder-count minimum)",
     "founder_count": "2",
     "location": "Ithaca, NY, USA",
     "tags": "B2B, Workflow Automation, Insurance",
     "yc_partner": "Diana Hu",
-    "emails": "adi@tryrote.com (CEO contact, [Rote homepage, via search snippet](https://www.tryrote.com/)), support@tryrote.com (billing and support, [Rote refund policy, Sep 2026, via search snippet](https://tryrote.com/refund-policy)), review@tryrote.com (claim intake, [Rote homepage, via search snippet](https://www.tryrote.com/))"
+    "emails": "adi@tryrote.com (published company and developer contact, [Google Play](https://play.google.com/store/apps/details?id=com.tryrote.android)), support@tryrote.com (support and billing, [Rote billing policy](https://tryrote.com/refund-policy), via search snippet), review@tryrote.com (claim intake, [Rote homepage](https://www.tryrote.com/), via search snippet)"
   },
   "tags": [
     "B2B",
@@ -20,7 +20,7 @@
     "Insurance"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-04T00:08:00.627Z",
+  "memoGeneratedAt": "2026-12-11T17:40:15.076Z",
   "evalScores": {
     "agi": {
       "score": 36,
@@ -28,27 +28,27 @@
       "tier": "Pass"
     },
     "hypergrowth": {
-      "score": 42,
+      "score": 43,
       "maxScore": 100,
       "tier": "Pass"
     },
     "exit": {
-      "score": 40,
+      "score": 37,
       "maxScore": 100,
       "tier": "Pass"
     }
   },
   "consolidatedScores": {
     "AGI": 36,
-    "HG": 42,
-    "EXIT": 40
+    "HG": 43,
+    "EXIT": 37
   },
-  "consolidatedAvg": 35.33,
-  "consolidatedRank": 12,
+  "consolidatedAvg": 34.67,
+  "consolidatedRank": 13,
   "traction": {
-    "tractionRank": 15,
-    "tractionScore": 45,
-    "tractionReason": "Private beta with auto body shops, subscription revenue undisclosed"
+    "tractionRank": 16,
+    "tractionScore": 46,
+    "tractionReason": "Private-beta auto body shops using claims workflow, paid adoption undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/rote.md",

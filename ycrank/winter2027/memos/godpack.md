@@ -1,74 +1,77 @@
 ﻿# Godpack
 
-> Internet money.
+> Gamified shopping
 
 | Field | Value |
 |-------|-------|
 | Website | http://godpack.com |
 | YC Page | https://www.ycombinator.com/companies/godpack |
-| Batch | Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/godpack)) |
+| Batch | Winter 2027 ([YC](https://www.ycombinator.com/companies/godpack)) |
 | Industry | Consumer / Consumer |
-| Team Size | 3 |
+| Team Size | 3 ([YC](https://www.ycombinator.com/companies/godpack)) |
 | Founder Count | 2 |
-| Location | New York City, NY, USA |
+| Location | San Francisco, CA, USA |
 | Tags | Consumer |
-| YC Partner | Diana Hu ([Y Combinator](https://www.ycombinator.com/companies/godpack)) |
-| Emails | support@godpack.gg, customer support and terms inquiries ([Godpack Terms, Nov 14, 2026, via search snippet](https://godpack.com/?p=terms)) |
+| YC Partner | Diana Hu ([YC](https://www.ycombinator.com/companies/godpack)) |
+| Emails | support@godpack.com, customer support and privacy requests ([Godpack About](https://godpack.com/about/), [Privacy Policy](https://godpack.com/?p=privacy)) |
 
 ## The Idea
 
-- **Problem:** [Inferred]: Trading-card collectors using physical boosters must arrange their own resale if they want cash for a pull, a step Godpack handles through in-app buybacks ([Godpack Terms, Nov 2026, via search snippet](https://godpack.com/?p=terms)).
-- **Approach:** Each digital pack reveals one randomly selected physical card from a published pool with disclosed value-band odds, and collectors can vault, sell back, or request shipment of eligible cards ([Godpack Terms, Nov 2026, via search snippet](https://godpack.com/?p=terms)).
-- **Differentiation:** Godpack offers a standard 95% buyback on its stated card value versus 90% offers from Courtyard and Arena Club, while Collector Crypt lets users trade tokenized claims on vaulted cards ([Godpack Terms, Nov 2026, via search snippet](https://godpack.com/?p=terms), [Courtyard](https://courtyard.io/blog/post/courtyard-io-raises-30-million-series-a-to-reimagine-collecting-71e8c1e9ef05), [Arena Club](https://arenaclub.com/slab-packs/9cd737fa-34c6-494e-8f73-c13431236cf8), [Collector Crypt Docs](https://docs.collectorcrypt.com/product-info)).
-- **Business Model:** Godpack charges per pack, with $1 Rookie and $100 Master examples, a 5% standard sell-back fee that falls to 1.5% at the top VIP tier before referral discounts, a withdrawal fee, and shipping at $5 per card to the U.S. or $10 to Canada ([PackScout, Dec 2026](https://www.packscout.com/packs?availability=all&price=all&vendor=godpack), [Godpack Terms, Nov 2026, via search snippet](https://godpack.com/?p=terms)).
+- **Problem:** Collectors who want the surprise of opening a pack and the option to resell the pull face a trade-off between buying sealed boosters with estimated pull rates and buying a specific card on a secondary marketplace ([Godpack Fairness](https://godpack.com/fairness/), [Crypto.com Research, 2026](https://crypto.com/ca/research/rips-gachapon-economics-oct-2026)).
+- **Approach:** Abelian, Inc. operates browser-based packs that draw one physical item from a published pool, disclose odds before purchase, and let buyers ship or sell back pulls across Pokémon, One Piece, Riftbound, and watches ([Godpack About](https://godpack.com/about/), [One Piece](https://godpack.com/packs/one-piece/), [Riftbound](https://godpack.com/packs/riftbound/), [Watches](https://godpack.com/packs/watches/)).
+- **Differentiation:** Godpack’s standard buyback pays 95% of its card valuation, compared with 90% described by Courtyard’s CEO and Beezie’s lead investor, and Godpack offers ungraded cards in its entry packs while GameStop Power Packs contain PSA-graded cards ([Godpack About](https://godpack.com/about/), [Courtyard CEO interview](https://getlatka.com/companies/courtyard.io/interviews/courtyardio-nicolas-le-jeune-2026), [Psalion](https://www.globenewswire.com/news-release/2026/07/27/3333940/0/en/Psalion-Backs-Beezie-in-4-Million-Round-to-Reinvent-How-People-Buy-and-Collect.html), [GameStop](https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Launches-Power-Packs-for-Digital-Trading-Cards/default.aspx)).
+- **Business Model:** Pokémon packs cost $1, $10, $25, $50 or $100, watch packs cost $25–$200, and Godpack lists a 5% standard sell-back fee, a 3% cash withdrawal fee, and card shipping at $5 to the US or $10 to Canada ([Godpack About](https://godpack.com/about/), [Watches](https://godpack.com/packs/watches/), Dec 2026).
 - **TAM/SAM:** No public TAM/SAM data found for this specific segment.
-- **GTM / Distribution:** Yu said acquisition was organic as of November 11, when Godpack introduced creator-curated packs, and PackScout added Godpack as a verified vendor two days later ([William Yu on X, Nov 11, 2026](https://www.nitter.gq/xwyul/status/2120574605404365308), [Godpack on X, Nov 11, 2026](https://teapawt.net/godpack), [PackScout on X, Nov 13, 2026](https://www.nitter.gq/PackScoutHQ/status/2121342324697669872)).
+- **GTM / Distribution:** Godpack offers free packs to both sides of a referral, supports streamer codes and creator-curated packs, and supplies pack data directly to PackScout ([Godpack Rewards](https://godpack.com/rewards/), [William Yu on X, archived Nov 2026](https://www.teapawt.net/samyaksimulates), [PackScout](https://www.packscout.com/packs?vendor=godpack)).
 
 ## Defensibility
 
-- **Moat today:** No defensibility signals found in public sources.
-- **Future moat:** [Inferred]: Creator-curated packs could bring repeat buyers to Godpack, but the launch announcement identifies only the first creator and gives no repeat-purchase data ([Godpack on X, Nov 2026](https://teapawt.net/godpack)).
+- **Moat today:** Abelian filed a US trademark application for GODPACK covering online retail of trading cards and clothing on November 18, 2026 ([TrademarkElite filing record](https://www.trademarkelite.com/trademark/trademark-detail/50225371/GODPACK)).
+- **Future moat:** [Inferred]: Creator-curated packs could bring repeat buyers back for specific creators’ selections, with no public creator-level retention data to establish the effect ([William Yu on X, archived Nov 2026](https://www.teapawt.net/samyaksimulates)).
 - **Market structure:** No structural barrier identified at this stage.
-- **Commoditization risk:** Retailers with grading and vaulting partners can replicate the pack reveal and fulfillment workflow, as GameStop demonstrated with PSA-backed Power Packs ([GameStop, Apr 2026](https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Launches-Power-Packs-for-Digital-Trading-Cards/default.aspx)).
+- **Commoditization risk:** GameStop already combines randomized digital packs, physical vaulting, instant buyback, and home delivery through its PSA relationship ([GameStop, Apr 2026](https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Launches-Power-Packs-for-Digital-Trading-Cards/default.aspx)).
 
 ## Market & Traction
 
 - **Traction signals:**
-  - More than $1M in net cash deposits, more than $2.5M in customer pack spend, more than 240,000 packs purchased, and more than 10,000 users who opened a pack, all founder-reported as of November 11 ([William Yu on X, Nov 11, 2026](https://www.nitter.gq/xwyul/status/2120574605404365308)).
-  - More than 1,000 sign-ups by October 16 and more than 3,000 registered users and 15,000 pack openings by October 19 ([Godpack on X, Oct 16](https://nitter.cf/godpack/status/2110981461851660429) and [Oct 19, 2026](https://nitter.cf/godpack/status/2112228682227929535)).
-  - Close to 800 new users per day and 3–4% first-deposit conversion, founder-reported on October 19 ([William Yu on X, Oct 19, 2026](https://nitter.cf/xwyul/status/2112229589166481850), [conversion follow-up](https://nitter.cf/xwyul/status/2112229653822021877)).
-  - 2,102 paid openings of the $100 Master pack over the preceding 10 days, based on vendor data published by PackScout ([PackScout, Dec 3, 2026](https://www.packscout.com/)).
-  - Customer testimonial: Griff O’Neill reported pulling a card he had wanted since childhood after spending $10 and playing for about 20 minutes ([Griff O’Neill on X, Nov 10, 2026](https://www.nitter.gq/AWSGOAT/status/2120058722391364044)).
-  - October 8 launch date reported by PackRipper, with October 13 identified as the go-live date by Yu ([PackRipper, Nov 2026](https://www.packripper.net/sites/godpack-gg/), [William Yu on X, Nov 11, 2026](https://www.nitter.gq/xwyul/status/2120574605404365308)).
-  - 717 followers on @godpack ([teapawt X mirror, Dec 3, 2026](https://teapawt.net/godpack)).
-  - Zero active postings on YC Jobs ([Y Combinator Jobs, Dec 3, 2026](https://www.ycombinator.com/companies/godpack/jobs)).
+  - Over 10,000 users opened packs ([William Yu on X, archived Nov 11, 2026](https://www.nitter.gq/xwyul/status/2120574605404365308)).
+  - Over 240,000 packs purchased ([William Yu on X, archived Nov 11, 2026](https://www.nitter.gq/xwyul/status/2120574605404365308)).
+  - Over $2.5M in customer pack spending since launch ([William Yu on X, archived Nov 11, 2026](https://www.nitter.gq/xwyul/status/2120574605404365308)).
+  - Over $1M in net cash deposits within 29 days of the October 13 go-live date cited by Yu ([William Yu on X, archived Nov 11, 2026](https://www.nitter.gq/xwyul/status/2120574605404365308)).
+  - October 8, 2026 launch date listed by Godpack ([Godpack About, Dec 2026](https://godpack.com/about/)).
+  - 303 paid Ultra pulls and 250 paid Arena pulls in PackScout’s 10-day snapshot from Godpack’s feed ([PackScout, Dec 8, 2026](https://www.packscout.com/packs?vendor=godpack)).
+  - Customer testimonial: Griff O’Neill reported spending $10 and pulling a card he had wanted since childhood ([Griff O’Neill on X, archived Nov 10, 2026](https://www.teapawt.net/samyaksimulates)).
+  - 723 X followers ([Teapawt snapshot of @godpack, Dec 2026](https://teapawt.net/godpack)).
+  - About 393 Discord members and 3,207 Instagram followers ([FinnaFund, Nov 29, 2026, via search snippet](https://finnafund.com/companies/godpack)).
+  - Product review published by RipPokemonPacks ([RipPokemonPacks, Dec 2026](https://www.rippokemonpacks.com/reviews/godpack/)).
+  - Zero active YC job postings ([YC Jobs, Dec 2026](https://www.ycombinator.com/companies/godpack/jobs)).
 - **Competitors:**
-  - **Courtyard** ($37M raised, including a $30M Series A led by Forerunner in July 2025, about $60M in March 2026 revenue per CEO): packs span cards, comics, and watches ([Courtyard](https://www.courtyard.io/blog/category/inside-courtyard?d565656f_page=3), [CEO interview](https://master.prd.getlatka.com/companies/courtyard.io/interviews/courtyardio-nicolas-le-jeune-2026), [Y Combinator](https://www.ycombinator.com/companies/courtyard-io)).
-  - **Arena Club** ($25.5M raised, including a $6.5M Series A extension in February 2025, lead undisclosed, revenue unknown): grades and vaults cards submitted by collectors and operates a resale marketplace ([CB Insights, via search snippet](https://www.cbinsights.com/company/arena-club/financials), [Arena Club](https://arenaclub.com/how-it-works)).
-  - **Collector Crypt** (about $1.1M raised before its token launch, including just over $300K from existing users in its seed round, $16M June 2026 net revenue): lets users trade tokenized cards and redeem them for physical delivery ([Collector Crypt founder retrospective, via search snippet](https://x.noodl3.net/i/article/2093751763283181787), [Collector Crypt Docs](https://docs.collectorcrypt.com/product-info), [Q2 Tokenholder Report](https://blockworks.com/api/investor-report/collector-crypt-token-holder-report-q2-2026/pdf#page=3)).
-- **Why now:** [Inferred]: GameStop’s April 2026 public launch brought randomized digital packs into an existing retail and PSA vaulting channel, expanding consumer exposure to the format ([GameStop, Apr 2026](https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Launches-Power-Packs-for-Digital-Trading-Cards/default.aspx)).
+  - **Courtyard** ($37M raised, about $60M revenue for March 2026): Offers a secondary marketplace for vaulted cards alongside pack opening and buyback, with a $30M Series A led by Forerunner Ventures in July 2025 ([Courtyard](https://www.courtyard.io/blog/post/courtyard-io-raises-30-million-series-a-to-reimagine-collecting-71e8c1e9ef05), [CEO interview](https://getlatka.com/companies/courtyard.io/interviews/courtyardio-nicolas-le-jeune-2026)).
+  - **Beezie** (total raised undisclosed, over $85M in 2026 year-to-date revenue as of July 27): Uses a digital claw machine and on-chain ownership records for physical collectibles, with a $4M round led by Psalion VC Fund III in July 2026 ([Psalion announcement](https://www.globenewswire.com/news-release/2026/07/27/3333940/0/en/Psalion-Backs-Beezie-in-4-Million-Round-to-Reinvent-How-People-Buy-and-Collect.html), [Crunchbase](https://www.crunchbase.com/organization/beezie)).
+  - **Collector Crypt** (about $4.4M raised including token proceeds, $32.2M Q2 2026 net revenue): Issues NFTs tied to vaulted cards and raised $3.3M through its August 2025 Metaplex token launch pool ([Alea Research](https://alearesearch.io/reports/theses/collector-crypt), [Blockworks Q2 report](https://blockworks.com/api/investor-report/collector-crypt-token-holder-report-q2-2026/pdf#page=3)).
+- **Why now:** [Inferred]: GameStop’s April 2026 public rollout put PSA-vaulted digital packs with instant buyback in front of an established retail audience ([GameStop, Apr 2026](https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Launches-Power-Packs-for-Digital-Trading-Cards/default.aspx)).
 
 ## Founders & Team
 
-- **William Yu (CEO):** Business email — No public data found.
-  - **Background:** Previously at prediction-market operator Kalshi and exchange startup QFEX, and identified as a high-school dropout in an archived founder bio ([Y Combinator](https://www.ycombinator.com/founders/william-yu), [MentionFox, Oct 2026](https://mentionfox.com/funding/yc-godpack)).
-  - **Twitter/X:** @xwyul, 1.4K followers ([teapawt X mirror, Dec 3, 2026](https://nitter.gq/xwyul)).
-  - **LinkedIn:** YC links a profile, but its headline was unavailable ([Y Combinator](https://www.ycombinator.com/founders/william-yu)).
-  - **GitHub:** No public repos found.
-- **Samyak Jain (CTO):** Business email — No public data found.
-  - **Background:** Studied physics and mathematics at UIUC, researched particle physics at DESY, and has a prior Cornell affiliation listed by YC ([FounderTrace, Nov 2026](https://foundertrace.com/founders/samyak-jain/), [Y Combinator](https://www.ycombinator.com/founders/samyak-jain)).
-  - **Twitter/X:** @samyaksimulates, 162 followers ([teapawt X mirror, Dec 2026](https://www.nitter.gq/samyaksimulates)).
-  - **LinkedIn:** YC links a profile, but its headline was unavailable ([Y Combinator](https://www.ycombinator.com/founders/samyak-jain)).
-  - **GitHub:** No public repos found.
+- **William Yu (Founder/CEO):** Listed on YC’s Active Founders roster ([YC](https://www.ycombinator.com/companies/godpack)). Direct business email: No public data found.
+  - Background: YC lists Kalshi and QFEX as prior affiliations, and an earlier YC bio archived by MentionFox says Yu left high school before graduating ([YC founder profile](https://www.ycombinator.com/founders/william-yu), [MentionFox](https://mentionfox.com/funding/yc-godpack)).
+  - Twitter/X: @xwyul, about 1,500 followers ([Teapawt snapshot, Dec 2026](https://www.teapawt.net/xwyul)).
+  - LinkedIn: Indexed affiliation “Kalshi,” current headline not retrievable ([LinkedIn via search snippet](https://www.linkedin.com/in/wlyu)).
+  - GitHub: No public repos found.
+- **Samyak Jain (Founder/CTO):** Listed on YC’s Active Founders roster ([YC](https://www.ycombinator.com/companies/godpack)). Direct business email: No public data found.
+  - Background: Studied physics and mathematics at the University of Illinois Urbana-Champaign, conducted particle-physics research at DESY, and lists Cornell as a prior affiliation ([YC founder profile](https://www.ycombinator.com/founders/samyak-jain), [FounderTrace](https://foundertrace.com/founders/samyak-jain/), [CERN project proposal](https://beamlineforschools.cern/wp-content/uploads/2025/12/202__SPEEDers____Team-SPEEDers-Beamline-Proposal-1-1.pdf#page=1)).
+  - Twitter/X: @samyaksimulates, 176 followers ([Teapawt snapshot, Dec 2026](https://www.teapawt.net/samyaksimulates)).
+  - LinkedIn: Indexed affiliation “University of Colorado Boulder” and about 2,000 followers, current headline not retrievable ([LinkedIn via search snippet](https://www.linkedin.com/in/skjn)).
+  - GitHub: No public repos found.
 - **Co-founder relationship:** No public data on co-founder history.
-- **Founder-market fit:** [Inferred]: Yu’s exchange experience relates to Godpack’s pricing and liquidity mechanics, Jain brings quantitative research experience, and YC lists both as active founders and Diana Hu as primary partner ([Yu’s YC profile](https://www.ycombinator.com/founders/william-yu), [FounderTrace](https://foundertrace.com/founders/samyak-jain/), [Godpack’s YC listing](https://www.ycombinator.com/companies/godpack)).
+- **Founder-market fit:** [Inferred]: Yu’s affiliations with trading platforms and Jain’s quantitative research are relevant to pricing and random draws, and Godpack identifies YC as a backer without disclosing an investment amount ([Yu’s YC profile](https://www.ycombinator.com/founders/william-yu), [Jain’s YC profile](https://www.ycombinator.com/founders/samyak-jain), [Godpack About](https://godpack.com/about/)).
 
 ## Key Risks
 
-- **Card valuation:** Godpack uses catalog and third-party pricing data that can match cards to the wrong printing, and its terms allow corrections or balance credits before shipment ([Godpack Terms, Nov 2026, via search snippet](https://godpack.com/?p=terms)).
-- **Cash-out restrictions:** Withdrawals require identity verification and may be limited by location, review, or prior pack spending, with applicable requirements and fees displayed in the service ([Godpack Terms, Nov 2026, via search snippet](https://godpack.com/?p=terms)).
-- **Incumbent substitution:** GameStop offers the same core reveal-and-vault workflow through PSA and sells physical Power Packs through its stores ([GameStop, Apr 2026](https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Launches-Power-Packs-for-Digital-Trading-Cards/default.aspx), [GameStop retail listing](https://www.gamestop.com/toys-games/trading-cards/products/gamestop-power-pack-2026-series-1-styles-may-vary/20034471.html)).
-- **Name ambiguity:** [Inferred]: Discovery and social tracking can mix Godpack with the Pokémon booster term “god pack” or the separate GodPack card database ([Godpack pack guide, via search snippet](https://godpack.gg/packs/), [GodPack HQ, via search snippet](https://godpackhq.com/)).
+- **Buyback regulation:** New York’s pending A9044B could restrict Godpack’s sell-back feature if enacted and applied to digital card packs, while Godpack currently age-gates the service and discloses odds before purchase ([NY Assembly bill](https://www.nysenate.gov/legislation/bills/2025/A9044/amendment/B), [Godpack About](https://godpack.com/about/)).
+- **Valuation and draw verification:** Godpack’s expected return depends on its own item valuations, and its paid-draw checker still relies on Godpack’s records of which items were in stock ([Godpack Fairness](https://godpack.com/fairness/), [Godpack About](https://godpack.com/about/)).
+- **Automatic resale:** An unshipped card is automatically sold after seven days at its then-current value when available, less the sell-back fee, and the vault displays the deadline ([Godpack About](https://godpack.com/about/)).
+- **Name and location ambiguity:** “God pack” also describes a rare Pokémon booster, and Godpack’s LinkedIn lists New York while the directly opened YC company page lists San Francisco ([Godpack About](https://godpack.com/about/), [Godpack LinkedIn](https://www.linkedin.com/company/godpack/), [YC](https://www.ycombinator.com/companies/godpack)).
 
 ## Key Facts
 
@@ -76,12 +79,12 @@
 |-----------|------|
 | TAM | No public data found |
 | SAM | No public data found |
-| Traction | Over $1M net cash deposits, $2.5M pack spend, 240,000 packs purchased, and 10,000 pack openers, each a founder-reported threshold ([William Yu on X, Nov 11, 2026](https://www.nitter.gq/xwyul/status/2120574605404365308)); 2,102 paid Master openings over 10 days ([PackScout, Dec 3, 2026](https://www.packscout.com/)) |
-| Revenue Signal | $1 Rookie and $100 Master packs ([PackScout, Dec 2026](https://www.packscout.com/packs?availability=all&price=all&vendor=godpack)); 5% standard sell-back fee and $5 U.S. or $10 Canadian shipping per card ([Godpack Terms, Nov 2026, via search snippet](https://godpack.com/?p=terms)) |
-| Founders | William Yu (CEO), Kalshi and QFEX ([Y Combinator](https://www.ycombinator.com/founders/william-yu)); Samyak Jain (CTO), UIUC physics and mathematics and DESY particle physics ([FounderTrace](https://foundertrace.com/founders/samyak-jain/)) |
-| Competitors | Courtyard ($37M raised, about $60M March 2026 revenue, multi-category packs) ([CEO interview](https://master.prd.getlatka.com/companies/courtyard.io/interviews/courtyardio-nicolas-le-jeune-2026), [Y Combinator](https://www.ycombinator.com/companies/courtyard-io)); Arena Club ($25.5M raised, revenue unknown, collector grading and vaulting) ([CB Insights, via search snippet](https://www.cbinsights.com/company/arena-club/financials), [Arena Club](https://arenaclub.com/how-it-works)); Collector Crypt (about $1.1M pre-token funding, $16M June 2026 net revenue, tokenized cards) ([Founder retrospective, via search snippet](https://x.noodl3.net/i/article/2093751763283181787), [Q2 Tokenholder Report](https://blockworks.com/api/investor-report/collector-crypt-token-holder-report-q2-2026/pdf#page=3)) |
-| Moat Signals | No public data found |
-| Risk Factors | Catalog mispricing and cash-out restrictions ([Godpack Terms, via search snippet](https://godpack.com/?p=terms)), retail substitution ([GameStop](https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Launches-Power-Packs-for-Digital-Trading-Cards/default.aspx)) |
-| Founder Reach | William Yu: 1.4K X followers ([teapawt](https://nitter.gq/xwyul)); Samyak Jain: 162 X followers ([teapawt](https://www.nitter.gq/samyaksimulates)) |
-| Distribution Signals | Creator packs ([Godpack on X, Nov 2026](https://teapawt.net/godpack)); PackScout verified vendor ([PackScout on X, Nov 2026](https://www.nitter.gq/PackScoutHQ/status/2121342324697669872)); 717 X followers ([teapawt, Dec 3, 2026](https://teapawt.net/godpack)) |
-| Emails | support@godpack.gg, customer support and terms inquiries ([Godpack Terms, Nov 14, 2026, via search snippet](https://godpack.com/?p=terms)) |
+| Traction | Over 10,000 pack openers, 240,000 packs purchased, $2.5M in customer pack spending, and $1M in net cash deposits, all reported as thresholds exceeded ([William Yu on X, archived Nov 11, 2026](https://www.nitter.gq/xwyul/status/2120574605404365308)) |
+| Revenue Signal | Pokémon packs $1–$100, watch packs $25–$200, 5% standard sell-back fee, and 3% cash withdrawal fee ([Godpack About](https://godpack.com/about/), [Watches](https://godpack.com/packs/watches/), Dec 2026) |
+| Founders | William Yu (CEO), previously Kalshi and QFEX ([YC](https://www.ycombinator.com/founders/william-yu)); Samyak Jain (CTO), UIUC physics and mathematics, DESY research ([YC](https://www.ycombinator.com/founders/samyak-jain), [FounderTrace](https://foundertrace.com/founders/samyak-jain/)) |
+| Competitors | Courtyard ($37M raised, about $60M March 2026 revenue, vaulted-card marketplace) ([CEO interview](https://getlatka.com/companies/courtyard.io/interviews/courtyardio-nicolas-le-jeune-2026))<br>Beezie ($4M latest round, total undisclosed, over $85M 2026 YTD revenue at announcement, digital claw machine) ([Psalion, Jul 2026](https://www.globenewswire.com/news-release/2026/07/27/3333940/0/en/Psalion-Backs-Beezie-in-4-Million-Round-to-Reinvent-How-People-Buy-and-Collect.html))<br>Collector Crypt (about $4.4M raised including token proceeds, $32.2M Q2 2026 net revenue, NFT-backed cards) ([Alea](https://alearesearch.io/reports/theses/collector-crypt), [Blockworks](https://blockworks.com/api/investor-report/collector-crypt-token-holder-report-q2-2026/pdf#page=3)) |
+| Moat Signals | Pending GODPACK trademark application for online retail of trading cards and clothing ([TrademarkElite, Nov 2026](https://www.trademarkelite.com/trademark/trademark-detail/50225371/GODPACK)) |
+| Risk Factors | Proposed New York buyback restrictions ([NY Assembly](https://www.nysenate.gov/legislation/bills/2025/A9044/amendment/B)), operator-set valuations and automatic resale ([Godpack About](https://godpack.com/about/)) |
+| Founder Reach | William Yu, about 1,500 X followers ([Teapawt, Dec 2026](https://www.teapawt.net/xwyul)); Samyak Jain, 176 X followers and about 2,000 LinkedIn followers ([Teapawt, Dec 2026](https://www.teapawt.net/samyaksimulates), [LinkedIn via search snippet](https://www.linkedin.com/in/skjn)) |
+| Distribution Signals | PackScout verified vendor ([PackScout, Dec 2026](https://www.packscout.com/packs?vendor=godpack)), 723 X followers ([Teapawt, Dec 2026](https://teapawt.net/godpack)), about 393 Discord members and 3,207 Instagram followers ([FinnaFund, Nov 29, 2026, via search snippet](https://finnafund.com/companies/godpack)) |
+| Emails | support@godpack.com, customer support and privacy requests ([Godpack About](https://godpack.com/about/), [Privacy Policy](https://godpack.com/?p=privacy)) |

@@ -5,49 +5,49 @@
   "metadata": {
     "website": "https://hiroindustries.com",
     "yc_page": "https://www.ycombinator.com/companies/hiro-industries",
-    "batch": "Winter 2027",
+    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/hiro-industries))",
     "industry": "Industrials / Industrials -> Manufacturing and Robotics",
-    "team_size": "2",
+    "team_size": "2 ([Y Combinator](https://www.ycombinator.com/companies/hiro-industries))",
     "founder_count": "2",
     "location": "San Francisco, CA, USA",
     "tags": "Hardware, AI",
     "yc_partner": "Gustaf Alstromer",
-    "emails": "contact@hiroindustries.com (general and press, [HIRO Contact](https://hiroindustries.com/contact/) and [About](https://hiroindustries.com/about/)), privacy@hiroindustries.com (privacy and unsubscribe requests, [HIRO Privacy Policy](https://hiroindustries.com/privacy/))"
+    "emails": "contact@hiroindustries.com (general inquiries and press), privacy@hiroindustries.com (privacy and data requests) ([HIRO Contact](https://hiroindustries.com/contact/), [About](https://hiroindustries.com/about/), [Privacy Policy](https://hiroindustries.com/privacy/))"
   },
   "tags": [
     "Hardware",
     "AI"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-03T23:55:34.552Z",
+  "memoGeneratedAt": "2026-12-11T17:31:03.640Z",
   "evalScores": {
     "agi": {
-      "score": 39,
+      "score": 29,
       "maxScore": 150,
       "tier": "Pass"
     },
     "hypergrowth": {
-      "score": 40,
+      "score": 39,
       "maxScore": 100,
       "tier": "Pass"
     },
     "exit": {
-      "score": 36,
+      "score": 37,
       "maxScore": 100,
       "tier": "Pass"
     }
   },
   "consolidatedScores": {
-    "AGI": 39,
-    "HG": 40,
-    "EXIT": 36
+    "AGI": 29,
+    "HG": 39,
+    "EXIT": 37
   },
-  "consolidatedAvg": 34,
-  "consolidatedRank": 17,
+  "consolidatedAvg": 31.78,
+  "consolidatedRank": 18,
   "traction": {
-    "tractionRank": 17,
-    "tractionScore": 42,
-    "tractionReason": "Base Station preview with early partners, Origin reservations open"
+    "tractionRank": 19,
+    "tractionScore": 40,
+    "tractionReason": "Early-partner preview and $950 refundable reservations, order count undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/hiro-industries.md",

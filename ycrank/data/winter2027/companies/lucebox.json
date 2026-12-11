@@ -5,49 +5,49 @@
   "metadata": {
     "website": "https://www.lucebox.com/",
     "yc_page": "https://www.ycombinator.com/companies/lucebox",
-    "batch": "Winter 2027",
+    "batch": "Winter 2027 ([YC directory](https://www.ycombinator.com/companies/lucebox))",
     "industry": "Consumer / Consumer -> Consumer Electronics",
-    "team_size": "2",
+    "team_size": "2 ([YC directory](https://www.ycombinator.com/companies/lucebox))",
     "founder_count": "2",
     "location": "Milan, Lombardy, Italy",
     "tags": "Hardware, Open Source",
     "yc_partner": "Jon Xu",
-    "emails": "davide@cifarelli.tech (Davide Cifarelli, [founder website](https://davide221.github.io/)), support@lucebox.com (orders, support and privacy, [Lucebox](https://www.lucebox.com/privacy))"
+    "emails": "davide@cifarelli.tech, Davide Cifarelli’s published contact ([founder site](https://davide221.github.io/)); support@lucebox.com, support and order inquiries ([Lucebox shop](https://shop.lucebox.com/))"
   },
   "tags": [
     "Hardware",
     "Open Source"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-04T00:07:13.086Z",
+  "memoGeneratedAt": "2026-12-11T17:38:35.365Z",
   "evalScores": {
     "agi": {
-      "score": 42,
+      "score": 25,
       "maxScore": 150,
       "tier": "Pass"
     },
     "hypergrowth": {
-      "score": 52,
+      "score": 53,
       "maxScore": 100,
       "tier": "Neutral"
     },
     "exit": {
-      "score": 37,
+      "score": 38,
       "maxScore": 100,
       "tier": "Pass"
     }
   },
   "consolidatedScores": {
-    "AGI": 42,
-    "HG": 52,
-    "EXIT": 37
+    "AGI": 25,
+    "HG": 53,
+    "EXIT": 38
   },
-  "consolidatedAvg": 39,
-  "consolidatedRank": 8,
+  "consolidatedAvg": 35.89,
+  "consolidatedRank": 11,
   "traction": {
-    "tractionRank": 12,
-    "tractionScore": 53,
-    "tractionReason": "200,000+ model downloads, 3,000 engine stars, Zero 495 orders open"
+    "tractionRank": 7,
+    "tractionScore": 68,
+    "tractionReason": "Prior workstation batch sold out, current batch 73% sold, named buyers"
   },
   "paths": {
     "memo": "winter2027/memos/lucebox.md",

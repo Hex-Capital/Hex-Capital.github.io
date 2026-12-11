@@ -1,32 +1,32 @@
 ﻿# Opsis -- Hypergrowth Evaluation
 
-**Action:** Watch  
-**Evidence confidence:** Low
+**Action:** Watch
+**Evidence confidence:** Medium
 
 ### Company case
 
-Assuming strong fit with freelancers and other users who can install their own desktop tools, Opsis has a credible route to global demand. Retrieving invoice, order, or renewal details while drafting is a recurring job that can travel across markets on the same Mac and Windows product. Documented search guides and card-free installers give users a path from discovery to installation. Founder-led onboarding has also occurred, and the memo leaves independent activation and checkout unverified. (The Idea; Key Facts)
+Assuming strong product-market fit with founders and freelancers, Opsis has a credible path to serving the same recurring writing job across markets. The same Mac and Windows apps retrieve details from permitted work tools and suggest text at the cursor. Portability is strongest for buyers who can grant desktop permissions and allow external processing of work content. Workplace policies narrow the addressable segment. (The Idea, Key Risks)
 
-Opsis describes using permitted work history to surface source-linked completions. If that history makes suggestions more useful over time, it gives users a reason to keep using Opsis. References to paid plans leave billing frequency and expansion pricing unclear. The two-person team announced current-product availability on November 18, 2026. Realized revenue and paying-customer growth for the autocomplete product remain unknown. (The Idea; Defensibility; Market & Traction; Key Facts)
+Reddit recruitment, direct installers, and card-free entry support bottom-up discovery and setup. Independent paid conversion remains unverified. The two-person team publicly launched the current product on both platforms in November 2026, and a founder reported one annual-plan sale after a demo by December. That is early commercial evidence from a small base, with too little information to establish a growth slope. (The Idea, Market & Traction, Founders & Team)
 
-Under a self-serve paid scenario, incremental contribution would be the paid account’s revenue less attributable cloud processing, support, and the cost of serving free users acquired along the way. A founder reports on-device context extraction, which could reduce cloud work. The reported benchmark measures extraction latency and leaves the cost of delivering a completion unresolved. (The Idea; Defensibility; Key Risks)
+Recurring writing and searchable work history give users a reason to return. The listed $15 monthly plan and reported annual sale support recurring billing, while the memo leaves same-account expansion unsubstantiated. For a monthly Pro account, contribution starts at $15 and deducts attributable cloud inference, history storage, onboarding, support, and acquisition costs, including any cost of serving free users who never convert. The founder-reported $2,500 saving per million screens from on-device extraction is relative to the company’s baseline. It identifies a cost lever, while representative usage and total cost per account remain unknown. (The Idea, Defensibility, Key Facts, Key Risks)
 
 ### Countercase
 
-The users with the most valuable workflows may handle employer-controlled data. Cloud processing of window text can exclude employers that require local processing, and OS accessibility permissions can add friction at setup. A founder also reported a blocked onboarding attempt on university Wi-Fi. If conversion depends on winning employer approvals and helping each user through setup, direct downloads may produce little scalable paid adoption. The structural downside gate stays open because users who control their own devices and work data can plausibly onboard without those approvals. (The Idea; Key Risks)
+Buyers may value contextual autocomplete but find it too difficult to authorize or too risky to trust with live replies. Workplace restrictions on external processing, blocked text insertion in some apps, and the risk of suggesting an incorrect date or link could push adoption toward founder-assisted setup. The only disclosed sale followed a demo. The structural downside gate stays open because the memo does not establish that ordinary buyers who can grant the required permissions need ongoing human help or that serving them is economically infeasible. (Key Risks, Market & Traction)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Global buyer demand | 20/25 |
+| Global buyer demand | 18/25 |
 | Repeatable acquisition and onboarding | 16/25 |
-| Retention economics | 10/20 |
-| Initial traction | 7/20 |
-| Cost economics | 4/10 |
+| Retention economics | 12/20 |
+| Initial traction | 9/20 |
+| Cost economics | 5/10 |
 
-**Total Score: 57/100** (Neutral)
+**Total Score: 60/100** (Neutral)
 
 ### Decisive diligence question
 
-Can freelancers arriving through Opsis’s search guides reach a useful completion, pay, and renew without founder help? A dated cohort showing meaningful conversion and first renewals, with positive incremental contribution after cloud and support costs and attributable free-tier usage, would move the action to Reach out.
+Can typical founders and freelancers arriving through Reddit or a launch listing install Opsis, connect a work tool, accept a useful context-grounded suggestion, and pay without founder help? A cohort showing that complete flow across multiple ordinary buyers would support moving to Reach out. If buyers can start independently but still need a demo or founder intervention to reach first value or pay, keep Watch.

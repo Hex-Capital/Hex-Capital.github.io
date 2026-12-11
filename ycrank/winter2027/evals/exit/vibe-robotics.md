@@ -5,36 +5,32 @@
 
 ### Company case
 
-The strongest route is a strategic sale to a hospitality robotics vendor such as Pudu or Yunji. Pudu already offers elevator-integrated delivery, and Yunji combines delivery robots with hotel task management. Either could have a reason to buy Vibe if its linen-handling capability lets the buyer sell more work into properties it already serves. Vibe’s demo shows individual hand-towel folds in 23.8 to 41.1 seconds. The company reports a pilot at one Hilton property. Together they support testing the acquisition rationale, with shift-level labor savings, intervention rates, and repeatability across properties still unverified. (The Idea, Defensibility, Market & Traction, Key Risks)
+Vibe Robotics’ strongest exit path is a strategic sale to a hotel-robotics vendor. Pudu’s existing hotel delivery deployments suggest a potential reason to buy Vibe’s technology: adding linen handling to the same customer offering could increase revenue per property and shorten development time. That buyer rationale is an inference. Vibe reports individual towel-folding runs of 23.8 and 41.1 seconds, and the memo records a pilot at one Hilton-branded property. Vibe’s broader workflow and monthly billing are plans. Paid adoption, full-shift labor savings, and buyer interest remain unverified. (The Idea, Defensibility, Market & Traction)
 
-A paid deployment across multiple properties is a plausible next milestone given the reported pilot. Reaching it would require funding for additional robots, installation, and field support, including remote interventions. The memo gives no cost or runway figures to assess whether Vibe can fund that step. A strategic sale is conceivable, with control and transferability of the relevant IP, software, and deployment data unverified. Yunji’s IPO provides a sector precedent, while the memo provides no Vibe-specific evidence of an independent route to holder cash. (Market & Traction, Key Risks, Key Facts)
+The milestone is a paid rollout across multiple hotels that demonstrates repeatable full-shift savings after remote interventions and service costs. The existing pilot gives Vibe a way to start measuring those results. The cost of deploying and servicing a fleet, and the capital available to fund that work, remain unclear. The memo leaves IP ownership, contract assignment, holder rights, and any independent liquidity route unverified. (Market & Traction, Key Risks, Key Facts)
 
-The proceeds benchmark assumes a $500,000 check at a $10 million post-money valuation, 5% initial ownership diluted to 3%, no follow-ons, and $2.5 million in gross cash within eight years. At 3%, that requires about $83.3 million in distributable equity. The memo reports conditional willingness to pay around $1,500 per robot per month and gives no realized hotel pricing or revenue. The cases below use that price and an assumed 3× annual recurring revenue multiple to show the deployment scale the sale would require. Both sale cases assume an eligible holder, a full cash sale within eight years, and a pro rata waterfall with no senior preference deductions. (The Idea, Key Facts)
+Using the shared benchmark, a $500,000 check at a $10 million post-money valuation starts at 5% ownership and dilutes to 3% with no follow-ons. A 5× gross return requires $2.5 million in cash within eight years, or about $83.3 million in distributable equity value. Both sale scenarios assume an all-cash close within eight years, an eligible holder selling the entire stake, and a pro rata waterfall with no senior preference diversion. The prices and deductions are scenario assumptions. The memo supplies no sale-price evidence. (Market & Traction, Key Facts)
 
-| Scenario | Enterprise-to-equity bridge | Cash to the holder |
-|---|---|---:|
-| Modest sale | 750 paying robots imply $13.5M annual recurring revenue and $40.5M enterprise value. Subtracting $5M in assumed net debt and deal adjustments leaves $35.5M in distributable equity. | $1.065M (2.13×) |
-| Strong sale | 2,000 paying robots imply $36M annual recurring revenue and $108M enterprise value. Subtracting $10M in assumed net debt and deal adjustments leaves $98M in distributable equity. | $2.94M (5.88×) |
-| Prolonged private | The company continues operating and reinvests available cash, with no payout or eligible share sale within eight years. | $0 |
-
-The strong case clears the hurdle at 3% ownership and falls to $1.96 million at 2%. The memo leaves the required fleet scale, buyer multiple, and actual waterfall open.
+- **Modest sale.** $40 million in enterprise value less $5 million in net debt and deal adjustments leaves $35 million for equity. The holder receives **$1.05 million (2.1×)**.
+- **Strong sale.** $100 million in enterprise value less $10 million in net debt and deal adjustments leaves $90 million for equity. The holder receives **$2.7 million (5.4×)**. Further dilution to 2.5% reduces cash received to **$2.25 million (4.5×)**.
+- **Prolonged-private case.** Continued operation with cash reinvested yields **$0 in realized proceeds** over eight years. A funded payout or eligible secondary sale could change that outcome, but both remain unverified. (The Idea, Market & Traction, Key Facts)
 
 ### Countercase
 
-A buyer could cover the most valuable hotel tasks with capabilities it already has or can source elsewhere. Dyna has demonstrated hotel laundry manipulation, and Pudu already sells elevator-integrated delivery. Vibe’s single-towel demo leaves open whether it can save labor across a full shift once remote interventions, elevator access, and sanitation are accounted for. That weakens the case for paying an acquisition premium. The evidence leaves a resolvable operating gap and does not establish a structural block or a proceeds ceiling that triggers Pass. (Defensibility, Market & Traction, Key Risks)
+A buyer may have little reason to pay for Vibe’s planned combination of workflows. Dyna already folds towels for Best Western, and Pudu already handles hotel deliveries. Vibe’s short folding runs and pilot backup leave open how much labor the robot saves over a full shift. If hotels can cover the tasks separately, an acquirer has less reason to pay for the combined product. The Pass gate remains untriggered because the competitive evidence establishes neither a structural block nor a ceiling on realizable proceeds. The unresolved buyer economics support Watch. (Defensibility, Market & Traction, Key Risks)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Counterparty rationale or source of cash | 14/30 |
-| Plausible investor proceeds | 10/30 |
-| Milestones and capital needed | 11/20 |
+| Counterparty rationale or source of cash | 12/30 |
+| Plausible investor proceeds | 8/30 |
+| Milestones and capital needed | 10/20 |
 | Transaction feasibility | 5/10 |
 | Independent alternatives | 2/10 |
 
-**Total Score: 42/100** (Pass)
+**Total Score: 37/100** (Pass)
 
 ### Decisive diligence question
 
-Can Vibe convert its reported pilot into paid deployments at two or more properties that show repeatable net housekeeping labor savings at roughly the modeled price? Signed paid deployments and full-shift logs that account for remote intervention, elevator delays, and sanitation would move the action to Reach out to test whether those savings give a strategic buyer a reason to acquire Vibe at the required price. Until then, Watch.
+Can Vibe demonstrate enough incremental value in paid, full-shift hotel deployments to justify a strategic purchase that clears the holder’s proceeds hurdle? Repeat deployments that document labor savings after remote intervention, maintenance, and deployment costs would establish the operating economics. Credible buyer feedback tying those results to a price range that leaves at least $83.3 million distributable within eight years under the benchmark would move the action to Reach out.

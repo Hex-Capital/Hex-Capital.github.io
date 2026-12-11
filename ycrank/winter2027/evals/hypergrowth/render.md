@@ -5,28 +5,28 @@
 
 ### Company case
 
-Render gives small-business owners a reusable way to create, launch, and manage campaigns through common ad platforms. Assuming strong fit with its initial buyers, the same account connection, budget setup, and campaign workflow could serve comparable businesses across markets. Local creative and platform eligibility can limit individual campaigns, but buyers can run channels independently. Vertical landing pages and API/MCP integrations give buyers ways to discover Render, while the self-serve trial, published plans, and documented setup support bottom-up adoption. The memo leaves independent checkout and first live campaign completion unverified. (The Idea; Key Risks)
+Conditional on strong product-market fit, Render has a credible path to scale the same recurring job across markets. Small-business owners set a budget, connect existing ad accounts, and use Render to create, launch, and refresh campaigns on common platforms. The core workflow appears portable wherever buyers can use those platforms. Local creative needs and channel availability may limit coverage. Industry landing pages and referrals give owners a way to discover the product, while self-serve signup, a three-day trial, published plans, and a tagged landing-page option support a route from discovery to a paid campaign with limited help. Connecting accounts and configuring conversion tracking still adds setup work. (The Idea, Key Risks)
 
-Campaign monitoring and creative replacement give customers a recurring reason to pay. Higher tiers and, under one published schedule, fees tied to managed spend give retained accounts room to expand. Net revenue retention above 100% is plausible if that expansion offsets budget cuts and churn. Render reports $2M ARR, more than 1,200 paying businesses, and 50% month-over-month growth. That is meaningful reported scale for the listed three-person team. The growth metric, starting base, and duration are unspecified, and the November directory entry leaves the first paid launch date unclear. (The Idea; Market & Traction; Key Facts)
+Running campaigns creates an ongoing reason to subscribe. The Brand Kit carries customer rules into new creative, and higher plans and paid credits let existing accounts spend more as their usage grows. Expansion could offset churn, but the memo leaves cohort retention and expansion unverified. Render reported 1,200+ paying businesses, $2M ARR, and 50% month-over-month ARR growth in December 2026, with a listed team of three. The paying base is meaningful. The growth period and first paid availability are unspecified, so the November directory launch cannot establish time to commercial scale. (The Idea, Defensibility, Market & Traction, Key Facts, Render)
 
-For an illustrative month, assume a customer on the $99 plan runs $1,000 in managed ad spend and that the media spend passes through to the platforms. Render would earn $249 before incremental costs under the 15% fee schedule, versus $199 on the entry plan under the separate flat-fee schedule. Automated campaign monitoring and replacement could limit manual work per account. Contribution still depends on creative generation and rendering, platform operations, acquisition, onboarding, tracking repair, and support. The memo establishes the revenue mechanism and a way to reduce manual work, with contribution still unmeasured. (The Idea; Key Risks)
+Under a full-usage scenario using the billing-help prices, the $99 monthly Starter plan yields about 1.24¢ per included credit before costs, falling to about 0.62¢ at the stated half-price annual rate. Extra credits sell for 1.5¢ each, giving Render a way to monetize heavier use. Contribution depends on the mix of video generation and daily optimization work those credits buy, plus attributable setup, support, and referral incentives. The memo establishes the pricing lever and leaves its margin impact uncertain. (The Idea, Defensibility, Key Risks, Key Facts)
 
 ### Countercase
 
-Render could acquire trial users efficiently while struggling to retain profitable advertisers. Sparse conversion data can steer campaigns toward intermediate events such as checkout starts, while platform restrictions and ad rejections can interrupt delivery. The company describes cross-channel budget reallocation, but its help materials document channel-level budgets and its hiring listing puts unified optimization ahead. Weak campaign results could lead customers to cut spend or churn while tracking repairs raise service costs. The structural downside gate clears because the documented workflow supports independent channel operation and automated campaign management, and the memo does not establish that costly intervention is unavoidable for ordinary buyers. (The Idea; Key Risks)
+Render may struggle to retain and profitably serve businesses if native ad tools cover enough of their needs. Meta and Google already offer creative generation, and the memo gives conflicting accounts of whether Render reallocates spend across channels today. If owners need help with conversion tracking and routinely use expensive video generation, support and infrastructure costs could absorb the gains from self-serve distribution. The structural downside gate clears because the memo does not establish unavoidable hands-on work, uneconomic workloads, or substantial market-by-market rebuilding. (Defensibility, Key Risks, The Idea)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
 | Global buyer demand | 20/25 |
-| Repeatable acquisition and onboarding | 18/25 |
+| Repeatable acquisition and onboarding | 21/25 |
 | Retention economics | 16/20 |
-| Initial traction | 16/20 |
+| Initial traction | 14/20 |
 | Cost economics | 5/10 |
 
-**Total Score: 75/100** (Invest)
+**Total Score: 76/100** (Invest)
 
 ### Decisive diligence question
 
-Do successive cohorts of self-serve small businesses acquired through the same channel generate positive cumulative contribution within 90 days? Cohort billing and attributable acquisition, compute, onboarding, and support costs through day 90 would answer it. Consistently positive contribution would sustain Reach out. Repeated losses driven by tracking repair or campaign support would move the action to Watch pending evidence that Render can reduce that work.
+Does a representative self-serve cohort of small businesses generate positive contribution through its first three monthly billing cycles? Cohort billing and usage records should show renewals, tier upgrades and top-ups, with video generation, campaign monitoring, onboarding, support, and referral credits deducted. Positive contribution across typical workloads would sustain Reach out. Continued losses after first-payment discounts expire would move Render to Watch pending evidence that it can serve those workloads profitably.

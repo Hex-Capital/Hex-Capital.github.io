@@ -5,14 +5,14 @@
   "metadata": {
     "website": "https://operonsolutions.com/en",
     "yc_page": "https://www.ycombinator.com/companies/operon",
-    "batch": "Winter 2027",
+    "batch": "Winter 2027 ([YC directory](https://www.ycombinator.com/companies/operon))",
     "industry": "Industrials / Industrials",
-    "team_size": "0",
+    "team_size": "1 (founder-count minimum) ([YC directory](https://www.ycombinator.com/companies/operon))",
     "founder_count": "1",
     "location": "San Francisco, CA, USA",
     "tags": "Computer Vision, Manufacturing, Infrastructure",
     "yc_partner": "Jon Xu",
-    "emails": "anderson@operonsolutions.com, hello@operonsolutions.com, Learnmore@operonsolutions.com, privacy@operonsolutions.com"
+    "emails": "anderson@operonsolutions.com, CEO ([Chen’s LinkedIn post](https://www.linkedin.com/posts/anderson-chen-2b6941216_operon-solutions-is-backed-by-y-combinator-activity-7468400360093732865-HdjH)); hello@operonsolutions.com, general inquiries ([Operon Contact](https://operonsolutions.com/en/contact)); learnmore@operonsolutions.com, product inquiries ([launch video transcript](https://www.linkedin.com/posts/anderson-chen-2b6941216_today-were-launching-operons-pid-engineering-activity-7513128262844366848-xQ7x)); privacy@operonsolutions.com, privacy requests ([Operon Privacy Policy](https://operonsolutions.com/en/privacy))"
   },
   "tags": [
     "Computer Vision",
@@ -20,15 +20,15 @@
     "Infrastructure"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-04T00:07:47.850Z",
+  "memoGeneratedAt": "2026-12-11T17:41:14.872Z",
   "evalScores": {
     "agi": {
-      "score": 26,
+      "score": 22,
       "maxScore": 150,
       "tier": "Pass"
     },
     "hypergrowth": {
-      "score": 44,
+      "score": 42,
       "maxScore": 100,
       "tier": "Pass"
     },
@@ -39,15 +39,15 @@
     }
   },
   "consolidatedScores": {
-    "AGI": 26,
-    "HG": 44,
+    "AGI": 22,
+    "HG": 42,
     "EXIT": 43
   },
-  "consolidatedAvg": 34.78,
+  "consolidatedAvg": 33.22,
   "consolidatedRank": 15,
   "traction": {
     "tractionRank": 6,
-    "tractionScore": 71,
+    "tractionScore": 70,
     "tractionReason": "About 20 clients across proofs of concept and full contracts"
   },
   "paths": {

@@ -5,28 +5,28 @@
 
 ### Company case
 
-Assuming strong product-market fit at the first hotels, Vibe 01’s most portable starting point is towel folding. Hotels have a recurring laundry job, and the public demo shows the same robot folding individual hand towels in 23.8 seconds in a speed-optimized run and 41.1 seconds in a quality-optimized run. The hardware and learned folding routine could carry across markets. The demo leaves open how much adaptation different linens and laundry-room layouts require. (The Idea, Defensibility, Key Risks)
+Assuming strong product-market fit for towel folding, Vibe’s strongest path is to deploy the same Vibe 01 configuration across hotels with recurring laundry work. The memo records a pilot at one Hilton-branded property in November 2026. Vibe reports autonomous hand-towel folding after a few hundred demonstrations, with individual runs of 23.8 seconds for speed and 41.1 seconds for quality. The robot and learned folding routine give Vibe a reusable starting point across markets. How much setup changes with towel assortments and laundry-room layouts remains uncertain. A laundry-room deployment can avoid the elevator and sanitation dependencies of cross-floor delivery and mixed workflows. (The Idea, Defensibility, Market & Traction, Key Risks)
 
-The direct pilot form gives hotel operators a repeatable way to express interest. The memo documents a pilot intake process and access to a remote operator, with no demonstrated flow for an ordinary property to purchase, install, and reach first value independently. By December 2026, the four-person team reported one Hilton property pilot and work with Marriott-, Hilton-, and IHG-branded properties. Those reports establish early engagement. Payment status and commercial launch timing are unresolved, so the commercial traction score uses the absent-evidence default. (Vibe Robotics, The Idea, Market & Traction, Key Risks, Key Facts)
+A property-level pilot form provides a reusable intake step. The route to first value still runs through a property pilot with remote manipulation backup, and the memo documents neither a standard installation flow nor an independent path to purchase. The November pilot shows meaningful trial adoption for the hotel product. Its payment status is unknown, and the memo gives no realized hotel revenue or paying-customer trend. Vibe plans monthly robot-as-a-service billing. Daily laundry work could sustain renewals if the robot becomes part of a shift, and customers could spend more by adding robots or properties if each unit carries a monthly fee. Pricing and same-account expansion remain unverified. (The Idea, Market & Traction, Key Facts, Key Risks)
 
-Shift-by-shift use could support renewals if hotels come to rely on the robot in their laundry workflow. A per-robot subscription could let retained customers expand by adding units. Both the billing model and expansion path are inferred. In a scenario at the reported conditional willingness to pay of about $1,500 per robot per month, contribution would be that fee minus hardware capacity and maintenance costs, allocated sales and installation effort, and ongoing support and remote operator time. Sustained autonomous folding could reduce operator time, but the memo provides individual fold times and leaves full-shift throughput and intervention costs unresolved. (The Idea, Defensibility, Key Risks, Key Facts)
+Under the planned billing model, incremental contribution per robot would be the monthly fee less hardware cost allocated over its productive life, attributable sales and installation costs, maintenance, and remote operator time. Fewer interventions per shift could let one operator support more robots and improve contribution. The timed folds show that individual tasks can run autonomously. The fee, productive utilization, and operator minutes over a full shift are unknown, so the direction of contribution at scale remains uncertain. (The Idea, Defensibility, Key Risks)
 
 ### Countercase
 
-Each additional property could require enough setup and operator time to constrain growth even with strong demand. The demo covers individual hand towels, pilot manipulation can draw on a remote operator, and expanding into transport and guest delivery adds elevator access and sanitation requirements. The structural downside gate remains open because the memo leaves room for a standardized laundry-only deployment and does not establish that costly intervention is unavoidable for that workflow. (The Idea, Defensibility, Key Risks)
+A hotel could want automated folding and still need frequent operator rescues to complete a shift. The company’s remote backup and single-task demonstrations make that a serious possibility. If intervention time stays high as the fleet grows, each new deployment could add substantial labor alongside another hardware commitment. The structural downside gate remains open because the memo establishes backup during pilots and leaves its frequency and long-run necessity unresolved. (Defensibility, Key Risks)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Global buyer demand | 14/25 |
+| Global buyer demand | 13/25 |
 | Repeatable acquisition and onboarding | 5/25 |
 | Retention economics | 10/20 |
-| Initial traction | 7/20 |
+| Initial traction | 5/20 |
 | Cost economics | 5/10 |
 
-**Total Score: 41/100** (Pass)
+**Total Score: 38/100** (Pass)
 
 ### Decisive diligence question
 
-Can ordinary hotel staff bring the same Vibe 01 laundry package into paid, full-shift use across properties with limited setup and positive contribution? A multi-property rollout with invoices and logs for setup hours, throughput, interventions, and service costs would answer it. Move to Reach out if the results support a score of at least 65 with Medium or High confidence. Pass if recurring property-specific work makes contribution unviable and the rollout reveals no credible way to reduce it.
+Can Vibe deploy the same folding configuration at a second paying hotel with a different laundry setup and sustain positive contribution over a month of ordinary shifts? Paid invoices, installation records, and shift logs showing throughput, downtime, and operator minutes would answer it. A repeatable, profitable deployment would justify reassessing for Reach out if the updated score and confidence meet the outreach thresholds. If ordinary shifts require persistent labor that makes each added deployment uneconomic and Vibe has no demonstrated way to reduce it, the action becomes Pass. (Market & Traction, Key Facts, Key Risks)

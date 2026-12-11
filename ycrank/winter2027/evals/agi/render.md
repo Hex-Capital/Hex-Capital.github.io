@@ -5,29 +5,29 @@
 
 ### Company case
 
-Render has a plausible industry-enabled path. Small businesses that lack the budget for an agency and the staff time to manage ads could run campaigns with ongoing creative testing and optimization. Render documents a workflow in which owners connect ad accounts and set budgets, then the software generates creative, launches ads, checks performance, and replaces underperformers. Its published pricing includes monthly fees and, on one schedule, a share of managed spend. The seed-stage hypothesis is that automating recurring creative and campaign work lowers the all-in cost per qualified lead or sale enough for these owners to advertise consistently. Under model parity, Render could still deliver value by executing campaigns and handling exceptions inside connected accounts. The memo provides no customer-level cost comparison or evidence that previously excluded owners now advertise consistently. (The Idea, Key Risks)
+Render has a plausible **industry enabled by superintelligence** path for small businesses that lack a marketing team and may be priced out of ongoing agency management. The conventional workflow requires someone to produce creative, launch campaigns, review performance, and replace weak ads. Render says it automates those steps through customer-owned ad accounts. The billing help lists a $99 monthly entry tier, while the memo records conflicting pricing. The seed-stage assumption is that automating creative and routine campaign work lowers the fully loaded cost of acquiring customers enough for previously priced-out businesses to sustain campaigns. Account connections, conversion tracking, and campaign execution could still make Render a distinct service when buyers have access to comparable models. The memo leaves the affordability threshold and cross-channel performance unverified. (The Idea, Key Facts, Key Risks)
 
-The building-block path scores zero. Render uses AI to deliver marketing services, and the memo identifies no scarce input Render supplies to a growing AI workload. (The Idea)
+Render earns zero for **building blocks of superintelligence**. It uses commercially available models to deliver marketing services. The memo identifies no scarce input that Render supplies to a specific AI workload or whose demand would grow with AI deployment. (Defensibility, Market & Traction)
 
-Render reports more than 1,200 paying businesses and $2M ARR, which supports demand for the product. The memo leaves repeat paid use and prior marketing workflows unverified. The documented product and the founder’s prior paid-social work support execution credit, while the hiring listing describes unified cross-channel optimization as work ahead. Published prices establish what Render charges, but the memo supplies no inference, support, or exception-handling costs for serving the next account. (Market & Traction, Key Facts, Founders & Team, Key Risks)
+The documented Brand Kit preserves customer-specific rules, giving buyers a reason to reuse their setup. Its effect on retention and pricing is untested. Render reports 1,200+ paying businesses and $2M ARR, which support willingness to pay at seed. The memo provides no independent buyer commitments or cohort evidence showing sustained use by previously excluded businesses. Product documentation, the reported volume of finished ads, and the founder’s reported experience running campaigns for Bloom support execution credit. Dependable cross-channel delivery remains open. Subscription and credit pricing establish how Render charges, while model usage, support, and exception-handling costs remain unknown. (Defensibility, Market & Traction, Key Facts, Founders & Team, Key Risks, The Idea)
 
 ### Countercase
 
-Render may chiefly save time for businesses already buying ads. Creatify already generates creative and makes approved campaign changes across major platforms, and Meta offers native creative generation. Render depends on those platforms for execution, and the switching costs from saved brand rules and campaign history are still hypothetical. If paid users primarily move existing campaigns into Render without gaining a newly viable use, the industry-enabled path falls to zero and the two-zero gate requires Pass. The memo leaves that question open. (Defensibility, Key Risks, Market & Traction)
+Render may mainly save time for businesses already able to advertise. Meta and Google already offer native creative or campaign assistance, and Render depends on third-party ad accounts. If native tools let the target businesses sustain equivalent campaigns at a similar cost and level of effort, the enabled-industry path would fall to zero and trigger Pass. The memo establishes feature overlap, while buyer-level equivalence remains untested. That gap supports Watch. (Defensibility, Key Risks)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
 | Building blocks of superintelligence | 0/50 |
-| Industry enabled by superintelligence | 15/50 |
-| Durable value capture | 4/20 |
+| Industry enabled by superintelligence | 10/50 |
+| Durable value capture | 6/20 |
 | Customer demand | 10/15 |
 | Team and execution | 7/10 |
 | Scale economics | 2/5 |
 
-**Total Score: 38/150** (Pass)
+**Total Score: 35/150** (Pass)
 
 ### Decisive diligence question
 
-Can owners who previously lacked the budget or time to run paid campaigns sustain them with Render at a cost per qualified lead or sale they can afford? Paid pilot records should establish what kept those owners from advertising, track results over several budget cycles, and include ad spend, Render fees, and owner time for reviews and fixes. Compare those results with what the same owners can achieve using native platform tools. Repeat paid use with viable outcomes that those tools cannot match within the owners’ time and budget would move the action to Reach out. Evidence that Render mainly shifts existing campaigns into a different interface would move it to Pass. (The Idea, Defensibility, Key Risks)
+Can a paid cohort of small businesses that previously could afford neither agency management nor the owner time required by native tools sustain campaigns with Render at a viable cost per qualified conversion? A pilot covering several creative refresh cycles should verify the prior barrier and compare results with native tools, including ad spend, fees, owner time, and manual support. If those buyers sustain viable campaigns and renew with routine delivery costs covered, move to Reach out. If native tools deliver the same outcome on comparable terms, move to Pass.

@@ -7,12 +7,12 @@
     "yc_page": "https://www.ycombinator.com/companies/risklytics",
     "batch": "Winter 2027 ([YC directory](https://www.ycombinator.com/companies/risklytics))",
     "industry": "Fintech / Fintech -> Insurance",
-    "team_size": "2",
+    "team_size": "2 ([YC directory](https://www.ycombinator.com/companies/risklytics))",
     "founder_count": "2",
     "location": "San Francisco, CA, USA",
     "tags": "Hardware, Machine Learning, B2B, Insurance, AI",
     "yc_partner": "Ankit Gupta",
-    "emails": "alex@risklytics.com (Alexander Risio, [Launch HN](https://news.ycombinator.com/item?id=49451495)), hello@risklyticsteam.com (general inquiries, [Risklytics Contact](https://www.risklytics.com/contact/))"
+    "emails": "alex@risklytics.com (Alexander Risio, [Hacker News launch](https://news.ycombinator.com/item?id=49451495)), alex@risklytics.ai (Alexander Risio, previously published, [Hacker News, via search snippet](https://news.ycombinator.com/item?id=49451495)), hello@risklyticsteam.com (general inquiries, [company contact page](https://www.risklytics.com/contact/)), hello@risklytics.ai (previously published privacy inbox, [company privacy policy, via search snippet](https://www.risklytics.ai/privacy/))"
   },
   "tags": [
     "Hardware",
@@ -22,35 +22,35 @@
     "AI"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-04T00:08:17.872Z",
+  "memoGeneratedAt": "2026-12-11T17:40:04.933Z",
   "evalScores": {
     "agi": {
-      "score": 21,
+      "score": 22,
       "maxScore": 150,
       "tier": "Pass"
     },
     "hypergrowth": {
-      "score": 35,
+      "score": 34,
       "maxScore": 100,
       "tier": "Pass"
     },
     "exit": {
-      "score": 40,
+      "score": 44,
       "maxScore": 100,
       "tier": "Pass"
     }
   },
   "consolidatedScores": {
-    "AGI": 21,
-    "HG": 35,
-    "EXIT": 40
+    "AGI": 22,
+    "HG": 34,
+    "EXIT": 44
   },
-  "consolidatedAvg": 29.67,
-  "consolidatedRank": 24,
+  "consolidatedAvg": 30.89,
+  "consolidatedRank": 21,
   "traction": {
-    "tractionRank": 10,
-    "tractionScore": 58,
-    "tractionReason": "Placed coverage for three companies in one week, commissions undisclosed"
+    "tractionRank": 9,
+    "tractionScore": 63,
+    "tractionReason": "Three insurance placements in one week, commission revenue undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/risklytics.md",

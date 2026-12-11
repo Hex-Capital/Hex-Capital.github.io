@@ -5,14 +5,14 @@
   "metadata": {
     "website": "https://opsis.app",
     "yc_page": "https://www.ycombinator.com/companies/opsis",
-    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/opsis))",
+    "batch": "Winter 2027",
     "industry": "Consumer / Consumer",
     "team_size": "2",
     "founder_count": "2",
     "location": "Melbourne, VIC, Australia",
     "tags": "Productivity, Consumer Products, AI Assistant",
     "yc_partner": "Jared Friedman",
-    "emails": "hello@mail.opsis.app, general inquiries ([Opsis website](https://opsis.app/)); hello@opsis.app, privacy, account deletion and terms ([Opsis Privacy Policy](https://opsis.app/privacy), [Terms](https://opsis.app/terms)); contact@opsis.app, institutional inquiries ([Opsis Institutions](https://opsis.app/institutions))"
+    "emails": "hello@mail.opsis.app (general contact, [Opsis homepage](https://opsis.app/)), hello@opsis.app (privacy, account deletion and terms, [Opsis Privacy Policy](https://opsis.app/privacy), [Opsis Terms](https://opsis.app/terms)), contact@opsis.app (institutional inquiries, [Opsis Institutions](https://opsis.app/institutions))"
   },
   "tags": [
     "Productivity",
@@ -20,35 +20,35 @@
     "AI Assistant"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-03T23:55:36.982Z",
+  "memoGeneratedAt": "2026-12-11T17:29:21.159Z",
   "evalScores": {
     "agi": {
-      "score": 19,
+      "score": 21,
       "maxScore": 150,
-      "tier": "Strong Pass"
+      "tier": "Pass"
     },
     "hypergrowth": {
-      "score": 57,
+      "score": 60,
       "maxScore": 100,
       "tier": "Neutral"
     },
     "exit": {
-      "score": 36,
+      "score": 38,
       "maxScore": 100,
       "tier": "Pass"
     }
   },
   "consolidatedScores": {
-    "AGI": 19,
-    "HG": 57,
-    "EXIT": 36
+    "AGI": 21,
+    "HG": 60,
+    "EXIT": 38
   },
-  "consolidatedAvg": 35.22,
-  "consolidatedRank": 14,
+  "consolidatedAvg": 37.33,
+  "consolidatedRank": 9,
   "traction": {
-    "tractionRank": 21,
-    "tractionScore": 22,
-    "tractionReason": "Current autocomplete launched on Mac and Windows, adoption undisclosed"
+    "tractionRank": 14,
+    "tractionScore": 52,
+    "tractionReason": "One disclosed annual-plan customer and reported weekly beta use"
   },
   "paths": {
     "memo": "winter2027/memos/opsis.md",

@@ -5,26 +5,28 @@
 
 ### Company case
 
-Assuming strong initial product-market fit, Plyxl’s most plausible growth path starts with quoting for small manufacturers. The job plausibly recurs across markets, and connecting existing ERP, email, and spreadsheets and mapping workflows with AI gives Plyxl a starting point it can reuse. The extent of reuse remains uncertain because Plyxl’s team builds each system around the shop’s own workflows. Founder-led demos using the prospect’s price lists and prior quotes provide a repeatable sales step, followed by hands-on implementation. (The Idea)
+Conditional on strong product-market fit with small manufacturers, Plyxl addresses recurring jobs that plausibly transfer across markets, including quoting, scheduling, purchasing, and invoicing. Plyxl describes an AI-assisted workflow mapping process that starts with ERP data, spreadsheets, and email. Those inputs offer a reusable starting point. The extent to which integrations and workflows carry across markets is uncertain because Plyxl’s team builds each customer’s system. Outbound email, LinkedIn outreach, and a booking page give Plyxl a repeatable way to find prospects, while the team-led build dominates the path to first value. (The Idea)
 
-Quoting, scheduling, and invoicing are recurring jobs. Customer-specific rules and workflow history could make a deployed system costly to replace. Published monthly fees support recurring revenue, while the flat fee per system leaves same-account expansion uncertain. Plyxl says it is developing costing-calculator pricing with its first shops. That signals early engagement after the November 29 pivot. Paid production use and commercial growth remain unknown, so initial traction receives the absent-evidence default. (The Idea, Defensibility, Market & Traction)
+Plyxl’s published monthly subscriptions start after acceptance. A system that runs daily shop operations and retains workflow history could support renewals. The published pricing tiers show what systems of different complexity can cost, with no clear mechanism for an existing account’s bill to grow as its workload increases. The memo documents a November 29 repositioning and gives no usable commercial traction evidence for the current ERP, so the traction score uses the absent-evidence default. (The Idea, Defensibility, Market & Traction, Key Facts)
+
+Zero setup fees put selling and build costs at risk before acceptance. In an illustrative scenario at the published $300 monthly low end, if half of free builds convert and each converted shop pays for 12 months, Plyxl collects $1,800 per build started on average before sales, engineering, onboarding, hosting, and support costs. AI-assisted mapping could reduce discovery time, but the memo gives no evidence that it reduces the customer-specific engineering that drives this cost exposure. (The Idea, Key Risks)
 
 ### Countercase
 
-Strong fit could increase demand for custom implementations faster than Plyxl can deliver them. With $0 setup and published fees of $300–$4,000 per month, contribution depends on how much subscription revenue remains after ongoing infrastructure and support and how quickly that remainder covers acquisition and build labor, including work for prospects who decline to subscribe. AI-assisted mapping could reduce that labor, but its effect is unmeasured. The structural gate stays open because the memo establishes hands-on work while leaving its cost and potential for reuse unresolved. (The Idea, Key Risks)
+Plyxl could win strong fit at individual shops and still grow like a custom software firm. Each prospect brings its own data and operating rules, and Plyxl commits engineering time before the prospect accepts. If that labor stays high across similar shops, adding prospects could increase delivery costs as fast as subscription revenue. The structural downside gate stays open because the memo establishes required human work but leaves its cost and reducibility unresolved. Reuse across similar shops is a plausible route to test. (The Idea, Key Risks)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
 | Global buyer demand | 12/25 |
-| Repeatable acquisition and onboarding | 5/25 |
+| Repeatable acquisition and onboarding | 4/25 |
 | Retention economics | 13/20 |
 | Initial traction | 7/20 |
-| Cost economics | 5/10 |
+| Cost economics | 3/10 |
 
-**Total Score: 42/100** (Pass)
+**Total Score: 39/100** (Pass)
 
 ### Decisive diligence question
 
-Can a cohort of comparable small manufacturers across markets use the same quoting setup, reach a live quote and subscribe with minimal founder help, and generate positive contribution after accounting for failed setups? Deployment logs, collected fees, and attributable costs would answer it. Move to Reach out if the cohort demonstrates portability and repeatable onboarding and supports a revised score of at least 65 with Medium or High confidence. Move to Pass if it shows unavoidable custom work makes faster growth uneconomic.
+Can Plyxl reuse a prior build across several similar shops and earn positive contribution after counting engineering time on free builds that never convert? A cohort with recorded sales, build, and support hours and collected subscription revenue would answer it. Falling deployment hours and positive contribution would warrant rescoring for outreach. Persistently bespoke work that consumes the subscription revenue, with no demonstrated way to reduce it, would change the action to Pass.

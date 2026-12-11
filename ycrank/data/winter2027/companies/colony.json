@@ -7,24 +7,24 @@
     "yc_page": "https://www.ycombinator.com/companies/colony",
     "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/colony))",
     "industry": "Industrials / Industrials -> Drones",
-    "team_size": "3",
+    "team_size": "3 ([Y Combinator](https://www.ycombinator.com/companies/colony))",
     "founder_count": "3",
     "location": "Waterloo, ON, Canada",
     "tags": "Drones, Aerospace",
     "yc_partner": "Harshita Arora",
-    "emails": "partnerships@colony.tech ([Colony Partnerships](https://colony.tech/partnerships), [Colony Recruitment](https://colony.tech/recruitment), shared partnership and recruiting inbox)"
+    "emails": "partnerships@colony.tech, shared partnerships inbox ([Colony Partnerships](https://colony.tech/partnerships))"
   },
   "tags": [
     "Drones",
     "Aerospace"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-04T00:03:09.678Z",
+  "memoGeneratedAt": "2026-12-11T17:33:53.866Z",
   "evalScores": {
     "agi": {
-      "score": 18,
+      "score": 21,
       "maxScore": 150,
-      "tier": "Strong Pass"
+      "tier": "Pass"
     },
     "hypergrowth": {
       "score": 37,
@@ -32,22 +32,22 @@
       "tier": "Pass"
     },
     "exit": {
-      "score": 36,
+      "score": 37,
       "maxScore": 100,
       "tier": "Pass"
     }
   },
   "consolidatedScores": {
-    "AGI": 18,
+    "AGI": 21,
     "HG": 37,
-    "EXIT": 36
+    "EXIT": 37
   },
-  "consolidatedAvg": 28.33,
-  "consolidatedRank": 26,
+  "consolidatedAvg": 29.33,
+  "consolidatedRank": 24,
   "traction": {
-    "tractionRank": 23,
-    "tractionScore": 16,
-    "tractionReason": "Reported first Trinity test flight, no disclosed customer deployments"
+    "tractionRank": 25,
+    "tractionScore": 6,
+    "tractionReason": "No disclosed deployments or customers for current drone-data offering"
   },
   "paths": {
     "memo": "winter2027/memos/colony.md",

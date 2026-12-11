@@ -5,13 +5,15 @@
 
 ### Company case
 
-Asterline describes automated proprietary trading in new event contracts, and the memo reports in-house strategy backtesting. The commercial case is earning trading returns and capturing bid–ask spreads where opening liquidity is thin. The memo identifies no AI workload that depends on Asterline’s liquidity, so the building-blocks path scores zero. It also leaves unestablished whether AI lowers the cost of providing liquidity enough to serve a venue or contract that conventional market makers could not serve economically. The industry-enabled path therefore also scores zero. Both zeros trigger Pass. (The Idea, Defensibility)
+Asterline reports that agents develop most of its strategies and that it tests strategies in live prediction markets. The memo suggests it earns trading gains on firm capital. Its use of data and compute gives it no supported building-blocks path because the memo identifies no scarce AI input that Asterline supplies. (*The Idea, Market & Traction*)
 
-Existing firms already provide opening liquidity, and Wintermute reports reusing its digital-asset infrastructure to enter event contracts. That supports an inference that Asterline’s backtesting offers limited protection against substitution. The memo records market-wide trading growth and YC financing, while leaving Asterline’s venue qualification and commitments unverified. The founders’ return-prediction research and options backtesting support early execution credit. Live fills, slippage, inventory performance, and the net effect of conditional venue incentives remain unverified, leaving incremental quoting economics uncertain. These operating gaps limit evidence confidence. (Defensibility, Market & Traction, Founders & Team, Key Risks)
+The industry-enabled path would require agents to make a previously uneconomic trading use viable. Manual research draws on scattered news, data sites, and social feeds. Agents could reduce the labor per strategy tested, but the memo identifies no class of contracts or research cadence that manual traders had to forgo and that Asterline can now trade economically. Reported live testing establishes activity, with research costs and net trading results still unknown. With neither AGI path supported, the decision gate gives Pass. (*The Idea, Market & Traction, Key Risks*)
+
+Adjacent tools already offer agent construction, backtesting, and live execution. Asterline describes tailored research software, but a durable advantage from its own fills and returns remains an inference. Boova’s published forecasting work and Li’s quantitative project role support seed-stage execution credit. The memo shows no independent buyer commitments for Asterline and provides no company-level fill or cost data to assess the economics of deploying more capital. (*Defensibility, Founders & Team, Key Facts, Key Risks*)
 
 ### Countercase
 
-The strongest upside case is that AI could interpret specialized event information quickly enough to make continuous two-sided quoting economical when a newly listed contract would otherwise open with sparse liquidity. The memo’s account of thin opening markets and Asterline’s advertised machine-learning and meteorology collaborations make that a concrete hypothesis. Under that scenario, a venue with access to comparable models would still need committed capital, live execution, and inventory management. The memo does not establish that Asterline uses AI in live quoting or that it crosses the affordability threshold for any venue, so this scenario does not clear the outreach gate. (The Idea, Market & Traction, Key Risks)
+If agents can research short-lived contracts cheaply enough to trade opportunities a manual desk would skip, Asterline could open a new trading cadence. The forecasting benchmark cited in the memo supports the plausibility of the research step. Even with comparable models, the firm would still need to select strategies, obtain fills, and manage risk. But five of seven models lost money in the cited historical execution simulation, and shallow order books can limit executable size. That evidence leaves the economic threshold unverified, so the countercase does not change the action. (*The Idea, Market & Traction, Key Risks*)
 
 ### Dimension Scores
 
@@ -21,11 +23,11 @@ The strongest upside case is that AI could interpret specialized event informati
 | Industry enabled by superintelligence | 0/50 |
 | Durable value capture | 4/20 |
 | Customer demand | 4/15 |
-| Team and execution | 5/10 |
+| Team and execution | 6/10 |
 | Scale economics | 2/5 |
 
-**Total Score: 15/150** (Strong Pass)
+**Total Score: 16/150** (Strong Pass)
 
 ### Decisive diligence question
 
-Can a representative live venue trial show that Asterline’s AI-assisted quoting makes sustained two-sided liquidity viable for a newly listed contract that conventional automation could not serve economically? A matched comparison would need to account for fees, incentives, slippage, inventory losses, and capital costs, with the venue confirming it still needs Asterline’s execution and risk-bearing even with access to comparable models. That result would support Reach out.
+Can Asterline repeatedly earn positive net returns at executable size on a defined set of contracts that a manual desk would skip because of research cost? A matched live test that documents the manual baseline and measures realized fills, fees, slippage, compute, and human oversight would answer it. Repeatable positive returns after those costs, alongside an uneconomic manual baseline, would move the action to Reach out.

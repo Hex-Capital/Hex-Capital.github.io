@@ -5,15 +5,18 @@
 
 ### Company case
 
-Tesser sells isolated development environments for running tests, builds, and dev servers across parallel coding-agent worktrees. The company describes laptop CPU contention and port conflicts, and its CLI addresses both by syncing each worktree to a snapshot-backed VM and forwarding ports to localhost. The memo documents that EC2 capacity or quota refusals can block launches, but leaves open how often teams encounter those refusals, how long they wait, and whether equivalent environments are readily available. Tesser’s support for hosted VMs, customer AWS accounts, and Linux hardware gives it several ways to route around local limits. The evidence supports a developer workflow improvement and leaves scarcity of the underlying execution capacity unestablished. (The Idea, Key Risks)
+Tesser’s strongest commercial case is a managed development environment for teams running coding agents in parallel. Tesser describes a CLI that syncs each Git worktree to an isolated VM, restores dependencies and caches from a snapshot, and routes services back to localhost. This design plausibly relieves the laptop CPU and port conflicts Tesser identifies for concurrent dev servers, tests, and builds. The workload is specific, but the memo documents several cloud execution alternatives and leaves scarcity of suitable remote capacity unestablished. The building-blocks path scores zero. (*The Idea*, *Market & Traction*, *Key Risks*)
 
-The prior workflow runs each branch’s services, tests, and builds on a shared laptop. Moving that work to preconfigured VMs could save setup and coordination time. The memo identifies no previously excluded buyer or development cadence that becomes economical through AI, and reports no change in cost per successful build or test. Tesser supplies a distinct execution environment even if buyers have access to comparable coding models, but that alone leaves the economic threshold for a newly viable use unproven. Both AGI paths score zero, which triggers Pass. (The Idea, Market & Traction)
+The prior workflow runs each branch’s development stack locally. Tesser could make additional parallel branches easier to run, but the memo identifies no previously excluded team or workflow that became economical through AI. The VM and worktree integration would still do useful work under model parity, while comparable cloud environments give teams other ways to get the outcome. The enabled-industry path scores zero. Both zeroes trigger Pass. (*The Idea*, *Defensibility*, *Key Risks*)
 
-For the existing developer-tools business, per-worktree sync and manifest-based service routing could create migration work once teams encode their workflows. That switching cost is inferred, and competing products already offer overlapping capabilities. The reported v1.0 release and the founders’ relevant engineering work support seed-stage execution credit, with launch reliability still open. The memo reports launch attention but gives no evidence of trials, paid use, or repeat usage. Published prices establish what Tesser charges. Utilization and delivery costs remain unknown, leaving contribution on the next unit unverified. (Defensibility, Market & Traction, Founders & Team, Key Risks, The Idea)
+- **Durable value capture.** Existing-checkout sync and customer-owned compute give teams reasons to choose Tesser. Snapshot and CI integration could create switching costs if teams standardize on them. That remains an inference, and the memo documents overlapping snapshot, routing, and cloud execution features. (*The Idea*, *Defensibility*, *Key Risks*)
+- **Customer demand.** One user’s launch-thread testimonial supports early use. Paid conversion and repeat team usage remain unverified. (*Market & Traction*)
+- **Team and execution.** The founders shipped a publicly accessible product and have relevant developer-tool and infrastructure experience. In a benchmark, 23 of 100 default-machine wakes exceeded the 60-second deadline, leaving a concrete reliability gap for interactive use. (*Founders & Team*, *Market & Traction*, *Key Risks*)
+- **Scale economics.** Published awake-hour rates establish what Tesser charges. The memo leaves hosting, control-plane, and support costs per successful run unknown, so the absent-evidence default applies. (*The Idea*)
 
 ### Countercase
 
-Rising coding-agent adoption could make ready-to-run environments for parallel builds and tests a constraint. The memo reports that the share of GitHub pull requests starting from an agent draft rose from 17% to over 40%, and Tesser reports roughly three-second VM startup from a prepared snapshot. If that adoption translates into more simultaneous worktrees, fast startup and automatic service routing could keep teams from queuing work. The adoption data does not measure concurrent execution demand, and the startup claim leaves performance under sustained load and buyer procurement delays unresolved. The countercase does not clear the building-blocks gate. (Market & Traction, Defensibility, Key Risks)
+As a seed-stage scenario, a team could use coding agents to attempt changes it previously could not afford to pursue and use Tesser to run those branches concurrently. The memo documents parallel worktrees as a first-party agent workflow, and Tesser’s design could relieve the local execution limits that emerge with concurrency. That case depends on additional branches producing enough successful work to cross a real cost threshold. The testimonial does not establish that threshold, and existing cloud execution products are credible alternatives. The countercase does not clear either path gate. (*The Idea*, *Market & Traction*, *Key Risks*)
 
 ### Dimension Scores
 
@@ -21,13 +24,13 @@ Rising coding-agent adoption could make ready-to-run environments for parallel b
 |-----------|-------|
 | Building blocks of superintelligence | 0/50 |
 | Industry enabled by superintelligence | 0/50 |
-| Durable value capture | 6/20 |
-| Customer demand | 4/15 |
-| Team and execution | 7/10 |
+| Durable value capture | 4/20 |
+| Customer demand | 5/15 |
+| Team and execution | 6/10 |
 | Scale economics | 2/5 |
 
-**Total Score: 19/150** (Strong Pass)
+**Total Score: 17/150** (Strong Pass)
 
 ### Decisive diligence question
 
-Can a representative engineering team use Tesser to sustain parallel agent builds and tests at a concurrency it cannot obtain on the required timeline through its existing setup or credible alternatives? A pilot measuring queue time and successful runs at the same target concurrency, backed by evidence of how long alternatives take to provision, would answer it. If Tesser reliably clears a material capacity shortfall, move to Reach out. If comparable capacity is readily available and Tesser mainly saves setup time, retain Pass.
+Can a paid team repeatedly complete a class of changes it previously skipped on cost grounds by running parallel coding agents on Tesser? A representative trial should compare fully loaded cost per successfully completed change across the prior workflow, Tesser, and a credible cloud alternative using the same agents. Include engineer intervention, wake delays, and failed runs. Repeated paid use below the team’s prior cost threshold, with evidence that Tesser’s worktree integration helps it cross that threshold, would move the action to Reach out.

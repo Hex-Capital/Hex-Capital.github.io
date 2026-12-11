@@ -7,12 +7,12 @@
     "yc_page": "https://www.ycombinator.com/companies/linklane",
     "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/linklane))",
     "industry": "B2B / B2B -> Supply Chain and Logistics",
-    "team_size": "2",
+    "team_size": "2 ([Y Combinator](https://www.ycombinator.com/companies/linklane))",
     "founder_count": "2",
     "location": "San Francisco, CA, USA",
     "tags": "Digital Freight Brokerage, Marketplace, Workflow Automation",
     "yc_partner": "Harshita Arora",
-    "emails": "chris@linklane.ai, CEO ([Company Launch Tracker](https://companylaunchtracker.substack.com/p/company-launch-tracker-106)); quotes@linklane.ai, quotes ([LinkLane Solutions](https://linklane.ai/solutions)); contact@linklane.ai, support ([LinkLane Solutions](https://linklane.ai/solutions)); founders@linklane.ai, privacy and site terms ([LinkLane Privacy Policy](https://linklane.ai/privacy), [Terms of Use](https://linklane.ai/terms)); billing@linklane.ai, carrier invoices ([LinkLane Carrier Sign-Up](https://linklane.ai/carriers/join))"
+    "emails": "founders@linklane.ai (privacy and site terms, [LinkLane Privacy Policy](https://linklane.ai/privacy)), contact@linklane.ai (notices and insurance certificates, [LinkLane Terms of Service](https://linklane.ai/terms-of-service)), quotes@linklane.ai (shipment quotes, [LinkLane](https://linklane.ai/)), billing@linklane.ai (carrier invoices, [LinkLane Carrier Sign-Up](https://linklane.ai/carriers/join))"
   },
   "tags": [
     "Digital Freight Brokerage",
@@ -20,35 +20,35 @@
     "Workflow Automation"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-04T00:08:10.327Z",
+  "memoGeneratedAt": "2026-12-11T17:40:59.975Z",
   "evalScores": {
     "agi": {
-      "score": 16,
+      "score": 15,
       "maxScore": 150,
       "tier": "Strong Pass"
     },
     "hypergrowth": {
-      "score": 44,
+      "score": 47,
       "maxScore": 100,
-      "tier": "Pass"
+      "tier": "Neutral"
     },
     "exit": {
-      "score": 37,
+      "score": 36,
       "maxScore": 100,
       "tier": "Pass"
     }
   },
   "consolidatedScores": {
-    "AGI": 16,
-    "HG": 44,
-    "EXIT": 37
+    "AGI": 15,
+    "HG": 47,
+    "EXIT": 36
   },
-  "consolidatedAvg": 30.56,
-  "consolidatedRank": 22,
+  "consolidatedAvg": 31,
+  "consolidatedRank": 20,
   "traction": {
-    "tractionRank": 8,
-    "tractionScore": 65,
-    "tractionReason": "Revenue reported, active U.S. shipments, reported Fortune 500 shipper signings"
+    "tractionRank": 10,
+    "tractionScore": 61,
+    "tractionReason": "Nationwide freight activity, reported Fortune 500 signings with shippers unnamed"
   },
   "paths": {
     "memo": "winter2027/memos/linklane.md",

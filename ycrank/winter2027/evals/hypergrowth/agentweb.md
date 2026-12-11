@@ -1,32 +1,32 @@
 ﻿# AgentWeb -- Hypergrowth Evaluation
 
 **Action:** Watch  
-**Evidence confidence:** Low
+**Evidence confidence:** Medium
 
 ### Company case
 
-Assuming strong product-market fit with developers who repeatedly automate logged-in website tasks, AgentWeb could serve developers across markets through the same MCP or REST interface wherever they need the same supported workflows. A third-party directory review counted 1,792 maps across 1,783 sites. That supports breadth of coverage, while the portability of workflows that depend on different sites or regional variants remains uncertain. (The Idea, Defensibility)
+Conditional on strong product-market fit with developers building agents for signed-in web workflows, AgentWeb can serve the same recurring job across markets. Developers use typed Action Maps through MCP or REST and receive structured completion receipts. The integration can carry across markets wherever the target sites are mapped and permit the intended actions. Coverage still depends on which sites buyers need. Platform guides and an npm SDK give developers a bottom-up route to discover and integrate the product. Workload quotes and CEO-led demos for business inquiries leave independent purchase and production activation unverified. (The Idea, Defensibility, Key Risks)
 
-The MCP Registry, public guides, free signup, and free page reads give developers a way to discover and try the product independently. Production workloads are custom-quoted, and the CEO leads discovery calls for buyers seeking specific site coverage. The memo leaves open whether a typical developer can move from trial to paid production without help. AgentWeb says it meters one credit per verified action, so repeat workloads could generate recurring spend and higher volumes could expand account revenue if quotes scale with usage. The memo documents a named customer use case and a company-reported 510,000+ runs with an unspecified usage window. It gives no paid production, repeat billing, or commercial growth figures for Action Maps following its October 29 launch. (The Idea, Market & Traction, Key Facts)
+AgentWeb documents one billable credit per verified completed step. If customers run recurring workflows in production and their quotes allow charges to rise with volume, more completed steps can expand revenue within the same account. A customer described a 33-minute purchase-order workflow using AgentWeb for some of its bots. That supports practical use in one workflow. Paid repeat usage and expansion remain unverified. (The Idea, Market & Traction, Key Facts)
 
-Incremental contribution depends on the revenue per verified action less the cost of all attempts, including unbilled failures, and the attributable cost of map maintenance, onboarding, and support. The founder reported $3 in execution cost for 47 successful demo tasks, or about $0.064 per task. The memo gives neither the corresponding count of billable actions nor a realized price, so the demo cannot establish production contribution. If many accounts reuse the same maps, shared re-indexing could spread maintenance costs across more billed actions. That cost effect remains unmeasured. (The Idea, Defensibility, Market & Traction)
+The founder reported five figures in ARR on November 18, about three weeks after the current product’s public launch. For a four-person team, that is an encouraging early commercialization signal, with uncertainty about when paid use began, how ARR was calculated, and how quickly realized revenue grew. The company’s reported 510,000-plus runs and the founder’s reported hundreds of customers lack a paid breakdown. The documented integration and billing model, together with the customer’s account of using the product, support Medium confidence in the mechanism. (AgentWeb, Market & Traction, Key Facts)
 
 ### Countercase
 
-AgentWeb may have a portable API but still need hands-on work for each buyer whose workflows fall outside the existing catalog. Third-party changes can break maps, and platform rules can restrict access even when a workflow works technically. The named LinkedIn outreach use illustrates that risk because LinkedIn prohibits unauthorized automated messaging. The structural downside gate remains open because the memo does not establish that the strongest path, selling existing maps to developers with recurring workloads, requires substantial per-market rebuilding or uneconomic per-buyer work. (The Idea, Market & Traction, Key Risks)
+AgentWeb could accumulate site maintenance and support work as quickly as it adds billable volume. Incremental revenue comes from verified steps at the quoted credit price. Serving that volume can also incur costs for failed actions, free reads, authenticated sessions, buyer onboarding, and map repairs. Shared maps and the company-described monitoring and re-indexing offer a plausible way to spread repair costs across customers. The company reported $3 in total cost for a 47-task launch demo, leaving production contribution uncertain because the memo gives neither the quoted credit price nor representative operating costs. A target platform can also restrict access, as LinkedIn’s policy on unauthorized automation illustrates. These risks leave the structural gate open because the memo does not establish unavoidable bespoke work or uneconomic delivery across the target segment. (The Idea, Defensibility, Market & Traction, Key Risks)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Global buyer demand | 19/25 |
-| Repeatable acquisition and onboarding | 15/25 |
-| Retention economics | 11/20 |
-| Initial traction | 7/20 |
+| Global buyer demand | 18/25 |
+| Repeatable acquisition and onboarding | 12/25 |
+| Retention economics | 16/20 |
+| Initial traction | 11/20 |
 | Cost economics | 5/10 |
 
-**Total Score: 57/100** (Neutral)
+**Total Score: 62/100** (Neutral)
 
 ### Decisive diligence question
 
-Can a cohort of developers acquired through the MCP Registry move from free trial to paid production on existing maps with minimal staff help, then expand billed usage while generating positive incremental contribution? Cohort invoices and operating records showing that result across multiple accounts and billing periods, with failed attempts and attributable maintenance and support included, would support rescoring for Reach out. Evidence that even existing-map accounts require persistent, uneconomic manual work with no credible improvement would trigger Pass.
+Can a cohort of ordinary developers in multiple markets reach paid production on existing Action Maps with minimal staff help and generate positive incremental contribution over two billing periods? Activation records, repeat invoices, and attributable costs for failed runs, support, and map maintenance would answer it. A cohort that meets that bar would support **Reach out**. Evidence that ordinary deployments require unavoidable site work that consumes their contribution would move the action to **Pass**.

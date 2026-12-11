@@ -1,18 +1,18 @@
 {
   "slug": "luminary",
   "name": "Luminary",
-  "oneLiner": "AI CEO that leads human & agent teams on company-wide missions",
+  "oneLiner": "The single OS to run an AI-native startup",
   "metadata": {
     "website": "https://meetluminary.ai/",
     "yc_page": "https://www.ycombinator.com/companies/luminary",
-    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/luminary))",
+    "batch": "Winter 2027 ([YC directory](https://www.ycombinator.com/companies/luminary))",
     "industry": "B2B / B2B",
-    "team_size": "2",
+    "team_size": "2 ([YC directory](https://www.ycombinator.com/companies/luminary))",
     "founder_count": "2",
     "location": "San Francisco, CA, USA",
     "tags": "Operations, AI, AI Assistant",
     "yc_partner": "Diana Hu",
-    "emails": "founders@meetluminary.ai, shared founder inbox ([YC-linked Crunchbase profile](https://www.crunchbase.com/organization/luminary-f9b3))"
+    "emails": "nikhil@meetluminary.ai (CEO), sohil@meetluminary.ai (CTO) ([Luminary website](https://meetluminary.ai/)), founders@meetluminary.ai (shared company contact, [Crunchbase](https://www.crunchbase.com/organization/luminary-f9b3))"
   },
   "tags": [
     "Operations",
@@ -20,15 +20,15 @@
     "AI Assistant"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-03T23:57:12.581Z",
+  "memoGeneratedAt": "2026-12-11T17:28:41.119Z",
   "evalScores": {
     "agi": {
-      "score": 18,
+      "score": 17,
       "maxScore": 150,
       "tier": "Strong Pass"
     },
     "hypergrowth": {
-      "score": 38,
+      "score": 42,
       "maxScore": 100,
       "tier": "Pass"
     },
@@ -39,16 +39,16 @@
     }
   },
   "consolidatedScores": {
-    "AGI": 18,
-    "HG": 38,
+    "AGI": 17,
+    "HG": 42,
     "EXIT": 36
   },
-  "consolidatedAvg": 28.67,
-  "consolidatedRank": 25,
+  "consolidatedAvg": 29.78,
+  "consolidatedRank": 23,
   "traction": {
-    "tractionRank": 16,
-    "tractionScore": 43,
-    "tractionReason": "PitchBook reports revenue, amount and customer count undisclosed"
+    "tractionRank": 26,
+    "tractionScore": 4,
+    "tractionReason": "No disclosed customers or usage for current startup OS"
   },
   "paths": {
     "memo": "winter2027/memos/luminary.md",

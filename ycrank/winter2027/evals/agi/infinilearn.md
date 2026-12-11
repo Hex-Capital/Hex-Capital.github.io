@@ -5,15 +5,15 @@
 
 ### Company case
 
-Infinilearn’s grades 3–9 math RPG uses correct answers to drive combat, crafting, and story progression. Teachers get topic-level reporting, and families can pay for additional controls, reporting, and cosmetics. Building blocks scores zero because the server and school-network constraints described in the memo concern multiplayer gameplay. The memo identifies no AI workload for which Infinilearn supplies a scarce input. Industry enabled by superintelligence also scores zero. The memo’s only explicit AI use concerns the earlier homeschool app. For the current RPG, it identifies no AI-driven reduction in the cost of delivering a learning outcome and no learner group or practice frequency made viable by such a reduction. Both zero scores trigger Pass. (The Idea, Market & Traction, Key Risks)
+Infinilearn delivers supplemental math practice for grades 3–9 through a multiplayer RPG with classroom mastery dashboards. The memo identifies no AI workload that depends on a scarce input Infinilearn supplies, so the building-blocks path scores zero. The enabled-industry path also scores zero. The documented use is a teacher supplementing worksheets and identifying skill gaps. The memo describes no AI-driven change in the cost of reaching mastery or evidence that AI made practice viable for a previously excluded group. (The Idea, Key Risks)
 
-The Steam Early Access release and Alabama provider approval are observable milestones. Infinilearn reports more than 100,000 signups and public-school pilots, and Martinez reported a first paying user. A teacher testimonial describes students completing 100–200 questions at home. These signals support early demand, with repeat paid use and conversion still unverified. The browser and Steam releases demonstrate execution, and Martinez reports testing releases on an older Chromebook. Dependable multiplayer performance on school connections remains open. (Market & Traction, Key Facts, Key Risks)
+A teacher reported that students completed 100–200 questions and said they played at home after classroom use. That supports early classroom demand. The 130,000+ signups and school pilots are company-reported, and Alabama provider approval establishes purchase eligibility. Repeat use and paid conversion remain unverified. Roster-linked mastery histories could make switching harder if teachers rely on them across terms, but retention is unverified and Prodigy already offers a comparable math-game format. (Market & Traction, Defensibility, Key Risks)
 
-Existing math games offer overlapping gameplay and teacher features, which limits durable value capture. Classmate participation could improve the experience through shared quests and trading, but its effect on retention is unmeasured. Premium pricing establishes potential revenue per subscriber. Conversion, hosting, and support costs are missing, so the economics of serving the next paying family remain unverified. (Defensibility, The Idea, Key Facts, Key Risks)
+The shipped RPG and Martinez’s prior game-development experience support seed-stage execution. Screen-reader access to gameplay remains unresolved. Premium list prices establish what families are asked to pay. Realized revenue, conversion and delivery costs are missing, so scale economics receives the default score. (Founders & Team, Market & Traction, Key Risks, Key Facts)
 
 ### Countercase
 
-Free classroom access and play at home could help students practice more often. The teacher testimonial supports that possibility, and the shared game world and teacher dashboard could give schools a reason to adopt a dedicated product even with access to comparable AI. The thesis case would require a further assumption that AI could reduce the cost of individualized practice enough to reach students who previously lacked it at the needed frequency. The memo provides no operating evidence for that assumption, so the Pass gate holds. (The Idea, Market & Traction)
+The strongest AGI case assumes AI could provide individualized corrective feedback inside the game at a frequency teachers could previously neither staff nor afford. The teacher’s account of substantial practice and the roster-linked mastery dashboard suggest a workflow where that feedback could be used. The memo supplies no evidence of an AI implementation, a reduction in teacher time, or a newly served group. The scenario leaves both path scores at zero and triggers the Pass gate. (The Idea, Market & Traction, Defensibility)
 
 ### Dimension Scores
 
@@ -21,8 +21,8 @@ Free classroom access and play at home could help students practice more often. 
 |-----------|-------|
 | Building blocks of superintelligence | 0/50 |
 | Industry enabled by superintelligence | 0/50 |
-| Durable value capture | 4/20 |
-| Customer demand | 9/15 |
+| Durable value capture | 6/20 |
+| Customer demand | 7/15 |
 | Team and execution | 7/10 |
 | Scale economics | 2/5 |
 
@@ -30,4 +30,4 @@ Free classroom access and play at home could help students practice more often. 
 
 ### Decisive diligence question
 
-Can an AI-enabled version of the RPG make regular, effective math practice affordable for a student group that previously lacked access at that frequency? A classroom pilot would change the action to Reach out if it showed that AI lowers the fully loaded cost per student reaching a defined mastery target compared with existing delivery, that the newly eligible students use it repeatedly, and that teachers still choose the RPG and reporting workflow when given access to a comparable standalone model.
+Can AI-enabled feedback in the RPG bring students who currently lack access to frequent individualized practice to a defined mastery threshold within a school’s budget? A representative classroom pilot showing lower fully loaded cost per student reaching that threshold, including teacher review time, and a school choosing to pay for the integrated workflow despite access to a comparable model would change the action to Reach out.

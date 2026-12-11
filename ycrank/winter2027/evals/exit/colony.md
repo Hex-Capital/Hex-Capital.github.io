@@ -5,23 +5,23 @@
 
 ### Company case
 
-Colony’s strongest exit route is a strategic sale to an aerial mapping provider such as Volatus. Volatus already serves mapping customers, and Colony says it controls the aircraft design, sensor integration, flight software, and data processing for its repeat-survey offering. An incumbent could have a reason to buy that capability if owning it lowered the cost of revisiting remote corridors while maintaining survey-grade accuracy. The memo establishes service overlap. The cost advantage and acquisition rationale remain inferences. (The Idea, Defensibility, Market & Traction)
+A strategic sale to a corridor mapping and inspection operator such as Volatus is Colony’s strongest potential liquidity route. The memo documents Volatus’s existing corridor work and Colony’s recruitment for remote sensing and business development. Colony says it controls aircraft design, flight software, sensor integration, and data processing. If that integration lowers the cost per accepted survey kilometer on remote routes, an operator could have a reason to own the system and deploy it across existing contracts. The memo provides no measured savings or buyer interest. (The Idea, Defensibility, Market & Traction, Key Risks)
 
-A paid pilot that maps the same permitted corridor on multiple visits and measures coverage, accuracy, and all-in cost against the incumbent workflow would test that advantage. The memo records Barn Ventures’ first cheque and the CEO’s report of a short prototype flight. Pilot cost, available runway, and certification status remain open. A sale would also depend on transferable aircraft and software rights, any customer data consents, and the holder’s eligibility to participate. The memo supplies no transaction terms or supported independent liquidity route. (Market & Traction, Defensibility, Key Risks, Key Facts)
+The operating milestone is a repeat paid corridor survey on approved routes, with customer-accepted data and measured delivery costs. Barn Ventures’ reported first check and Colony’s hiring give some support to pursuing that test. The CEO’s reported brief Trinity flight leaves commercial survey throughput unverified, and Colony’s 100+ km² per aircraft per day figure is a target. Runway, test cost, and Colony’s route approvals remain unknown. The memo also leaves IP and contract transferability and holder participation rights unverified. (Market & Traction, Key Risks, Defensibility)
 
-Using the shared benchmark, a $500,000 check at a $10 million post-money buys 5% initially, diluted to 3% with no follow-ons. The eight-year objective is $2.5 million in gross cash, requiring about $83.3 million in distributable equity at 3%. The sale cases below are illustrative assumptions. Both assume the holder is eligible to sell the full stake, the waterfall pays pro rata with no senior preference, and all proceeds are paid in cash at closing within eight years. The memo provides no Colony revenue or buyer pricing evidence to support either sale value. (Key Facts, Market & Traction)
+With actual investor terms unavailable, the benchmark assumes a US$500,000 check at a US$10 million post-money valuation, 5% ownership diluted to 3%, and no follow-ons. A 5× gross cash return within eight years requires US$2.5 million to the holder, or about US$83.3 million in distributable equity value at 3%. The sale scenarios below assume all-cash payment within eight years, eligibility to sell the holder’s entire stake, and a pro rata waterfall after net debt and deal adjustments, with no further preference deductions, holdbacks, or rollover.
 
-| Scenario | Proceeds bridge | Holder cash |
-|---|---|---|
-| Modest sale | $40M enterprise value less $5M of net debt and deal adjustments leaves $35M for equity | $1.05M, or 2.1× |
-| Strong sale | $100M enterprise value less $10M of net debt and deal adjustments leaves $90M for equity | $2.70M, or 5.4× |
-| Prolonged private | Continued operations and reinvestment through year eight, with no eligible share purchase or funded payout | $0 realized |
+| Scenario | Cash to holder |
+|---|---|
+| Modest sale | US$40 million enterprise value less US$5 million in net debt and deal adjustments leaves US$35 million in distributable equity. The holder receives US$1.05 million, or 2.1×. |
+| Strong sale | US$100 million enterprise value less US$10 million in net debt and deal adjustments leaves US$90 million in distributable equity. The holder receives US$2.7 million, or 5.4×. At 2.5% ownership, the same deal pays US$2.25 million, or 4.5×. |
+| Prolonged private operation | Continued reinvestment with no eligible share purchase or funded payout yields US$0 in realized proceeds. The memo supplies no evidence of an independent liquidity route. |
 
-Even the strong case falls short if the holder can sell only half the stake. Cash received would fall to $1.35 million, or 2.7×.
+The sale values and deductions are scenario assumptions. The memo gives no Colony revenue, buyer valuation, or transaction economics that would support either price. (Market & Traction, Key Facts)
 
 ### Countercase
 
-An incumbent can already deliver standard terrain models and georeferenced point clouds. It could keep using its existing fleet or contract for collection, leaving little reason to buy Colony. Canada’s lower-risk flight pathway also limits eligible routes to uncontrolled airspace, which could narrow the value of the capability even if the aircraft performs. These are credible risks, but the memo establishes neither a structural closing block nor a supported sale-price range that falls short of the holder’s objective. The Pass gate is untriggered. (Defensibility, Key Risks)
+An operator can already procure recurring aerial capture through FlyGuys or serve corridors with its own mix of crewed and uncrewed platforms, as Volatus does. Volatus also has a multiyear corridor agreement that could limit Colony’s access to some routes. If Colony delivers comparable data at comparable cost, operators could buy survey outputs as needed without acquiring the company. That weakens the case for a purchase price that clears the holder’s hurdle. The memo leaves Colony’s cost advantage and attainable sale price unresolved, so neither a structural block nor inadequate proceeds under the strongest credible route is established. (The Idea, Defensibility, Key Risks)
 
 ### Dimension Scores
 
@@ -29,12 +29,12 @@ An incumbent can already deliver standard terrain models and georeferenced point
 |-----------|-------|
 | Counterparty rationale or source of cash | 12/30 |
 | Plausible investor proceeds | 8/30 |
-| Milestones and capital needed | 9/20 |
+| Milestones and capital needed | 10/20 |
 | Transaction feasibility | 5/10 |
 | Independent alternatives | 2/10 |
 
-**Total Score: 36/100** (Pass)
+**Total Score: 37/100** (Pass)
 
 ### Decisive diligence question
 
-What would an established mapping provider pay to own Colony’s repeat-survey capability after a paid corridor pilot? Measured cost and accuracy results paired with a buyer’s rationale for owning the capability would answer it. A buyer-supported price range that could leave at least $83.3 million for equity under the benchmark holder terms would move the action to Reach out.
+Would the measured economics of a repeat paid survey on approved routes give a corridor operator a reason to acquire Colony at a price that leaves at least US$83.3 million in distributable equity? Customer acceptance and cost per survey kilometer against the incumbent method, paired with a credible operator’s acquisition economics, would move the action to Reach out if they support that hurdle. A successful survey with the purchase economics still unresolved keeps the action at Watch.

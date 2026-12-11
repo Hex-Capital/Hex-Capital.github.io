@@ -5,24 +5,20 @@
 
 ### Company case
 
-Assuming strong initial product-market fit, Tesser can serve developers running parallel coding-agent workloads across markets with the same Git worktree sync, snapshot-based VMs, and localhost port forwarding. Its hosted VMs run in the US. Customer AWS and Linux deployment options broaden access, although buyers that also restrict control-plane data may still face barriers. (The Idea, Key Risks)
+Assuming strong product-market fit with teams running coding agents in parallel, Tesser can serve the same recurring job across markets. Its documented CLI syncs Git worktrees to isolated VMs, routes services back to localhost, and reuses environments in GitHub Actions. Teams with stricter source-handling requirements can keep snapshots in their own AWS account. The October 21 public signup, free credit, and CLI guides give developers a bottom-up path to first use. Tesser publishes paid plans and usage rates, while independent paid activation remains unverified. The two-person team drew 44,000 launch-post views and one favorable user testimonial. Realized revenue, paying-customer growth, and billed production volume remain unknown. (The Idea, Market & Traction, Key Facts, Key Risks)
 
-The public launch post drew 44K views, and Tesser documents direct signup, a CLI quickstart for existing coding agents, and $5 in trial credit. That supports a bottom-up path to first use. Independent conversion to paid use remains unverified. The November 2 launch and December 1 v1.0 release establish timing for the two-person team. Realized revenue and paid production use are unknown, so commercial traction receives the default. (The Idea, Market & Traction, Key Facts)
-
-Monthly plans and metered overages give retained teams room to spend more as parallel worktrees and CI workloads grow. Manifest-based service wiring could encourage repeat use. Expansion offsetting churn is plausible and remains unmeasured. (The Idea, Defensibility, Market & Traction)
-
-For hosted usage beyond included credits, Tesser lists $0.045–$0.29 per awake VM hour. Contribution depends on subtracting compute, storage, networking, and attributable acquisition, onboarding, and support costs. Customer-hosted usage at $0.01 per vCPU-hour shifts compute to customer capacity, giving Tesser a way to reduce its own serving costs. Actual contribution on either path remains uncertain. (The Idea, Key Risks)
+Parallel worktrees and repeat CI runs could drive retained teams into higher monthly tiers as workloads grow. That is an expansion hypothesis. For hosted workloads, contribution starts with revenue earned at $0.045–$0.29 per awake VM-hour, counting included plan credits once, then subtracts compute, idle capacity, snapshot storage, and attributable onboarding and support. Customer-owned compute shifts VM capacity costs to the buyer and leaves Tesser with $0.01 per awake vCPU-hour to cover its incremental costs. This gives Tesser a credible way to scale with less hosted capacity exposure. Contribution at representative workloads remains unverified. (The Idea, Defensibility, Key Risks)
 
 ### Countercase
 
-Launch interest could yield occasional trials if developers can get enough of the workflow from competing tools that already offer snapshot forking, port forwarding, or local sync. Tesser also documents that EC2 capacity and quota refusals can prevent VM creation, which could make routine use unreliable. The structural gate stays open because the memo supports a portable CLI workflow and customer-provided capacity, with no demonstrated unavoidable bottleneck that makes growth infeasible. (Defensibility, Key Risks, The Idea)
+OpenAI and GitHub can absorb some of the same workloads through cloud execution built into their coding products. Tesser’s separate CLI has to earn repeat use through a better workflow, and 23 of 100 default-machine wakes exceeded a 60-second deadline in the December 3 benchmark. If teams need to keep VMs awake to avoid interruptions, hosted contribution could weaken. The structural downside gate clears because the documented workflow is portable and customer-owned compute provides a credible path around hosted capacity constraints. (Key Risks, The Idea)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Global buyer demand | 21/25 |
-| Repeatable acquisition and onboarding | 18/25 |
+| Global buyer demand | 22/25 |
+| Repeatable acquisition and onboarding | 17/25 |
 | Retention economics | 16/20 |
 | Initial traction | 7/20 |
 | Cost economics | 6/10 |
@@ -31,4 +27,4 @@ Launch interest could yield occasional trials if developers can get enough of th
 
 ### Decisive diligence question
 
-Can a v1.0 self-serve cohort generate positive contribution from repeat paid workloads after using its trial credits? Billing and workload records for the same accounts across successive billing periods, paired with attributable acquisition and serving costs, would answer it. A positive result would support advancing diligence. If the cohort fails to show repeat paid contribution, move to Watch.
+Does the first cohort of self-serve paying teams expand its recurring revenue as parallel development and CI workloads grow? Compare the same accounts’ paid invoices across their first two renewals, including downgrades and churn and excluding promotional credits. Expansion that outweighs losses supports Reach out. Flat or contracting cohort revenue would move the action to Watch.

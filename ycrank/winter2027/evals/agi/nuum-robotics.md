@@ -1,19 +1,19 @@
 ﻿# Nuum Robotics -- AGI Evaluation
 
-**Action:** Pass  
+**Action:** Pass
 **Evidence confidence:** Low
 
 ### Company case
 
-Nuum describes a snake-like robot for maintenance inside machinery. The memo documents a browser demo with operator-directed segment bending and a light. It identifies no AI workload that needs Nuum’s product or maintenance input likely to become scarce as AI deployment grows. Aircraft engine maintenance bottlenecks therefore provide no support for the building-blocks path. (*The Idea*, *Market & Traction*)
+Nuum has no supported building-blocks path. Its proposed robot targets maintenance inside machinery, and the memo identifies no AI workload that depends on its output or scarce input it could supply as AI deployment grows. (*The Idea*)
 
-The strongest commercial case is on-wing engine work. Maintenance teams use borescopes for visual checks and disassemble equipment when they cannot reach the required work in place. Those workarounds earn limited demand credit. Nuum’s exhibitor listing shows access to a relevant audience, and the memo documents no Nuum buyer trial, paid deployment, or order. The demo shows manual controls, and the memo gives no evidence of AI-enabled task execution or lower supervision costs that would open a previously uneconomic use. The industry-enabled path also scores zero, triggering Pass. (*The Idea*, *Market & Traction*, *Key Risks*)
+The strongest commercial case is inspecting hard-to-reach aircraft engine components while the engine stays on the wing. Maintenance crews already use borescopes, and incomplete coverage can lead to repeat inspections or engine removal. Nuum’s browser demo shows its proposed approach through manually steered segments and a light. It provides no loaded-arm measurements or evidence that AI reduces specialist supervision or the cost of a successful inspection. The access problem is concrete, but the memo supports no industry-enabled points. (*The Idea*, *Key Risks*)
 
-Asset-specific qualification could make switching harder, but Nuum has no documented qualification or other defensible control, and buyers have competing articulated platforms to consider. The founders’ instrumentation and joint robotics experience supports modest execution credit. Physical maintenance performance remains unverified. The memo provides neither pricing nor delivery-cost data for estimating the economics of the next completed job. These gaps keep confidence low. (*Defensibility*, *Founders & Team*, *Key Risks*, *Key Facts*)
+Repeat inspections and possible engine removal give customer demand limited credit as existing workarounds. The memo reports no Nuum trial or paid deployment. The demo and the founders’ relevant robotics and machine-learning experience support early execution credit. A library of validated access routes is a possible future advantage, and per-job pricing is an inferred model. The memo establishes neither a defensible operating advantage nor a revenue-to-cost bridge for the next job. (*The Idea*, *Defensibility*, *Market & Traction*, *Founders & Team*, *Key Facts*)
 
 ### Countercase
 
-If AI could reduce technician supervision while keeping a tool stable enough to complete a specific on-wing repair, a maintenance provider might be able to perform that repair in place at a cost that makes it routine. GE’s acquisition of an existing snake-arm specialist for on-wing inspection and repair supports the value of physical access. Even with comparable models, buyers would still need hardware and an accepted maintenance procedure. The memo leaves the automation and affordability assumptions untested, so the countercase does not clear the outreach gate. (*The Idea*, *Market & Traction*, *Key Risks*)
+The strongest case for outreach is that AI-assisted steering could reduce specialist time enough to make on-wing inspection routine for jobs that currently escalate to engine removal. The memo describes a separate in-engine robotic coating repair demonstration, which supports the plausibility of physical access. Even with comparable AI available to buyers, the job would still require capable hardware, tooling, and an acceptable maintenance procedure. The unresolved question is whether AI adds enough to what a manually steered arm can do. The demonstration leaves that question open for Nuum, so both paths remain at zero and the Pass gate applies. (*The Idea*, *Market & Traction*, *Key Risks*)
 
 ### Dimension Scores
 
@@ -30,4 +30,4 @@ If AI could reduce technician supervision while keeping a tool stable enough to 
 
 ### Decisive diligence question
 
-Can a maintenance provider show in a representative pilot that AI-assisted Nuum operation makes one repair that normally requires teardown economically viable on-wing? Move to Reach out if the pilot completes the repair under an accepted procedure and shows that AI assistance lowers the fully loaded cost per successful repair below the provider’s adoption threshold, accounting for technician time, retries, and downtime and comparing against manual operation and teardown. (*The Idea*, *Key Risks*)
+Can AI-assisted steering make a specific on-wing inspection viable for a maintenance operator whose current borescope workflow would escalate the job? Move to Reach out if an operator-witnessed test meets that operator’s coverage and tooling requirements and shows that AI assistance, compared with manual steering of the same arm, lowers the cost per accepted inspection below the operator’s threshold after supervision, setup, and retries. Otherwise, retain Pass. (*The Idea*, *Key Risks*)

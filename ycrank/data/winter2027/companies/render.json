@@ -5,14 +5,14 @@
   "metadata": {
     "website": "https://tryrender.ai/",
     "yc_page": "https://www.ycombinator.com/companies/render",
-    "batch": "Winter 2027",
+    "batch": "Winter 2027 ([YC directory](https://www.ycombinator.com/companies/render))",
     "industry": "B2B / B2B -> Marketing",
-    "team_size": "3",
+    "team_size": "3 ([YC directory](https://www.ycombinator.com/companies/render))",
     "founder_count": "1",
     "location": "San Francisco, CA, USA",
     "tags": "B2B, Marketing, Advertising, AI",
     "yc_partner": "Ankit Gupta",
-    "emails": "support@tryrender.ai (customer support and privacy requests, [Render Privacy Policy](https://tryrender.ai/privacy))"
+    "emails": "support@tryrender.ai (customer support, privacy requests and legal notices, [Render Help](https://tryrender.ai/help/problems), [Privacy Policy](https://tryrender.ai/privacy), [Terms](https://tryrender.ai/terms))"
   },
   "tags": [
     "B2B",
@@ -21,35 +21,35 @@
     "AI"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-03T23:56:37.296Z",
+  "memoGeneratedAt": "2026-12-11T17:29:01.140Z",
   "evalScores": {
     "agi": {
-      "score": 38,
+      "score": 35,
       "maxScore": 150,
       "tier": "Pass"
     },
     "hypergrowth": {
-      "score": 75,
+      "score": 76,
       "maxScore": 100,
       "tier": "Invest"
     },
     "exit": {
-      "score": 43,
+      "score": 44,
       "maxScore": 100,
       "tier": "Pass"
     }
   },
   "consolidatedScores": {
-    "AGI": 38,
-    "HG": 75,
-    "EXIT": 43
+    "AGI": 35,
+    "HG": 76,
+    "EXIT": 44
   },
   "consolidatedAvg": 47.78,
   "consolidatedRank": 2,
   "traction": {
     "tractionRank": 1,
-    "tractionScore": 98,
-    "tractionReason": "$2M ARR, 1,200+ paying businesses, 50% monthly growth"
+    "tractionScore": 99,
+    "tractionReason": "$2M ARR, 1,200+ paying businesses, 50% monthly ARR growth"
   },
   "paths": {
     "memo": "winter2027/memos/render.md",

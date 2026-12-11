@@ -5,34 +5,32 @@
 
 ### Company case
 
-A strategic acquisition by a connector or embedded-tools vendor is the strongest supported route. Molex’s MiniMix already serves a robotics use case that combines power and signals. SPITA describes SPARC as a configurable backplane with plug-in cards and schematic export. If that workflow saves robotics teams time and wins repeat use, owning it could give a vendor an earlier role in customers’ hardware designs and help it sell components into production. That buyer rationale is an inference. The memo records adjacent products and a whole-company acquisition of Molex, whose scope makes it a poor pricing benchmark for SPARC. (The Idea; Market & Traction)
+A strategic acquisition by a robotics component supplier such as NXP is the strongest supported route. The memo records NXP’s investment in validated robotics reference designs and a modular SDK. SPITA describes SPARC as a programmable backplane that imports KiCad pin definitions, reroutes signals in software, and checks electrical conflicts before applying changes. A supplier could use that workflow to help customers integrate its components and adopt its reference designs faster. The economic benefit and any buyer interest remain unverified. (The Idea, Defensibility, Key Risks)
 
-The founders reported prototypes for power delivery, shielding, and basic high-speed routing. The integrated design remained conceptual, with switch pin count limiting routing density. A paid robotics pilot that takes an integrated prototype through production-board handoff and measures time saved is a plausible next milestone given the founders’ hardware experience. Integration, board builds, and validation require capital. The reported $500,000 funding entry has an unverified close, and the pilot budget and schedule are unknown. Commercial rights to the academic work and investor transfer terms are also unverified. The memo provides no evidence of an independent route to holder liquidity. (Defensibility; Key Risks; Founders & Team; Market & Traction)
+A repeat paid deployment is a plausible seed-stage milestone. SPITA announced January 2027 availability and listed four starter cards in stock. Its limited bench tests reported 400 Mb/s over one hop and 200 Mb/s over three, with 1 Gb/s still a design target. Those results support testing with a robotics customer. The memo gives no paid deployment, pilot budget, or runway to establish how much capital or time that milestone requires. It also gives no deal price, transfer terms, or evidence of an independent liquidity route. (Market & Traction, Key Risks, Key Facts)
 
-**Proceeds bridge.** The benchmark assumes a $500,000 check at a $10 million post-money valuation, 5% starting ownership diluted to 3%, and no follow-ons. The 5× objective requires $2.5 million in gross cash within eight years, or about $83.3 million in distributable equity at 3%. For both sale cases below, assume $10 million in net debt and deal deductions, an eligible holder selling the full stake, a pro rata waterfall with no senior preference diversion, and all cash received within eight years. The sale values are illustrative assumptions. The memo leaves realizable pricing and actual deal and holder terms unverified. (Market & Traction; Key Facts)
+The proceeds bridge uses the benchmark $500,000 check at a $10 million post-money valuation, diluted from 5% to 3% with no follow-ons. A 5× gross cash return within eight years requires $2.5 million to the holder, or about $83.3 million in distributable equity value. The sale prices below are scenario assumptions. Both sale cases assume an eligible holder sells the entire stake for cash within eight years, with no net debt, deal deductions, or senior claims reducing the pro rata payout.
 
-| Scenario | Enterprise-to-equity bridge | Gross cash to holder |
-|---|---|---|
-| Modest sale | $40M enterprise value less $10M in deductions = $30M distributable equity | $900K (1.8×) |
-| Strong sale | $100M enterprise value less $10M in deductions = $90M distributable equity | $2.7M (5.4×). Selling 80% of the stake would yield $2.16M (4.32×). |
-| Prolonged private | Continued operation with cash reinvested and no eligible share purchase or payout | $0 realized within eight years |
+- **Modest sale.** At $30 million in enterprise value, $30 million reaches equity and the holder receives $900,000, or 1.8×.
+- **Strong sale.** At $100 million in enterprise value, $100 million reaches equity and the holder receives $3 million, or 6×. If net debt and deal deductions reduce distributable equity by $20 million, the holder receives $2.4 million, or 4.8× under the same waterfall.
+- **Prolonged private.** Continued operation with cash reinvested and no eligible share purchase or funded payout yields zero realized proceeds within eight years.
 
 ### Countercase
 
-A strategic buyer may find it cheaper to extend an existing module ecosystem or serve customers with fixed-pin hybrid connectors. SPARC’s routing-density constraint and the layout and validation work that remains after schematic export could further narrow the use cases where ownership has value. The memo leaves both the value of that workflow to buyers and the attainable sale price unresolved. The evidence does not establish a ready substitute for the full workflow, a structural closing block, or a price ceiling below the holder’s hurdle. Watch therefore fits the specific gap in buyer economics. (Defensibility; Key Risks; The Idea)
+SPARC could save time during prototyping while capturing little value after customers export schematics and move to custom production boards. A supplier such as NXP could also keep improving its own reference designs, weakening the reason to buy SPARC. Together, those risks make a sale below the proceeds hurdle plausible. The memo establishes neither a structural block nor a credible sale-price ceiling below the hurdle, so the Pass gate does not trigger. (The Idea, Key Risks)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Counterparty rationale or source of cash | 14/30 |
+| Counterparty rationale or source of cash | 12/30 |
 | Plausible investor proceeds | 8/30 |
 | Milestones and capital needed | 10/20 |
 | Transaction feasibility | 5/10 |
 | Independent alternatives | 2/10 |
 
-**Total Score: 39/100** (Pass)
+**Total Score: 37/100** (Pass)
 
 ### Decisive diligence question
 
-Would a strategic buyer value ownership of SPARC enough to support a sale that clears the holder’s cash hurdle? A paid robotics pilot measuring savings through production handoff, paired with buyer feedback that translates those savings into an acquisition price range, would answer it. Move to Reach out if that range credibly clears roughly $93.3 million in enterprise value under the modeled deductions and full-stake cash sale. Move to Pass if the evidence puts the strongest credible route materially below the holder’s objective.
+Can a paid pilot show enough repeatable integration savings across a robotics supplier’s customer programs to justify owning SPARC at a price that could clear the holder’s proceeds hurdle? Supplier-validated time and cost savings against its existing reference-design workflow, together with a credible estimate of how broadly it could deploy SPARC, would move the action to Reach out if the economics support that price.

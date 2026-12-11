@@ -5,36 +5,36 @@
 
 ### Company case
 
-A strategic acquisition by a coding-agent platform is the strongest supported route. Dori documents a workflow that coordinates Claude Code and Codex sessions and retains user corrections as reviewable notes. Its public repository had 295 stars and 73 forks, and one user reported using Dori to run parallel engineering tasks, review changes, and deploy to production. OmO’s 71.4K stars and referral link to Dori give a buyer a potential distribution channel. The acquisition rationale is an inference: a platform could buy Dori to gain a cross-agent coordination layer and reach OmO developers. The memo provides no measured workflow savings or buyer interest. (The Idea, Defensibility, Market & Traction)
+A strategic sale to a developer-tools platform is the strongest supported route. Dori’s documented ability to coordinate Claude Code and Codex across user-connected machines could give a buyer a way to serve developers who work across agent ecosystems. OmO’s 71.5K GitHub stars and 5.9K forks show an established distribution channel. Dori’s earlier 18K waitlist signups are company-reported, and its companion repository had 295 stars. The memo also records the acquisition of Cursor, an adjacent deal with no disclosed price in the memo to anchor Dori’s proceeds. (*The Idea*, *Defensibility*, *Market & Traction*)
 
-A plausible next milestone is a 90-day paid pilot across several engineering teams that shows sustained weekly use and measures the time engineers spend coordinating and reviewing parallel jobs. The reported production use and existing waitlist make a pilot plausible. The sole-founder team, undisclosed pricing, and company-documented gaps in the public harness leave the capital and time needed to support multiple paying teams uncertain. Buyer access to the production components and continuity of third-party model access would also need verification. (The Idea, Market & Traction, Founders & Team, Key Risks)
+A paid production pilot could test whether Dori cuts human review time while maintaining verified task completion against native agents. Kim’s record building OmO and the disclosed YC backing make the test plausible, with pilot funding and runway unverified. Dori’s separate commercial licensing terms make an IP sale plausible, subject to verifying company ownership of the relevant assets and continuity of provider access after a sale. The memo supplies no evidence of an independent liquidity route. (*Founders & Team*, *Market & Traction*, *The Idea*, *Key Risks*)
 
-With actual terms unavailable, the benchmark assumes a $500,000 check at a $10 million post-money valuation, 5% starting ownership diluted to 3%, and no follow-ons. The holder needs $2.5 million in gross cash within eight years, which requires about $83.3 million in distributable equity value under a full pro rata payout. The cases below are illustrative. Both sales assume $10 million in combined net debt and deal deductions, no preference or other senior equity claims, and an eligible holder selling the entire stake for cash within the horizon.
+The benchmark is a $500,000 check at a $10 million post-money valuation, with 5% ownership diluted to 3%, no follow-ons, and a $2.5 million gross cash objective within eight years. That requires about $83.3 million in distributable equity value. For illustration, both sale scenarios assume an all-cash close by year eight, $10 million in net debt and deal adjustments, and a fully eligible holder selling the entire diluted stake pro rata with no further preference deductions.
 
-| Scenario | Proceeds bridge | Holder cash |
-|---|---|---|
-| Modest strategic sale | $50M enterprise value less $10M leaves $40M in distributable equity | $1.2M (2.4×) |
-| Strong strategic sale | $120M enterprise value less $10M leaves $110M in distributable equity | $3.3M (6.6×). Selling only half the stake at that price yields $1.65M (3.3×). |
-| Prolonged private operation | Available cash is reinvested, with no sale, eligible secondary, or funded payout within eight years | $0 realized |
+| Scenario | Distributable equity | Holder cash |
+|---|---:|---:|
+| Modest sale at $50M enterprise value | $40M | $1.2M (2.4×) |
+| Strong sale at $100M enterprise value | $90M | $2.7M (5.4×) |
+| Prolonged private operation with cash reinvested | No distribution | $0 |
 
-The memo gives no basis for underwriting either sale price or assigning value to an independent liquidity route. (The Idea, Market & Traction, Key Facts)
+At the strong-case price, a sale limited to half the holder’s stake would yield $1.35 million at the same per-share price. The sale values are illustrative assumptions. The memo provides no transaction economics or holder terms that support either price or establish eligibility. (*Market & Traction*, *Key Facts*)
 
 ### Countercase
 
-Cognition already offers overlapping chat-triggered delegation through Devin Automations. A platform could extend its own integrations and assign little value to Dori’s workflow memory or OmO distribution. Dori was still waitlisted, and the memo records one production-use testimonial with no measured retention or savings. That leaves strategic willingness to pay unproven, but it does not establish a structural closing block or show that the strongest credible route would leave the holder materially short. The gap supports Watch. (Defensibility, Market & Traction, Key Risks)
+Claude Code already offers native agent teams, and Cursor already accepts delegated tasks from Slack, Teams, and GitHub. A buyer could conclude that its own tools cover enough of Dori’s workflow to make an acquisition unnecessary. Anthropic’s earlier restrictions disrupted OmO, and the memo provides no paid retention or measured workflow gains to show what a buyer would gain by owning Dori. This supports Watch. The evidence leaves a resolvable buyer-value gap and does not establish a structural closing block or a credible price ceiling below the proceeds hurdle. (*Defensibility*, *Key Risks*, *Key Facts*)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Counterparty rationale or source of cash | 15/30 |
+| Counterparty rationale or source of cash | 14/30 |
 | Plausible investor proceeds | 8/30 |
 | Milestones and capital needed | 11/20 |
-| Transaction feasibility | 5/10 |
+| Transaction feasibility | 6/10 |
 | Independent alternatives | 2/10 |
 
 **Total Score: 41/100** (Pass)
 
 ### Decisive diligence question
 
-What would a coding-agent platform pay to own Dori if a paid pilot showed sustained team use and measurable coordination savings? A buyer-side indication tied to those results would move the action to Reach out if its price range and cash terms could credibly deliver $2.5 million to the benchmark holder after deal deductions and the waterfall. If credible buyer pricing showed a material shortfall across the strongest supported route, the action would move to Pass.
+Can Dori’s incremental value over native agents support a strategic sale that leaves at least $83.3 million in distributable equity within eight years? A retained, paying production cohort with measured review-time savings at comparable completion quality would establish the workflow benefit. Move to Reach out if a plausible buyer’s economics translate that benefit into a price range that clears the holder’s hurdle. A supported ceiling below it would trigger Pass.

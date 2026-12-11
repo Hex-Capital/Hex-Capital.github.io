@@ -5,34 +5,36 @@
 
 ### Company case
 
-The strongest route is a strategic acquisition by a writing platform such as Superhuman. Opsis describes a Mac and Windows product that uses searchable cross-app work history to make source-linked suggestions at the cursor. A buyer could use that capability to reduce the time its users spend retrieving details while drafting. The founder reports 65 ms for context extraction, but the memo supplies no end-to-end latency, measured workflow savings, or buyer interest. (The Idea, Defensibility, Market & Traction, Key Risks)
+The strongest route is a strategic acquisition by a desktop productivity platform such as Superhuman. Opsis’s Mac and Windows launch is documented in the memo. The company describes a product that retrieves details from connected tools and saved work sessions as users type. Owning that capability could help a buyer turn an existing drafting product into a tool that also finds the right price, date, or link without an app switch. Opsis reports 65 ms per screen and a $2,500 saving per million screens against its own baseline. Those figures suggest a potential integration benefit. The economic value to a buyer remains unmeasured. (The Idea, Defensibility, Market & Traction)
 
-Opsis has direct installers and founder-led onboarding, which give the team a way to test the acquisition thesis in a paid sales or support deployment. Sustained use and measured time savings against the incumbent would make the case more credible. The memo gives no current retention, paid adoption, or budget for that test. An in-house context model gives a buyer an identifiable software asset. IP ownership, rights to transfer or continue using work history, and continued access to OS accessibility features would need verification. The memo supports no independent liquidity route. (The Idea, Defensibility, Market & Traction, Key Facts, Key Risks)
+A paid team pilot could measure whether connected context saves time after accounting for wrong or corrected suggestions. The live desktop product, one company-reported annual-plan customer, and reported weekly beta use support attempting that test with limited incremental capital. The memo gives no beta cohort size, retention data, funding amount, or runway. The product’s data policies describe consent for current use. An acquisition would still require diligence on IP ownership, integration rights, and any consents needed to carry over work-history data. The memo provides no transaction-specific evidence on those points or on holder participation, and no evidence of a separate liquidity route. (Market & Traction, Key Risks)
 
-Using the shared benchmark, a $500,000 check at a $10 million post-money valuation starts at 5% ownership and dilutes to 3% with no follow-ons. The eight-year 5× objective requires $2.5 million in cash, or about $83.3 million in distributable equity value. The sale scenarios assume a full cash acquisition within eight years, holder eligibility, and a pro rata waterfall with no preference leakage or deferred consideration.
+The shared benchmark assumes a $500,000 check at a $10 million post-money valuation, 5% initial ownership diluted to 3%, and no follow-ons. The eight-year objective is $2.5 million in gross cash, requiring about $83.3 million in distributable equity at 3%. The sale scenarios below are illustrative. Both assume a close within eight years, no excess cash added, an eligible sale of the holder’s entire stake for cash at closing, and a pro rata waterfall with no senior preference, escrow, or earnout withholding proceeds.
 
-- **Modest sale.** At an assumed $30 million enterprise value with no net debt or deal deductions, the holder receives $900,000, or 1.8×.
-- **Strong sale.** At an assumed $100 million enterprise value, $10 million in net debt and deal deductions leaves $90 million in distributable equity and $2.7 million for the holder, or 5.4×. With $20 million in deductions, proceeds fall to $2.4 million, or 4.8×.
-- **Prolonged private operation.** With cash reinvested and no eligible share sale or distribution within eight years, the holder realizes $0.
+| Scenario | Proceeds bridge | Cash to holder |
+|---|---|---|
+| Modest sale | $30 million enterprise value less $5 million in assumed debt and deal adjustments leaves $25 million for equity. | $750,000, or 1.5× |
+| Strong sale | $100 million enterprise value less $10 million in assumed debt and deal adjustments leaves $90 million for equity. | $2.7 million, or 5.4×. At 2% ownership, proceeds fall to $1.8 million. |
+| Prolonged private | Opsis reinvests available cash through year eight, with no funded distribution or eligible share sale. | $0 realized |
 
-The sale values are sensitivities. The memo gives no transaction price, buyer economics, or holder terms that support either valuation. (Market & Traction, Key Facts)
+The memo supplies no buyer economics or transaction prices that support either sale value. The strong case shows what would clear the hurdle and how dilution could erase the margin. Plausible investor proceeds therefore stays at the absent-evidence default.
 
 ### Countercase
 
-Superhuman Go already offers in-line assistance and app connectors, and Cotypist already ships system-wide autocomplete on Mac. A strategic buyer may be able to reproduce enough of the workflow internally. Employer restrictions on cloud processing could also limit where Opsis can demonstrate the value of its work history. These facts weaken the case for an acquisition premium. The Pass gate remains untriggered because the memo establishes neither a structural closing block nor a credible ceiling on holder proceeds. (Defensibility, Market & Traction, Key Risks)
+A platform could extend its own drafting tools and bypass an acquisition. Superhuman Go already offers cross-app drafting, and Cotypist and Lightkey ship local inline prediction. Opsis’s connected work history is the strongest reason to buy, but its effect on retention is unmeasured, and external processing of workplace content can limit adoption. This weakens the case for a price that clears the hurdle. The memo does not establish a structural closing block or materially inadequate proceeds under the strongest credible route, so the Pass gate is open for reassessment as evidence develops. (Defensibility, Market & Traction, Key Risks)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Counterparty rationale or source of cash | 11/30 |
+| Counterparty rationale or source of cash | 13/30 |
 | Plausible investor proceeds | 8/30 |
-| Milestones and capital needed | 9/20 |
-| Transaction feasibility | 6/10 |
+| Milestones and capital needed | 10/20 |
+| Transaction feasibility | 5/10 |
 | Independent alternatives | 2/10 |
 
-**Total Score: 36/100** (Pass)
+**Total Score: 38/100** (Pass)
 
 ### Decisive diligence question
 
-Would a strategic buyer value Opsis’s cross-app work history enough to support at least $83.3 million in distributable equity within eight years? A paid deployment showing sustained time savings over the buyer’s existing tools, paired with a buyer-side build-versus-buy analysis that supports clearing the hurdle after deal deductions, would move the action to Reach out. A supported price ceiling that leaves the holder materially short would move it to Pass.
+Would Opsis’s connected-context capability save enough time over an adjacent platform’s existing drafting tools to justify an acquisition that clears the holder’s proceeds hurdle? A paid team pilot measuring net time saved after corrections, paired with a prospective buyer’s assessment of the cost and time to build equivalent functionality, would answer it. A buyer-supported range above $83.3 million in distributable equity under the benchmark terms would move the action to Reach out.

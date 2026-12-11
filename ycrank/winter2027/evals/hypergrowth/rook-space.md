@@ -5,15 +5,13 @@
 
 ### Company case
 
-Rook describes its product as an optical ground station for satellite laser downlink. Assuming strong fit with Earth-observation operators whose radio links constrain imagery retrieval, the same receiving design could serve the same recurring job for operators in multiple markets. Access depends on compatible spacecraft terminals. The memo leaves Rook’s supported interfaces and the work needed to onboard another mission unclear. (The Idea, Key Risks)
+Rook says it is developing Earth-based optical ground stations for satellite laser downlink. Assuming strong product-market fit with an initial Earth observation or constellation operator, receiving large data volumes is a recurring job that plausibly transfers across markets. The receiver design could be reusable, and the memo documents optical ground deployments or tests in Chile and Western Australia by an incumbent. Rook’s own link performance, terminal compatibility, and site requirements remain unverified. (The Idea, Defensibility, Key Risks)
 
-In a **downlink-access scenario**, operators could pay for repeated passes and spend more as their imagery workloads grow. That depends on Rook charging for access and making additional passes billable. The memo gives no Rook pricing, onboarding flow, or repeat customer usage. Incremental contribution would depend on revenue from additional passes after mission onboarding, station operations, and any added capacity needed to maintain availability through cloud cover. The memo gives no measured inputs for that comparison. (The Idea, Defensibility, Key Risks)
-
-The memo records a November 2026 YC directory listing and identifies two active founders. Commercial launch timing, revenue status, paying customers, and paid production volume are unknown, so the pace of adoption cannot be assessed. (Market & Traction, Founders & Team, Key Facts)
+One plausible growth path is to add standardized receivers at existing gateways and sell recurring downlink capacity. Under that scenario, an operator could spend more as its downlink volume grows, while multiple operators could share station capacity. The memo documents an email inquiry channel, an accelerator listing, and newsletter coverage. It leaves purchase and onboarding, billing, commercial uptake, and incremental contribution unestablished. Those gaps leave the growth mechanism plausible and the evidence confidence Low. (The Idea, Market & Traction, Key Facts, Key Risks)
 
 ### Countercase
 
-Even with strong demand, spacecraft compatibility could make each mission an engineering project, and cloud cover could require additional stations before Rook can reliably sell more passes. The memo establishes both dependencies. Whether mission onboarding requires bespoke work and whether station capacity must grow in proportion to revenue remain open. The structural downside gate stays open. (Defensibility, Key Risks)
+Weather and terminal compatibility could force Rook to add geographically dispersed stations and perform custom integration as it adds customers. If delivery requires dedicated capacity and engineering for each operator, growth could consume capital and labor in proportion to revenue. Incumbents already have gateway access and can buy optical equipment. The structural downside gate remains open because the memo leaves room for shared capacity and reusable integrations through existing gateways. (Defensibility, Key Risks)
 
 ### Dimension Scores
 
@@ -29,4 +27,4 @@ Even with strong demand, spacecraft compatibility could make each mission an eng
 
 ### Decisive diligence question
 
-Can Rook serve a second independent Earth-observation operator in another market on the same station design, using a standard terminal interface, and earn positive incremental contribution on repeat paid passes? Production records showing repeat billing, onboarding effort, and contribution after station operations and any added capacity would answer it. A successful deployment would support Reach out if the resulting evidence lifts the score to at least 65 and confidence to Medium or higher. Evidence that bespoke integration or added capacity makes faster growth uneconomic without a credible improvement lever would move the action to Pass.
+Can Rook serve a second paying operator in another market through an existing gateway using the same station design and a repeatable terminal setup? Recurring invoices and deployment records showing positive contribution after integration, operations, and added capacity would warrant rescoring for Reach out if the score reaches 65 and confidence reaches Medium. Evidence that each operator requires bespoke engineering and dedicated capacity, with no credible way to reduce those costs, would change the action to Pass.

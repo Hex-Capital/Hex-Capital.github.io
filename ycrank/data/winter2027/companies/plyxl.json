@@ -7,12 +7,12 @@
     "yc_page": "https://www.ycombinator.com/companies/plyxl",
     "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/plyxl))",
     "industry": "B2B / B2B -> Operations",
-    "team_size": "4",
+    "team_size": "4 ([Y Combinator](https://www.ycombinator.com/companies/plyxl))",
     "founder_count": "4",
     "location": "San Francisco, CA, USA",
     "tags": "B2B, Manufacturing, Enterprise, AI",
     "yc_partner": "Harshita Arora",
-    "emails": "nirmay@plyxl.com, CEO ([Company Launch Tracker, Nov 2026](https://companylaunchtracker.substack.com/p/company-launch-tracker-123)); nirek@plyxl.com, CTO ([LinkedIn, via search snippet](https://ca.linkedin.com/in/nirekshetty)); team@plyxl.com, shared contact and privacy inbox ([Plyxl Privacy, Nov 2026](https://plyxl.com/privacy))"
+    "emails": "nirmay@plyxl.com — Nirmay Singh, CEO ([Company Launch Tracker, Nov 2026](https://companylaunchtracker.substack.com/p/company-launch-tracker-123)), nirek@plyxl.com — Nirek Shetty, CTO ([LinkedIn, via search snippet](https://ca.linkedin.com/in/nirekshetty)), shettynirek@gmail.com — Chrome extension developer contact ([Chrome Web Store](https://chromewebstore.google.com/detail/plyxl-for-chrome/gmakeijflnfbohmfobjjfnfoinpfkcil)), seanmitchcrev@gmail.com — Mitchell Crevier’s published contact ([founder website](https://mitchellcrevier.com/)), team@plyxl.com — shared inbox ([Plyxl Privacy](https://plyxl.com/privacy))"
   },
   "tags": [
     "B2B",
@@ -21,35 +21,35 @@
     "AI"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-04T00:03:49.934Z",
+  "memoGeneratedAt": "2026-12-11T17:37:38.880Z",
   "evalScores": {
     "agi": {
-      "score": 34,
+      "score": 35,
       "maxScore": 150,
       "tier": "Pass"
     },
     "hypergrowth": {
-      "score": 42,
+      "score": 39,
       "maxScore": 100,
       "tier": "Pass"
     },
     "exit": {
-      "score": 37,
+      "score": 35,
       "maxScore": 100,
       "tier": "Pass"
     }
   },
   "consolidatedScores": {
-    "AGI": 34,
-    "HG": 42,
-    "EXIT": 37
+    "AGI": 35,
+    "HG": 39,
+    "EXIT": 35
   },
-  "consolidatedAvg": 33.89,
-  "consolidatedRank": 18,
+  "consolidatedAvg": 32.44,
+  "consolidatedRank": 17,
   "traction": {
-    "tractionRank": 18,
-    "tractionScore": 40,
-    "tractionReason": "Developing its quoting calculator with its first manufacturing shops"
+    "tractionRank": 22,
+    "tractionScore": 18,
+    "tractionReason": "Current ERP pricing published, with no disclosed users or pilots"
   },
   "paths": {
     "memo": "winter2027/memos/plyxl.md",

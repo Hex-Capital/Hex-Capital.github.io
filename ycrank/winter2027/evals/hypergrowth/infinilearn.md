@@ -1,32 +1,34 @@
 ﻿# Infinilearn -- Hypergrowth Evaluation
 
 **Action:** Watch  
-**Evidence confidence:** Medium
+**Evidence confidence:** Low
 
 ### Company case
 
-Assuming strong initial product-market fit, Infinilearn’s best growth path runs from free classroom adoption to paid family subscriptions. The browser RPG pairs recurring math practice for grades 3–9 with game progression and progress dashboards. The same product could plausibly serve families and teachers in markets where its language and math content fit. Curriculum alignment and student privacy requirements make district adoption more uncertain. (The Idea, Market & Traction, Key Risks)
+Assuming strong product-market fit with families seeking supplemental math practice, Infinilearn could reuse its browser RPG, problem-solving mechanics, and parent dashboard in other markets. The family plan offers a plausible route independent of school procurement. The extent of grade-level content changes is uncertain, and classroom expansion adds privacy obligations for school-linked student records. (The Idea, Key Risks)
 
-Classroom join codes give students a low-friction way to start. The founder reported teacher referrals and students bringing the game home to parents. Published Premium pricing establishes a paid offer, while the memo leaves independent checkout unverified and documents some founder-led teacher recruitment. The company reported 50,000+ signups in October and 100,000+ in December. The founder reported a first paying RPG user in March. The signup growth supports the distribution case, while the commercial evidence establishes only an early sale and leaves the paid growth rate unknown. (The Idea, Founders & Team, Market & Traction, Key Facts)
+Classroom join codes give teachers a reusable way to introduce the game. The founder reports referrals from teachers and students to families, and one teacher reported that students continued playing at home. These signals support a bottom-up route to first use. The memo leaves open whether families typically complete Premium checkout independently and how much founder effort it takes to start new classrooms. (The Idea, Market & Traction)
 
-Regular practice, game progress, and parent reporting give families reasons to renew Premium at $9.99 monthly or $59.99 annually. The memo shows a single paid tier with no clear way for retained families to increase spending enough to offset churn. For an annual-plan scenario, roughly $5 in monthly revenue per paying family must cover the incremental hosting and support for that family and its share of the free users who feed the channel. Referrals and join codes could reduce recruitment and activation effort. The founder identified multiplayer capacity as a constraint, and conversion and serving costs remain unmeasured in the memo. (The Idea, Key Risks)
+Premium’s $9.99 monthly and $59.99 annual plans give families a recurring way to pay for practice controls and progress trends. Saved mastery and quest history give students a reason to return. The listed plan offers no documented way for a family’s bill to grow with usage, so expansion has little demonstrated room to offset churn. The company reported signups rising from 50,000+ in October to 130,000+ in December 2026. That establishes a reported adoption trajectory. Realized revenue, paying-customer counts, and pre-revenue status are unknown, so commercial traction receives the rubric default. (The Idea, Defensibility, Market & Traction, Key Facts)
+
+For a monthly Premium family, incremental contribution starts at $9.99. A cost scenario would subtract payment fees, multiplayer hosting, support, and the attributable cost of acquiring and serving the free users who feed conversion. The memo supplies no operating inputs to estimate those costs or show how contribution changes with volume, so cost economics receives the rubric default. (The Idea, Key Facts)
 
 ### Countercase
 
-The full free game and classroom dashboards may satisfy most families and teachers even when students use the product regularly. If few families pay for extra controls, reporting, or cosmetics, more classroom adoption could increase server load faster than subscription revenue. The structural downside gate stays open because the memo supports a reusable browser and join-code flow and gives too little cost evidence to conclude that serving more users is economically infeasible. (The Idea, Market & Traction, Key Risks)
+The free classroom channel may generate substantial play while yielding too few paying families to cover the cost of serving them. All story zones and basic parent reports are free, and the founder’s in-person teacher pitches may be harder to scale than classroom join codes. The structural downside gate stays open because the documented pitches do not establish a required sales step, and the memo gives no evidence that the family route requires bespoke rebuilding by market or unavoidable uneconomic delivery. (The Idea, Market & Traction, Key Facts)
 
 ### Dimension Scores
 
 | Criterion | Score |
 |-----------|-------|
-| Global buyer demand | 16/25 |
-| Repeatable acquisition and onboarding | 17/25 |
-| Retention economics | 12/20 |
-| Initial traction | 8/20 |
-| Cost economics | 5/10 |
+| Global buyer demand | 13/25 |
+| Repeatable acquisition and onboarding | 16/25 |
+| Retention economics | 13/20 |
+| Initial traction | 7/20 |
+| Cost economics | 4/10 |
 
-**Total Score: 58/100** (Neutral)
+**Total Score: 53/100** (Neutral)
 
 ### Decisive diligence question
 
-Can classroom referrals produce sustained growth in paying families at positive incremental contribution? Successive comparable cohorts showing steep growth in families who upgrade independently and continue paying, with subscription revenue covering attributable recruitment, hosting, and support across free and paid users, would move the action to Reach out.
+Can the classroom-to-family referral channel produce sustained paid growth in a second market using the current game with bounded curriculum changes? A rollout with minimal staff assistance, steep growth in paying Premium families across comparable periods, and positive incremental contribution after attributable free-user costs would move the action to Reach out.

@@ -5,14 +5,14 @@
   "metadata": {
     "website": "https://melso.ai",
     "yc_page": "https://www.ycombinator.com/companies/melso",
-    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/melso))",
+    "batch": "Winter 2027",
     "industry": "B2B / B2B -> Finance and Accounting",
     "team_size": "4",
     "founder_count": "1",
     "location": "Barcelona, CT, Spain",
     "tags": "Fintech, SaaS, AI",
     "yc_partner": "Gustaf Alstromer",
-    "emails": "albert@salgueda.com, CEO ([founder website](https://albertsalgueda.com/)), hello@melso.ai, Partner API ([Melso API](https://melso.ai/api)), melso@melso.ai, general contact ([Melso’s Trustpilot profile](https://es.trustpilot.com/review/melso.ai)), privacy@melso.ai, privacy ([Privacy Policy](https://melso.ai/privacy)), legal@melso.ai, legal ([Terms](https://melso.ai/terms))"
+    "emails": "albert@salgueda.com ([Albert Salgueda’s website](https://albertsalgueda.com/), founder), hello@melso.ai ([Melso API](https://melso.ai/en/api), partner access), melso@melso.ai ([Melso’s Trustpilot profile](https://es.trustpilot.com/review/melso.ai), general contact), legal@melso.ai ([Melso Terms](https://melso.ai/en/terms), legal), privacy@melso.ai ([Melso Privacy Policy](https://melso.ai/en/privacy), privacy)"
   },
   "tags": [
     "Fintech",
@@ -20,7 +20,7 @@
     "AI"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-03T23:58:13.597Z",
+  "memoGeneratedAt": "2026-12-11T17:31:12.094Z",
   "evalScores": {
     "agi": {
       "score": 22,
@@ -28,9 +28,9 @@
       "tier": "Pass"
     },
     "hypergrowth": {
-      "score": 47,
+      "score": 42,
       "maxScore": 100,
-      "tier": "Neutral"
+      "tier": "Pass"
     },
     "exit": {
       "score": 44,
@@ -40,15 +40,15 @@
   },
   "consolidatedScores": {
     "AGI": 22,
-    "HG": 47,
+    "HG": 42,
     "EXIT": 44
   },
-  "consolidatedAvg": 35.22,
-  "consolidatedRank": 13,
+  "consolidatedAvg": 33.56,
+  "consolidatedRank": 14,
   "traction": {
-    "tractionRank": 5,
-    "tractionScore": 73,
-    "tractionReason": "Revenue reported, 1,000+ businesses use its accounting product"
+    "tractionRank": 8,
+    "tractionScore": 65,
+    "tractionReason": "1,000+ businesses using accounting tools, paid share undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/melso.md",

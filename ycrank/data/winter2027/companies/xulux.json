@@ -12,7 +12,7 @@
     "location": "San Francisco, CA, USA",
     "tags": "Developer Tools, Reinforcement Learning, AI",
     "yc_partner": "Brad Flora",
-    "emails": "service@xulux.ai (company contact, [Crunchbase](https://www.crunchbase.com/organization/xulux))"
+    "emails": "josh@xulux.ai ([Xulux product inquiries](https://xulux.ai/llms.txt)), service@xulux.ai ([Crunchbase company contact](https://www.crunchbase.com/organization/xulux))"
   },
   "tags": [
     "Developer Tools",
@@ -20,35 +20,35 @@
     "AI"
   ],
   "slideImage": null,
-  "memoGeneratedAt": "2026-12-04T00:02:13.506Z",
+  "memoGeneratedAt": "2026-12-11T17:33:59.622Z",
   "evalScores": {
     "agi": {
-      "score": 15,
+      "score": 18,
       "maxScore": 150,
       "tier": "Strong Pass"
     },
     "hypergrowth": {
-      "score": 47,
+      "score": 43,
       "maxScore": 100,
-      "tier": "Neutral"
+      "tier": "Pass"
     },
     "exit": {
-      "score": 35,
+      "score": 36,
       "maxScore": 100,
       "tier": "Pass"
     }
   },
   "consolidatedScores": {
-    "AGI": 15,
-    "HG": 47,
-    "EXIT": 35
+    "AGI": 18,
+    "HG": 43,
+    "EXIT": 36
   },
-  "consolidatedAvg": 30.67,
-  "consolidatedRank": 21,
+  "consolidatedAvg": 30.33,
+  "consolidatedRank": 22,
   "traction": {
-    "tractionRank": 22,
-    "tractionScore": 18,
-    "tractionReason": "Published an agent-evaluation benchmark, no disclosed customer usage"
+    "tractionRank": 18,
+    "tractionScore": 43,
+    "tractionReason": "First eval package merged into assistant-ui’s public repository"
   },
   "paths": {
     "memo": "winter2027/memos/xulux.md",

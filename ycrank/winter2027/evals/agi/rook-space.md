@@ -5,13 +5,13 @@
 
 ### Company case
 
-The memo documents a downlink bottleneck for Earth-observation satellites. They can collect more imagery than radio-frequency links can deliver during ground-station passes, and a third-party field trial demonstrated optical reception from low Earth orbit. Rook describes its product as optical ground stations. The memo provides no measured Rook throughput or tracking results. The building-blocks path scores zero because the evidence does not tie scarce downlink capacity to a specific AI workload or show that growing AI deployment would make that capacity harder to obtain. The AI-enabled industry path also scores zero because the memo identifies no AI-driven reduction in delivered cost that would make a previously uneconomic buyer, use, or service cadence viable. (The Idea, Market & Traction, Key Risks)
+Neither AGI path is supported. Rook says it is developing Earth-based optical ground stations to receive data from satellite lasers. The memo documents radio-frequency capacity and spectrum constraints for satellite operators, but identifies no AI workload whose deployment depends on downlink capacity. It also reports no achieved throughput or link-acquisition results for Rook. For the industry-enablement path, the proposed improvement comes from optical hardware. The memo identifies no AI-driven reduction in delivery cost that would make a previously uneconomic service viable for a new buyer or at a new cadence. (*The Idea*, *Key Risks*)
 
-The strongest commercial case is selling stations or downlink access to imagery operators with compatible spacecraft terminals. Both revenue models are inferred. An incumbent demonstrated optical reception with commercially available components, and the memo identifies no Rook site rights or measured availability advantage. The founders’ spacecraft firmware and flight-software integration experience supports execution credit at seed. The memo provides no Rook buyer commitments, paid deployments, or station-level cost and utilization data. (The Idea, Defensibility, Founders & Team, Market & Traction, Key Facts)
+The strongest commercial case is higher-volume downlink for Earth observation and constellation operators. Geographic diversity could improve weather availability if Rook secures sites and demonstrates handoffs. Existing ground networks have already added optical service using third-party equipment and standards-compatible modems, which weakens Rook’s case for retaining pricing power. The founders’ spacecraft firmware and flight-software integration experience supports seed-stage execution credit. The memo gives no Rook-specific buyer trial, paid deployment, or pricing and cost data for adding a station. (*The Idea*, *Defensibility*, *Market & Traction*, *Founders & Team*, *Key Facts*)
 
 ### Countercase
 
-If a time-sensitive AI imagery workflow requires more fresh satellite data than available radio-frequency links can deliver, optical ground capacity could become a constrained input. The documented radio-frequency bottleneck and third-party optical demonstration make that scenario plausible. It still depends on an operator with a compatible terminal, sufficient clear-weather coverage, and inadequate alternatives. The memo establishes no such AI workload or Rook performance against its requirements, so both path scores remain zero and the Pass gate applies. (The Idea, Market & Traction, Key Risks)
+If time-sensitive AI analysis of satellite imagery requires more data per pass than radio links can deliver, optical downlink could relieve a specific AI deployment constraint. The documented radio-frequency limits and an incumbent’s optical deployment make that scenario plausible. AI-driven demand, scarcity of suitable alternatives, and Rook’s ability to meet the workload’s delivery window remain unverified. Both AGI paths therefore score zero, which triggers Pass. (*The Idea*, *Defensibility*, *Key Risks*)
 
 ### Dimension Scores
 
@@ -21,11 +21,11 @@ If a time-sensitive AI imagery workflow requires more fresh satellite data than 
 | Industry enabled by superintelligence | 0/50 |
 | Durable value capture | 4/20 |
 | Customer demand | 4/15 |
-| Team and execution | 6/10 |
+| Team and execution | 5/10 |
 | Scale economics | 2/5 |
 
-**Total Score: 16/150** (Strong Pass)
+**Total Score: 15/150** (Strong Pass)
 
 ### Decisive diligence question
 
-Can a Rook pilot meet the throughput and delivery deadline of a named AI imagery workflow that the operator’s available downlink alternatives cannot serve? An operator-confirmed comparison across representative passes would move the action to Reach out and frame a discussion about whether Rook can sustain that performance across sites and weather conditions.
+Can Rook meet a time-sensitive AI workload’s data-delivery requirement when the operator’s existing radio links and available optical alternatives cannot? A buyer-validated orbital pilot that documents the shortfall and shows Rook delivering the required data volume within the deadline at the buyer’s required availability would change the action to Reach out to test whether the constraint recurs across missions. (*The Idea*, *Key Risks*)

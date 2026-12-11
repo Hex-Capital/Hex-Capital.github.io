@@ -12,7 +12,9 @@
   var waves = [];
   var mouse = { x: -9999, y: -9999 };
   var scrollY = 0;
-  var time = 0;
+  var frameInterval = 1000 / 60;
+  var nextFrame = 0;
+  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   var rafId;
 
   var BG_COLOR = [70, 160, 190];
@@ -146,14 +148,14 @@
     if (Math.random() > 0.5) angle += Math.PI;
     var color = WAVE_COLORS[Math.floor(Math.random() * WAVE_COLORS.length)];
     var diag = Math.sqrt(width * width + height * height);
-    waves.push({ angle: angle, dist: -WAVE_BAND, speed: 2 + Math.random(), maxDist: diag + WAVE_BAND, color: color, intensity: 0.7 + Math.random() * 0.3 });
+    waves.push({ dx: Math.cos(angle), dy: Math.sin(angle), dist: -WAVE_BAND, speed: 2 + Math.random(), maxDist: diag + WAVE_BAND, color: color, intensity: 0.7 + Math.random() * 0.3 });
   }
 
   function getWaveColorAt(x, y) {
     var totalR = 0, totalG = 0, totalB = 0, totalI = 0;
     for (var i = 0; i < waves.length; i++) {
       var w = waves[i];
-      var proj = x * Math.cos(w.angle) + y * Math.sin(w.angle);
+      var proj = x * w.dx + y * w.dy;
       var delta = Math.abs(proj - w.dist);
       if (delta < WAVE_BAND / 2) {
         var t = 1 - delta / (WAVE_BAND / 2);
@@ -281,9 +283,12 @@
   }
 
   // --- Main Loop ---
-  function animate() {
+  function animate(now) {
+    // Keep the original motion speed on high-refresh displays.
+    if (!reducedMotion.matches) rafId = requestAnimationFrame(animate);
+    if (now < nextFrame - 1) return;
+    nextFrame = Math.max(now, nextFrame) + frameInterval;
     ctx.clearRect(0, 0, width, height);
-    time++;
 
     pulseTimer++;
     if (pulseTimer >= PULSE_INTERVAL) { triggerPulse(); pulseTimer = 0; }
@@ -315,16 +320,16 @@
     drawParticlesParallax(fgParticles, FG_COLOR);
     drawShootingStars();
 
-    rafId = requestAnimationFrame(animate);
   }
 
   var lastWidth = 0;
   function onResize() {
     var newWidth = window.innerWidth;
-    if (newWidth === lastWidth) return;
+    if (newWidth === lastWidth && (isTouch || height === window.innerHeight)) return;
     lastWidth = newWidth;
     resize();
     createParticles();
+    if (reducedMotion.matches) restart();
   }
   function onMouseMove(e) { mouse.x = e.clientX; mouse.y = e.clientY; }
   function onScroll() { scrollY = window.scrollY || window.pageYOffset || 0; }
@@ -333,12 +338,19 @@
   window.addEventListener('mousemove', onMouseMove);
   window.addEventListener('scroll', onScroll, { passive: true });
 
+  function restart() {
+    cancelAnimationFrame(rafId);
+    nextFrame = 0;
+    animate(performance.now());
+  }
+
   function init() {
     lastWidth = window.innerWidth;
     resize(); createParticles();
     scrollY = window.scrollY || window.pageYOffset || 0;
     spawnWave();
-    animate(); document.body.style.opacity = '1';
+    reducedMotion.addEventListener('change', restart);
+    restart();
   }
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); }
   else { init(); }

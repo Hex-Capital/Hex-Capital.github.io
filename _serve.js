@@ -11,7 +11,7 @@ const ROOT = __dirname;
 const PORT = 3000;
 const PREFIX = '/hex-capital';
 const YCRANK_PORT = 3001;
-const MIME = {'.html':'text/html','.css':'text/css','.js':'application/javascript','.json':'application/json','.png':'image/png','.md':'text/markdown; charset=utf-8','.ico':'image/x-icon'};
+const MIME = {'.html':'text/html','.css':'text/css','.js':'application/javascript','.json':'application/json','.webp':'image/webp','.png':'image/png','.md':'text/markdown; charset=utf-8','.ico':'image/x-icon'};
 
 function serveStatic(req, res, urlPath) {
   let fp = path.join(ROOT, urlPath);

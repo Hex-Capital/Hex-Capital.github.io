@@ -11,8 +11,6 @@ html {
 }
 
 body {
-    opacity: 0;
-    transition: opacity 500ms;
     color: #ffffff;
     font-family: Futura, "Trebuchet MS", sans-serif;
     overflow-x: hidden;
@@ -43,7 +41,10 @@ body {
     padding: 40px 20px 100px;
 }
 
+#hero picture { display: contents; }
+
 #logo {
+    height: auto;
     display: block;
     width: 600px;
     max-width: 90vw;

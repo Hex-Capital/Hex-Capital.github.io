@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hex Capital</title>
-  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.ico?v=3" sizes="16x16 32x32 48x48 64x64">
   <link rel="stylesheet" href="style.css">
+  <script defer src="constellation.js"></script>
 </head>
 
 <body>
@@ -14,7 +15,10 @@
 
   <!-- Hero Section -->
   <section id="hero">
-    <img id="logo" src="logo.png" alt="Hex Capital">
+    <picture>
+      <source srcset="logo.webp" type="image/webp">
+      <img id="logo" src="logo.png" width="993" height="995" fetchpriority="high" alt="Hex Capital">
+    </picture>
 
     <a href="#portfolio" class="scroll-indicator">
       <span>Portfolio</span>
@@ -31,7 +35,7 @@
 
       <a href="https://www.databricks.com" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/databricks.png" alt="Databricks">
+          <img fetchpriority="low" decoding="async" src="logos/databricks.png" alt="Databricks">
         </div>
 
         <div class="card-overlay">
@@ -42,7 +46,7 @@
 
       <a href="https://gamma.app" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/gamma.png" alt="Gamma">
+          <img fetchpriority="low" decoding="async" src="logos/gamma.png" alt="Gamma">
         </div>
 
         <div class="card-overlay">
@@ -53,7 +57,7 @@
 
       <a href="https://maven.com" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/maven.png" alt="Maven">
+          <img fetchpriority="low" decoding="async" src="logos/maven.png" alt="Maven">
         </div>
 
         <div class="card-overlay">
@@ -64,7 +68,7 @@
 
       <a href="https://www.hotplate.com" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/hotplate.png" alt="Hotplate">
+          <img fetchpriority="low" decoding="async" src="logos/hotplate.png" alt="Hotplate">
         </div>
 
         <div class="card-overlay">
@@ -75,7 +79,7 @@
 
       <a href="https://www.forgejobshop.com" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/forge-automation.png" alt="Forge Automation">
+          <img fetchpriority="low" decoding="async" src="logos/forge-automation.png" alt="Forge Automation">
         </div>
 
         <div class="card-overlay">
@@ -86,7 +90,7 @@
 
       <a href="https://gojiberry.ai" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/gojiberry.png" alt="Gojiberry AI">
+          <img fetchpriority="low" decoding="async" src="logos/gojiberry.png" alt="Gojiberry AI">
         </div>
 
         <div class="card-overlay">
@@ -97,7 +101,7 @@
 
       <a href="https://boat.dev/" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/boat.png" alt="Boat">
+          <img fetchpriority="low" decoding="async" src="logos/boat.png" alt="Boat">
         </div>
 
         <div class="card-overlay">
@@ -108,7 +112,7 @@
 
       <a href="https://www.sellraze.com" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/sellraze.png" alt="SellRaze">
+          <img fetchpriority="low" decoding="async" src="logos/sellraze.png" alt="SellRaze">
         </div>
 
         <div class="card-overlay">
@@ -119,7 +123,7 @@
 
       <a href="https://ploid.com/" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/ploid.png" alt="Ploid" class="ploid-logo">
+          <img fetchpriority="low" decoding="async" src="logos/ploid.png" alt="Ploid" class="ploid-logo">
         </div>
 
         <div class="card-overlay">
@@ -130,7 +134,7 @@
 
       <a href="https://allus.ai" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/allus-ai.png" alt="Allus AI">
+          <img fetchpriority="low" decoding="async" src="logos/allus-ai.png" alt="Allus AI">
         </div>
 
         <div class="card-overlay">
@@ -141,7 +145,7 @@
 
       <a href="https://www.usekita.com" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/kita.png" alt="Kita">
+          <img fetchpriority="low" decoding="async" src="logos/kita.png" alt="Kita">
         </div>
 
         <div class="card-overlay">
@@ -152,7 +156,7 @@
 
       <a href="https://www.livewithaurie.com/" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/aurie.png" alt="Aurie" class="aurie-logo">
+          <img fetchpriority="low" decoding="async" src="logos/aurie.png" alt="Aurie" class="aurie-logo">
         </div>
 
         <div class="card-overlay">
@@ -163,7 +167,7 @@
 
       <a href="https://f4.dev/" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/f4-industries.png" alt="F4 Industries">
+          <img fetchpriority="low" decoding="async" src="logos/f4-industries.png" alt="F4 Industries">
         </div>
 
         <div class="card-overlay">
@@ -174,7 +178,7 @@
 
       <a href="https://pave-robotics.com/" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/pave-robotics.png" alt="Pave Robotics">
+          <img fetchpriority="low" decoding="async" src="logos/pave-robotics.png" alt="Pave Robotics">
         </div>
 
         <div class="card-overlay">
@@ -185,7 +189,7 @@
 
       <a href="https://riften.ai/" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/riften.png" alt="Riften">
+          <img fetchpriority="low" decoding="async" src="logos/riften.png" alt="Riften">
         </div>
 
         <div class="card-overlay">
@@ -196,7 +200,7 @@
 
       <a href="https://www.usemoonshine.com" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/moonshine.png" alt="Moonshine">
+          <img fetchpriority="low" decoding="async" src="logos/moonshine.png" alt="Moonshine">
         </div>
 
         <div class="card-overlay">
@@ -219,7 +223,7 @@
 
       <a href="https://www.originaljoes.com/walnut-creek" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/original-joes.png" alt="Original Joe's">
+          <img fetchpriority="low" decoding="async" src="logos/original-joes.png" alt="Original Joe's">
         </div>
 
         <div class="card-overlay">
@@ -230,7 +234,7 @@
 
       <a href="https://www.littleoriginaljoes.com/loj-marina" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/little-original-joes.png" alt="Little Original Joe's">
+          <img fetchpriority="low" decoding="async" src="logos/little-original-joes.png" alt="Little Original Joe's">
         </div>
 
         <div class="card-overlay">
@@ -241,7 +245,7 @@
 
       <a href="https://www.elenasmexican.com" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/elenas.png" alt="Elena's">
+          <img fetchpriority="low" decoding="async" src="logos/elenas.png" alt="Elena's">
         </div>
 
         <div class="card-overlay">
@@ -252,7 +256,7 @@
 
       <a href="https://www.oldpostofficeburlingame.com/" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/the-old-post-office.png" alt="The Old Post Office">
+          <img fetchpriority="low" decoding="async" src="logos/the-old-post-office.png" alt="The Old Post Office">
         </div>
 
         <div class="card-overlay">
@@ -263,7 +267,7 @@
 
       <a href="https://www.kaiyosf.com/rooftop" target="_blank" rel="noopener" class="portfolio-card">
         <div class="card-logo-wrap">
-          <img src="logos/kaiyo-rooftop.png" alt="Kaiyō Rooftop">
+          <img fetchpriority="low" decoding="async" src="logos/kaiyo-rooftop.png" alt="Kaiyō Rooftop">
         </div>
 
         <div class="card-overlay">
@@ -282,7 +286,7 @@
 
     <div class="hero-social inverted">
       <a href="https://twitter.com/Hex_Capital">
-        <img class="social-media" src="twitter.png" alt="Twitter">
+        <img fetchpriority="low" class="social-media" src="twitter.png" alt="Twitter">
       </a>
     </div>
   </div>
@@ -294,7 +298,6 @@
 
   <div id="portfolio-label" aria-hidden="true">Portfolio</div>
 
-  <script src="constellation.js"></script>
   <script>
   // Auto-size square logos
   document.querySelectorAll('.card-logo-wrap img').forEach(function(img) {
@@ -318,12 +321,14 @@
 
     var startDocY = 0;
     var endDocY = 0;
+    var pastHeading = false;
     var scrollRange = 1;
 
     function measure() {
       var sy = window.scrollY;
       var spanRect = indicatorSpan.getBoundingClientRect();
       var headRect = heading.getBoundingClientRect();
+      pastHeading = false;
       startDocY = spanRect.top + sy;
       endDocY = headRect.top + sy;
       scrollRange = Math.max(1, endDocY - startDocY);
@@ -335,6 +340,10 @@
 
     function onScroll() {
       var sy = window.scrollY;
+      if (pastHeading && sy > endDocY + 60) return;
+      pastHeading = sy > endDocY + 60;
+      label.hidden = pastHeading;
+      if (pastHeading) return;
       var t = Math.min(1, Math.max(0, sy / scrollRange));
 
       // Lerp document-Y from indicator to heading, convert to screen-Y
@@ -372,17 +381,25 @@
     if (!intro) return;
     var chevron = intro.querySelector('svg');
     var title = intro.querySelector('h2');
+    var introY;
+    var lastProgress;
+    function measureIntro() {
+      introY = intro.getBoundingClientRect().top + window.scrollY;
+      onScroll();
+    }
 
     function lerp(a, b, t) {
       return a + (b - a) * t;
     }
 
     function onScroll() {
-      var rect = intro.getBoundingClientRect();
       var vh = window.innerHeight;
 
       // t: 0 when element enters viewport bottom, 1 when at 50% viewport height
-      var t = Math.max(0, Math.min(1, (vh - rect.top) / (vh * 0.5)));
+      var t = Math.max(0, Math.min(1, (vh - (introY - window.scrollY)) / (vh * 0.5)));
+
+      if (t === lastProgress) return;
+      lastProgress = t;
 
       // Title: 10px/0.2em/0.5 → 13px/0.25em/0.7 (mirrors portfolio label)
       title.style.fontSize = lerp(10, 13, t) + 'px';

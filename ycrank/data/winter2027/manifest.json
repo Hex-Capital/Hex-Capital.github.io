@@ -1,6 +1,6 @@
 {
   "batch": "winter2027",
-  "companyCount": 28,
+  "companyCount": 30,
   "evaluators": [
     {
       "slug": "agi",
@@ -59,7 +59,7 @@
       "memoDate": "2026-12-11",
       "tractionRank": 15,
       "tractionScore": 49,
-      "tractionReason": "Current runtime processed 2,000+ Python jobs, paid usage undisclosed"
+      "tractionReason": "2,000+ Python jobs on the current runtime, paid usage undisclosed"
     },
     {
       "rank": 2,
@@ -102,7 +102,7 @@
       },
       "memoDate": "2026-12-11",
       "tractionRank": 1,
-      "tractionScore": 99,
+      "tractionScore": 98,
       "tractionReason": "$2M ARR, 1,200+ paying businesses, 50% monthly ARR growth"
     },
     {
@@ -145,8 +145,8 @@
       },
       "memoDate": "2026-12-11",
       "tractionRank": 4,
-      "tractionScore": 79,
-      "tractionReason": "$200K ARR in 2025, currency unstated, and 400+ clinics by 2026"
+      "tractionScore": 82,
+      "tractionReason": "$200K ARR in 2025, currency unstated, 400+ clinics in 2026"
     },
     {
       "rank": 4,
@@ -187,8 +187,8 @@
       },
       "memoDate": "2026-12-11",
       "tractionRank": 2,
-      "tractionScore": 93,
-      "tractionReason": "$1M run rate in three weeks, hundreds of customers within a month"
+      "tractionScore": 94,
+      "tractionReason": "$1M run rate in three weeks, hundreds of customers"
     },
     {
       "rank": 5,
@@ -229,8 +229,8 @@
       },
       "memoDate": "2026-12-11",
       "tractionRank": 5,
-      "tractionScore": 73,
-      "tractionReason": "Five-figure ARR, hundreds of reported customers, 510,000+ agent runs"
+      "tractionScore": 74,
+      "tractionReason": "Five-figure ARR, 510,000+ agent runs, hundreds of reported customers"
     },
     {
       "rank": 6,
@@ -273,7 +273,7 @@
       "memoDate": "2026-12-11",
       "tractionRank": 12,
       "tractionScore": 57,
-      "tractionReason": "800 daily users, 20,000+ cumulative downloads, current subscriber count undisclosed"
+      "tractionReason": "800 daily users in November, current paid subscriber count undisclosed"
     },
     {
       "rank": 7,
@@ -313,8 +313,8 @@
       },
       "memoDate": "2026-12-11",
       "tractionRank": 3,
-      "tractionScore": 88,
-      "tractionReason": "240,000+ packs purchased, $2.5M+ in customer spending"
+      "tractionScore": 91,
+      "tractionReason": "240,000+ pack purchases, $2.5M+ customer spending, $1M+ net deposits"
     },
     {
       "rank": 8,
@@ -354,8 +354,8 @@
       },
       "memoDate": "2026-12-11",
       "tractionRank": 20,
-      "tractionScore": 32,
-      "tractionReason": "Public signup and one user testimonial, paid adoption undisclosed"
+      "tractionScore": 33,
+      "tractionReason": "Public signup, one user testimonial, 44,000 launch-post views"
     },
     {
       "rank": 9,
@@ -397,8 +397,8 @@
       },
       "memoDate": "2026-12-11",
       "tractionRank": 14,
-      "tractionScore": 52,
-      "tractionReason": "One disclosed annual-plan customer and reported weekly beta use"
+      "tractionScore": 51,
+      "tractionReason": "One paying annual-plan customer and reported weekly beta use"
     },
     {
       "rank": 10,
@@ -440,7 +440,7 @@
       "memoDate": "2026-12-11",
       "tractionRank": 11,
       "tractionScore": 59,
-      "tractionReason": "130,000+ signups, up from 50,000+, with 6,900+ teachers"
+      "tractionReason": "130,000+ signups, up from 50,000+, plus public-school pilots"
     },
     {
       "rank": 11,
@@ -480,12 +480,55 @@
         "EXIT": "The strongest route is a strategic sale to a workstation maker seeking to shorten the time it takes to launch and support a local inference product."
       },
       "memoDate": "2026-12-11",
-      "tractionRank": 7,
-      "tractionScore": 68,
-      "tractionReason": "Prior workstation batch sold out, current batch 73% sold, named buyers"
+      "tractionRank": 6,
+      "tractionScore": 72,
+      "tractionReason": "Earlier workstation batch sold out, current $5,999 batch 73% sold"
     },
     {
       "rank": 12,
+      "name": "Sculpta",
+      "slug": "sculpta",
+      "scores": {
+        "AGI": 23,
+        "HG": 45,
+        "EXIT": 45
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Pass",
+        "HG": "Neutral",
+        "EXIT": "Neutral"
+      },
+      "avg": 35.11,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": 4,
+      "hires": 3,
+      "ycPartner": "Ankit Gupta",
+      "oneLiner": "Ground truth biological training data",
+      "industry": "Healthcare / Healthcare -> Drug Discovery and Delivery",
+      "location": "San Francisco, CA, USA",
+      "tags": [
+        "AI-powered Drug Discovery",
+        "Biotech",
+        "Data Science"
+      ],
+      "scoreTips": {
+        "AGI": "Sculpta has an early building-blocks case for supplying training data to models that predict compound-induced splice changes in unseen cell contexts.",
+        "HG": "Assuming strong product-market fit with drug-discovery screening teams, Sculpta’s strongest growth path is repeat sales of standardized 96-plex kits.",
+        "EXIT": "Sculpta’s strongest exit route is a strategic sale of its BOB-seq kit business to a sequencing-tools company."
+      },
+      "memoDate": "2026-12-15",
+      "tractionRank": 21,
+      "tractionScore": 23,
+      "tractionReason": "Pilot evaluations and kit preorders open, bookings undisclosed"
+    },
+    {
+      "rank": 13,
       "name": "Sisyphus Labs",
       "slug": "sisyphus-labs",
       "scores": {
@@ -525,10 +568,10 @@
       "memoDate": "2026-12-11",
       "tractionRank": 13,
       "tractionScore": 54,
-      "tractionReason": "Earlier Dori waitlist drew 18,000 signups, current companion has 295 stars"
+      "tractionReason": "18,000 signups for earlier Dori positioning, 295 companion repository stars"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Rote",
       "slug": "rote",
       "scores": {
@@ -566,12 +609,12 @@
         "EXIT": "A strategic sale to a collision estimating or shop software platform is Rote’s strongest potential liquidity route."
       },
       "memoDate": "2026-12-11",
-      "tractionRank": 16,
-      "tractionScore": 46,
-      "tractionReason": "Private-beta auto body shops using claims workflow, paid adoption undisclosed"
+      "tractionRank": 18,
+      "tractionScore": 43,
+      "tractionReason": "Private-beta shops recovered a reported median $14K monthly, fees undisclosed"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Melso",
       "slug": "melso",
       "scores": {
@@ -610,11 +653,11 @@
       },
       "memoDate": "2026-12-11",
       "tractionRank": 8,
-      "tractionScore": 65,
-      "tractionReason": "1,000+ businesses using accounting tools, paid share undisclosed"
+      "tractionScore": 67,
+      "tractionReason": "1,000+ businesses using Melso, paying share undisclosed"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Operon",
       "slug": "operon",
       "scores": {
@@ -652,12 +695,12 @@
         "EXIT": "Operon’s strongest route is a strategic sale to an industrial software platform."
       },
       "memoDate": "2026-12-11",
-      "tractionRank": 6,
+      "tractionRank": 7,
       "tractionScore": 70,
       "tractionReason": "About 20 clients across proofs of concept and full contracts"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "SPITA Labs",
       "slug": "spita-labs",
       "scores": {
@@ -697,11 +740,11 @@
       },
       "memoDate": "2026-12-11",
       "tractionRank": 23,
-      "tractionScore": 15,
-      "tractionReason": "Starter cards listed, with no disclosed orders"
+      "tractionScore": 17,
+      "tractionReason": "Starter cards listed in stock, no disclosed orders"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Plyxl",
       "slug": "plyxl",
       "scores": {
@@ -740,12 +783,12 @@
         "EXIT": "A strategic sale to a shop ERP vendor is Plyxl’s strongest exit route."
       },
       "memoDate": "2026-12-11",
-      "tractionRank": 22,
-      "tractionScore": 18,
-      "tractionReason": "Current ERP pricing published, with no disclosed users or pilots"
+      "tractionRank": 24,
+      "tractionScore": 15,
+      "tractionReason": "Current ERP pricing published, no disclosed customers or pilots"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "HIRO Industries",
       "slug": "hiro-industries",
       "scores": {
@@ -783,11 +826,11 @@
       },
       "memoDate": "2026-12-11",
       "tractionRank": 19,
-      "tractionScore": 40,
-      "tractionReason": "Early-partner preview and $950 refundable reservations, order count undisclosed"
+      "tractionScore": 37,
+      "tractionReason": "Early-partner preview and $950 refundable reservations offered, uptake undisclosed"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "Vibe Robotics",
       "slug": "vibe-robotics",
       "scores": {
@@ -825,12 +868,12 @@
         "EXIT": "Vibe Robotics’ strongest exit path is a strategic sale to a hotel-robotics vendor."
       },
       "memoDate": "2026-12-11",
-      "tractionRank": 17,
-      "tractionScore": 44,
-      "tractionReason": "One towel-folding pilot at a Hilton-branded hotel, payment undisclosed"
+      "tractionRank": 16,
+      "tractionScore": 47,
+      "tractionReason": "One towel-folding pilot at a Hilton-branded property, payment undisclosed"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "LinkLane",
       "slug": "linklane",
       "scores": {
@@ -868,12 +911,12 @@
         "EXIT": "The strongest supported route is a strategic sale to a freight broker or managed transportation platform."
       },
       "memoDate": "2026-12-11",
-      "tractionRank": 10,
-      "tractionScore": 61,
-      "tractionReason": "Nationwide freight activity, reported Fortune 500 signings with shippers unnamed"
+      "tractionRank": 9,
+      "tractionScore": 64,
+      "tractionReason": "Moving freight nationwide, reported unnamed Fortune 500 shipper signings"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "Risklytics",
       "slug": "risklytics",
       "scores": {
@@ -913,12 +956,12 @@
         "EXIT": "A strategic sale to a specialty commercial broker is the strongest supported route."
       },
       "memoDate": "2026-12-11",
-      "tractionRank": 9,
-      "tractionScore": 63,
+      "tractionRank": 10,
+      "tractionScore": 61,
       "tractionReason": "Three insurance placements in one week, commission revenue undisclosed"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Xulux",
       "slug": "xulux",
       "scores": {
@@ -956,12 +999,12 @@
         "EXIT": "A strategic acquisition by an evaluation platform such as Braintrust is the strongest supported route."
       },
       "memoDate": "2026-12-11",
-      "tractionRank": 18,
-      "tractionScore": 43,
-      "tractionReason": "First eval package merged into assistant-ui’s public repository"
+      "tractionRank": 17,
+      "tractionScore": 45,
+      "tractionReason": "Eval package merged into assistant-ui’s public repository, payment undisclosed"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Luminary",
       "slug": "luminary",
       "scores": {
@@ -1000,11 +1043,11 @@
       },
       "memoDate": "2026-12-11",
       "tractionRank": 26,
-      "tractionScore": 4,
-      "tractionReason": "No disclosed customers or usage for current startup OS"
+      "tractionScore": 8,
+      "tractionReason": "No disclosed users, customers, or revenue for the startup OS"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Colony",
       "slug": "colony",
       "scores": {
@@ -1041,12 +1084,12 @@
         "EXIT": "A strategic sale to a corridor mapping and inspection operator such as Volatus is Colony’s strongest potential liquidity route."
       },
       "memoDate": "2026-12-11",
-      "tractionRank": 25,
+      "tractionRank": 27,
       "tractionScore": 6,
-      "tractionReason": "No disclosed deployments or customers for current drone-data offering"
+      "tractionReason": "No disclosed customers or usage for current drone-data network"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "Asterline",
       "slug": "asterline",
       "scores": {
@@ -1084,12 +1127,12 @@
         "EXIT": "A strategic acquisition by an institutional trading desk is Asterline’s strongest supported exit route."
       },
       "memoDate": "2026-12-11",
-      "tractionRank": 21,
-      "tractionScore": 23,
-      "tractionReason": "Live prediction-market trading, with no disclosed returns or customers"
+      "tractionRank": 22,
+      "tractionScore": 19,
+      "tractionReason": "Live prediction-market trading, no disclosed returns or revenue"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "Nuum Robotics",
       "slug": "nuum-robotics",
       "scores": {
@@ -1128,12 +1171,12 @@
         "EXIT": "Nuum’s strongest exit route is a strategic acquisition by an aircraft engine manufacturer’s service business."
       },
       "memoDate": "2026-12-11",
-      "tractionRank": 27,
-      "tractionScore": 2,
+      "tractionRank": 28,
+      "tractionScore": 4,
       "tractionReason": "No disclosed maintenance robot deployments, pilots, or sales"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "DataNode",
       "slug": "datanode",
       "scores": {
@@ -1171,12 +1214,12 @@
         "EXIT": "A strategic acquisition by a physical-market intelligence provider is DataNode’s strongest plausible route."
       },
       "memoDate": "2026-12-11",
-      "tractionRank": 24,
-      "tractionScore": 10,
-      "tractionReason": "Commodity-model offering recently relaunched, no disclosed customers or usage"
+      "tractionRank": 25,
+      "tractionScore": 13,
+      "tractionReason": "Commodity-model site relaunched in December, no disclosed usage"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "Rook Space",
       "slug": "rook-space",
       "scores": {
@@ -1216,9 +1259,53 @@
         "EXIT": "Rook says it is developing optical ground stations for satellite laser downlink."
       },
       "memoDate": "2026-12-11",
-      "tractionRank": 28,
+      "tractionRank": 29,
+      "tractionScore": 2,
+      "tractionReason": "No disclosed optical ground station deployments or customers"
+    },
+    {
+      "rank": 30,
+      "name": "Before Health",
+      "slug": "before-health",
+      "scores": {
+        "AGI": 14,
+        "HG": 36,
+        "EXIT": 30
+      },
+      "scoreMaxima": {
+        "AGI": 150,
+        "HG": 100,
+        "EXIT": 100
+      },
+      "tiers": {
+        "AGI": "Strong Pass",
+        "HG": "Pass",
+        "EXIT": "Pass"
+      },
+      "avg": 25.11,
+      "revenue": null,
+      "hasSlide": false,
+      "teamSize": null,
+      "hires": null,
+      "ycPartner": "Vivian Midha Shen",
+      "oneLiner": "Building the last wearable.",
+      "industry": "Healthcare / Healthcare -> Consumer Health and Wellness",
+      "location": "San Francisco, CA, USA",
+      "tags": [
+        "Consumer Health Services",
+        "Biotech",
+        "Digital Health",
+        "Women's Health"
+      ],
+      "scoreTips": {
+        "AGI": "Before Health says it is developing wearable hardware and software.",
+        "HG": "Before Health says it is developing wearable hardware and software.",
+        "EXIT": "A strategic acquisition is the most plausible route to test."
+      },
+      "memoDate": "2026-12-15",
+      "tractionRank": 30,
       "tractionScore": 0,
-      "tractionReason": "No disclosed optical ground station pilots, contracts, or revenue"
+      "tractionReason": "No disclosed wearable launch, users, pilots, or revenue"
     }
   ],
   "disagreements": [
@@ -1274,23 +1361,23 @@
       "evaluator": "AGI",
       "values": {
         "AGI": null,
-        "HG": 0.19,
-        "EXIT": 0.64
+        "HG": 0.22,
+        "EXIT": 0.63
       }
     },
     {
       "evaluator": "HG",
       "values": {
-        "AGI": 0.19,
+        "AGI": 0.22,
         "HG": null,
-        "EXIT": 0.18
+        "EXIT": 0.21
       }
     },
     {
       "evaluator": "EXIT",
       "values": {
-        "AGI": 0.64,
-        "HG": 0.18,
+        "AGI": 0.63,
+        "HG": 0.21,
         "EXIT": null
       }
     }

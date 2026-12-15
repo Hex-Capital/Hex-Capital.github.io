@@ -1,0 +1,61 @@
+{
+  "slug": "sculpta",
+  "name": "Sculpta",
+  "oneLiner": "Ground truth biological training data",
+  "metadata": {
+    "website": "https://sculpta.bio/",
+    "yc_page": "https://www.ycombinator.com/companies/sculpta",
+    "batch": "Winter 2027",
+    "industry": "Healthcare / Healthcare -> Drug Discovery and Delivery",
+    "team_size": "4",
+    "founder_count": "1",
+    "location": "San Francisco, CA, USA",
+    "tags": "AI-powered Drug Discovery, Biotech, Data Science",
+    "yc_partner": "Ankit Gupta",
+    "emails": "neal@sculpta.bio, Neal Amin’s business and research correspondence address ([bioRxiv, Sep 2026, via search snippet](https://www.biorxiv.org/content/10.64898/2026.09.22.753383v1))"
+  },
+  "tags": [
+    "AI-powered Drug Discovery",
+    "Biotech",
+    "Data Science"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-15T17:19:32.380Z",
+  "evalScores": {
+    "agi": {
+      "score": 23,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 45,
+      "maxScore": 100,
+      "tier": "Neutral"
+    },
+    "exit": {
+      "score": 45,
+      "maxScore": 100,
+      "tier": "Neutral"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 23,
+    "HG": 45,
+    "EXIT": 45
+  },
+  "consolidatedAvg": 35.11,
+  "consolidatedRank": 12,
+  "traction": {
+    "tractionRank": 21,
+    "tractionScore": 23,
+    "tractionReason": "Pilot evaluations and kit preorders open, bookings undisclosed"
+  },
+  "paths": {
+    "memo": "winter2027/memos/sculpta.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/sculpta.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/sculpta.md",
+      "exit": "winter2027/evals/exit/sculpta.md"
+    }
+  }
+}

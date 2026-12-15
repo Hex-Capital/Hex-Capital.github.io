@@ -46,8 +46,8 @@
   "consolidatedRank": 4,
   "traction": {
     "tractionRank": 2,
-    "tractionScore": 93,
-    "tractionReason": "$1M run rate in three weeks, hundreds of customers within a month"
+    "tractionScore": 94,
+    "tractionReason": "$1M run rate in three weeks, hundreds of customers"
   },
   "paths": {
     "memo": "winter2027/memos/jog.md",

@@ -45,10 +45,10 @@
     "EXIT": 37
   },
   "consolidatedAvg": 27.56,
-  "consolidatedRank": 26,
+  "consolidatedRank": 27,
   "traction": {
-    "tractionRank": 27,
-    "tractionScore": 2,
+    "tractionRank": 28,
+    "tractionScore": 4,
     "tractionReason": "No disclosed maintenance robot deployments, pilots, or sales"
   },
   "paths": {

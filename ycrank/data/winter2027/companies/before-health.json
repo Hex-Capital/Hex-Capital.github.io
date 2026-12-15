@@ -1,0 +1,62 @@
+{
+  "slug": "before-health",
+  "name": "Before Health",
+  "oneLiner": "Building the last wearable.",
+  "metadata": {
+    "website": "https://before.co",
+    "yc_page": "https://www.ycombinator.com/companies/before-health",
+    "batch": "[Winter 2027](https://www.ycombinator.com/companies/before-health)",
+    "industry": "Healthcare / Healthcare -> Consumer Health and Wellness",
+    "team_size": "[2](https://www.ycombinator.com/companies/before-health)",
+    "founder_count": "Unknown",
+    "location": "San Francisco, CA, USA",
+    "tags": "Consumer Health Services, Biotech, Digital Health, Women's Health",
+    "yc_partner": "Vivian Midha Shen",
+    "emails": "No public data found"
+  },
+  "tags": [
+    "Consumer Health Services",
+    "Biotech",
+    "Digital Health",
+    "Women's Health"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-15T17:19:22.094Z",
+  "evalScores": {
+    "agi": {
+      "score": 14,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 36,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 30,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 14,
+    "HG": 36,
+    "EXIT": 30
+  },
+  "consolidatedAvg": 25.11,
+  "consolidatedRank": 30,
+  "traction": {
+    "tractionRank": 30,
+    "tractionScore": 0,
+    "tractionReason": "No disclosed wearable launch, users, pilots, or revenue"
+  },
+  "paths": {
+    "memo": "winter2027/memos/before-health.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/before-health.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/before-health.md",
+      "exit": "winter2027/evals/exit/before-health.md"
+    }
+  }
+}

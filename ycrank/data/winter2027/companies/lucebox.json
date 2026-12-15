@@ -45,9 +45,9 @@
   "consolidatedAvg": 35.89,
   "consolidatedRank": 11,
   "traction": {
-    "tractionRank": 7,
-    "tractionScore": 68,
-    "tractionReason": "Prior workstation batch sold out, current batch 73% sold, named buyers"
+    "tractionRank": 6,
+    "tractionScore": 72,
+    "tractionReason": "Earlier workstation batch sold out, current $5,999 batch 73% sold"
   },
   "paths": {
     "memo": "winter2027/memos/lucebox.md",

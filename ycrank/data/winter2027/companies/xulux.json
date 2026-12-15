@@ -44,11 +44,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 30.33,
-  "consolidatedRank": 22,
+  "consolidatedRank": 23,
   "traction": {
-    "tractionRank": 18,
-    "tractionScore": 43,
-    "tractionReason": "First eval package merged into assistant-ui’s public repository"
+    "tractionRank": 17,
+    "tractionScore": 45,
+    "tractionReason": "Eval package merged into assistant-ui’s public repository, payment undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/xulux.md",

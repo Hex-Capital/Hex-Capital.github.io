@@ -44,11 +44,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 34.67,
-  "consolidatedRank": 13,
+  "consolidatedRank": 14,
   "traction": {
-    "tractionRank": 16,
-    "tractionScore": 46,
-    "tractionReason": "Private-beta auto body shops using claims workflow, paid adoption undisclosed"
+    "tractionRank": 18,
+    "tractionScore": 43,
+    "tractionReason": "Private-beta shops recovered a reported median $14K monthly, fees undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/rote.md",

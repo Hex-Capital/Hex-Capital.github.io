@@ -44,11 +44,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 29.78,
-  "consolidatedRank": 23,
+  "consolidatedRank": 24,
   "traction": {
     "tractionRank": 26,
-    "tractionScore": 4,
-    "tractionReason": "No disclosed customers or usage for current startup OS"
+    "tractionScore": 8,
+    "tractionReason": "No disclosed users, customers, or revenue for the startup OS"
   },
   "paths": {
     "memo": "winter2027/memos/luminary.md",

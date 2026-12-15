@@ -47,8 +47,8 @@
   "consolidatedRank": 9,
   "traction": {
     "tractionRank": 14,
-    "tractionScore": 52,
-    "tractionReason": "One disclosed annual-plan customer and reported weekly beta use"
+    "tractionScore": 51,
+    "tractionReason": "One paying annual-plan customer and reported weekly beta use"
   },
   "paths": {
     "memo": "winter2027/memos/opsis.md",

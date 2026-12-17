@@ -1,0 +1,63 @@
+{
+  "slug": "pancake",
+  "name": "Pancake",
+  "oneLiner": "The GTM data warehouse for agents",
+  "metadata": {
+    "website": "https://pancake.ai",
+    "yc_page": "https://www.ycombinator.com/companies/pancake",
+    "batch": "Winter 2027 ([Pancake LinkedIn](https://www.linkedin.com/company/pancake), Dec 2026)",
+    "industry": "B2B / B2B -> Marketing",
+    "team_size": "3",
+    "founder_count": "2",
+    "location": "San Francisco, CA, USA",
+    "tags": "Sales, Marketing, Infrastructure, AI, Databases",
+    "yc_partner": "Not listed",
+    "emails": "guillaume@pancake.ai ([Pancake Careers](https://pancake.ai/careers), CEO); support@pancake.ai ([Pancake Support](https://pancake.ai/support), product, billing and privacy)"
+  },
+  "tags": [
+    "Sales",
+    "Marketing",
+    "Infrastructure",
+    "AI",
+    "Databases"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-17T17:17:33.350Z",
+  "evalScores": {
+    "agi": {
+      "score": 25,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 70,
+      "maxScore": 100,
+      "tier": "Invest"
+    },
+    "exit": {
+      "score": 50,
+      "maxScore": 100,
+      "tier": "Neutral"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 25,
+    "HG": 70,
+    "EXIT": 50
+  },
+  "consolidatedAvg": 45.56,
+  "consolidatedRank": 3,
+  "traction": {
+    "tractionRank": 4,
+    "tractionScore": 83,
+    "tractionReason": "$200K GTM ARR in under five weeks, 200 paying beta customers"
+  },
+  "paths": {
+    "memo": "winter2027/memos/pancake.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/pancake.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/pancake.md",
+      "exit": "winter2027/evals/exit/pancake.md"
+    }
+  }
+}

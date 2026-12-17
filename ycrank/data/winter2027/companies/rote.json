@@ -44,11 +44,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 34.67,
-  "consolidatedRank": 14,
+  "consolidatedRank": 15,
   "traction": {
-    "tractionRank": 18,
-    "tractionScore": 43,
-    "tractionReason": "Private-beta shops recovered a reported median $14K monthly, fees undisclosed"
+    "tractionRank": 17,
+    "tractionScore": 48,
+    "tractionReason": "Private beta shops saw $14K median monthly recovery; revenue undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/rote.md",

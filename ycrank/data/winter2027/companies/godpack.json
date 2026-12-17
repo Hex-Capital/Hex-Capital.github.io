@@ -42,11 +42,11 @@
     "EXIT": 35
   },
   "consolidatedAvg": 39.78,
-  "consolidatedRank": 7,
+  "consolidatedRank": 8,
   "traction": {
     "tractionRank": 3,
-    "tractionScore": 91,
-    "tractionReason": "240,000+ pack purchases, $2.5M+ customer spending, $1M+ net deposits"
+    "tractionScore": 88,
+    "tractionReason": "240,000+ pack purchases, $2.5M+ customer spend, $1M+ net deposits"
   },
   "paths": {
     "memo": "winter2027/memos/godpack.md",

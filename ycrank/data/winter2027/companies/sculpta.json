@@ -44,11 +44,11 @@
     "EXIT": 45
   },
   "consolidatedAvg": 35.11,
-  "consolidatedRank": 12,
+  "consolidatedRank": 13,
   "traction": {
-    "tractionRank": 21,
-    "tractionScore": 23,
-    "tractionReason": "Pilot evaluations and kit preorders open, bookings undisclosed"
+    "tractionRank": 23,
+    "tractionScore": 26,
+    "tractionReason": "Kit preorders and pilot evaluations offered; bookings undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/sculpta.md",

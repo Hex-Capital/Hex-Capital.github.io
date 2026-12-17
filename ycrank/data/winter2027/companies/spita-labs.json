@@ -45,11 +45,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 33.22,
-  "consolidatedRank": 17,
+  "consolidatedRank": 18,
   "traction": {
-    "tractionRank": 23,
-    "tractionScore": 17,
-    "tractionReason": "Starter cards listed in stock, no disclosed orders"
+    "tractionRank": 26,
+    "tractionScore": 13,
+    "tractionReason": "Starter cards listed in stock; January availability planned, sales undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/spita-labs.md",

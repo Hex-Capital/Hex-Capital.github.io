@@ -43,11 +43,11 @@
     "EXIT": 40
   },
   "consolidatedAvg": 35.89,
-  "consolidatedRank": 10,
+  "consolidatedRank": 11,
   "traction": {
-    "tractionRank": 11,
-    "tractionScore": 59,
-    "tractionReason": "130,000+ signups, up from 50,000+, plus public-school pilots"
+    "tractionRank": 13,
+    "tractionScore": 58,
+    "tractionReason": "130,000+ signups, 6,900+ teachers, classroom pilots"
   },
   "paths": {
     "memo": "winter2027/memos/infinilearn.md",

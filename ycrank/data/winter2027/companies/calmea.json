@@ -1,0 +1,62 @@
+{
+  "slug": "calmea",
+  "name": "calmea",
+  "oneLiner": "Making every bed on earth monitor your health.",
+  "metadata": {
+    "website": "https://www.calmea.com",
+    "yc_page": "https://www.ycombinator.com/companies/calmea",
+    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/calmea))",
+    "industry": "Healthcare / Healthcare -> Consumer Health and Wellness",
+    "team_size": "4 ([Y Combinator](https://www.ycombinator.com/companies/calmea))",
+    "founder_count": "3",
+    "location": "ZH, Switzerland",
+    "tags": "Hardware, Sleep Tech, Consumer, Healthcare",
+    "yc_partner": "Jon Xu",
+    "emails": "alexander@calmea.com (Alexander Breuss, data protection contact), hello@calmea.com (general), privacy@calmea.com (privacy) ([calmea privacy notice](https://calmea.com/legal/privacy), [imprint](https://calmea.com/legal/imprint))"
+  },
+  "tags": [
+    "Hardware",
+    "Sleep Tech",
+    "Consumer",
+    "Healthcare"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-17T17:17:43.427Z",
+  "evalScores": {
+    "agi": {
+      "score": 17,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 36,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 34,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 17,
+    "HG": 36,
+    "EXIT": 34
+  },
+  "consolidatedAvg": 27.11,
+  "consolidatedRank": 30,
+  "traction": {
+    "tractionRank": 22,
+    "tractionScore": 32,
+    "tractionReason": "Engaged manufacturers for planned OEM pilots; pre-revenue"
+  },
+  "paths": {
+    "memo": "winter2027/memos/calmea.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/calmea.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/calmea.md",
+      "exit": "winter2027/evals/exit/calmea.md"
+    }
+  }
+}

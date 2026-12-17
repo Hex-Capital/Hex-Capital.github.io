@@ -43,11 +43,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 31.78,
-  "consolidatedRank": 19,
+  "consolidatedRank": 20,
   "traction": {
-    "tractionRank": 19,
-    "tractionScore": 37,
-    "tractionReason": "Early-partner preview and $950 refundable reservations offered, uptake undisclosed"
+    "tractionRank": 21,
+    "tractionScore": 35,
+    "tractionReason": "Unnamed early partners previewed Base Station; refundable reservation count undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/hiro-industries.md",

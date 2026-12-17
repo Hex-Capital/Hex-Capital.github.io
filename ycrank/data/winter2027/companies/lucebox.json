@@ -43,11 +43,11 @@
     "EXIT": 38
   },
   "consolidatedAvg": 35.89,
-  "consolidatedRank": 11,
+  "consolidatedRank": 12,
   "traction": {
-    "tractionRank": 6,
-    "tractionScore": 72,
-    "tractionReason": "Earlier workstation batch sold out, current $5,999 batch 73% sold"
+    "tractionRank": 7,
+    "tractionScore": 71,
+    "tractionReason": "$5,999 workstation batch 73% sold; Profound and Talkdesk named"
   },
   "paths": {
     "memo": "winter2027/memos/lucebox.md",

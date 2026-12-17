@@ -45,11 +45,11 @@
     "EXIT": 35
   },
   "consolidatedAvg": 32.44,
-  "consolidatedRank": 18,
+  "consolidatedRank": 19,
   "traction": {
     "tractionRank": 24,
-    "tractionScore": 15,
-    "tractionReason": "Current ERP pricing published, no disclosed customers or pilots"
+    "tractionScore": 17,
+    "tractionReason": "Current ERP pricing published; customers, pilots, and usage undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/plyxl.md",

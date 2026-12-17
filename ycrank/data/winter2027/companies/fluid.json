@@ -45,9 +45,9 @@
   "consolidatedAvg": 47.78,
   "consolidatedRank": 1,
   "traction": {
-    "tractionRank": 15,
-    "tractionScore": 49,
-    "tractionReason": "2,000+ Python jobs on the current runtime, paid usage undisclosed"
+    "tractionRank": 16,
+    "tractionScore": 51,
+    "tractionReason": "Current runtime ran 2,000+ Python jobs; paid compute available"
   },
   "paths": {
     "memo": "winter2027/memos/fluid.md",

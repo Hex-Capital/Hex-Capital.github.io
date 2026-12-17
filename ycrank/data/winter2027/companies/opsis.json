@@ -44,11 +44,11 @@
     "EXIT": 38
   },
   "consolidatedAvg": 37.33,
-  "consolidatedRank": 9,
+  "consolidatedRank": 10,
   "traction": {
     "tractionRank": 14,
-    "tractionScore": 51,
-    "tractionReason": "One paying annual-plan customer and reported weekly beta use"
+    "tractionScore": 55,
+    "tractionReason": "One disclosed paying annual-plan customer for current autocomplete product"
   },
   "paths": {
     "memo": "winter2027/memos/opsis.md",

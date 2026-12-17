@@ -43,10 +43,10 @@
     "EXIT": 43
   },
   "consolidatedAvg": 41.44,
-  "consolidatedRank": 5,
+  "consolidatedRank": 6,
   "traction": {
-    "tractionRank": 5,
-    "tractionScore": 74,
+    "tractionRank": 6,
+    "tractionScore": 73,
     "tractionReason": "Five-figure ARR, 510,000+ agent runs, hundreds of reported customers"
   },
   "paths": {

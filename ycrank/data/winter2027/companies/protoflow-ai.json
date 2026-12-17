@@ -44,11 +44,11 @@
     "EXIT": 42
   },
   "consolidatedAvg": 39.89,
-  "consolidatedRank": 6,
+  "consolidatedRank": 7,
   "traction": {
     "tractionRank": 12,
-    "tractionScore": 57,
-    "tractionReason": "800 daily users in November, current paid subscriber count undisclosed"
+    "tractionScore": 59,
+    "tractionReason": "800 daily users in November; engineers at 500+ companies"
   },
   "paths": {
     "memo": "winter2027/memos/protoflow-ai.md",

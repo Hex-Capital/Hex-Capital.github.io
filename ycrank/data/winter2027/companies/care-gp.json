@@ -44,11 +44,11 @@
     "EXIT": 54
   },
   "consolidatedAvg": 43.78,
-  "consolidatedRank": 3,
+  "consolidatedRank": 4,
   "traction": {
-    "tractionRank": 4,
-    "tractionScore": 82,
-    "tractionReason": "$200K ARR in 2025, currency unstated, 400+ clinics in 2026"
+    "tractionRank": 5,
+    "tractionScore": 79,
+    "tractionReason": "$200K ARR reported in 2025, 400+ clinics in 2026"
   },
   "paths": {
     "memo": "winter2027/memos/care-gp.md",

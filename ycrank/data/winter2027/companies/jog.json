@@ -43,11 +43,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 42.56,
-  "consolidatedRank": 4,
+  "consolidatedRank": 5,
   "traction": {
     "tractionRank": 2,
     "tractionScore": 94,
-    "tractionReason": "$1M run rate in three weeks, hundreds of customers"
+    "tractionReason": "$1M run rate in three weeks, hundreds of customers within a month"
   },
   "paths": {
     "memo": "winter2027/memos/jog.md",

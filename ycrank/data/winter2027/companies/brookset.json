@@ -1,0 +1,61 @@
+{
+  "slug": "brookset",
+  "name": "Brookset",
+  "oneLiner": "Infrastructure for Business Hedging on Regulated Exchanges",
+  "metadata": {
+    "website": "https://brookset.com",
+    "yc_page": "https://www.ycombinator.com/companies/brookset",
+    "batch": "Winter 2027",
+    "industry": "Fintech / Fintech",
+    "team_size": "1",
+    "founder_count": "1",
+    "location": "Philadelphia, PA, USA",
+    "tags": "Fintech, Analytics, Trading",
+    "yc_partner": "Harshita Arora",
+    "emails": "inquiries@brookset.com (demo and business inquiries, [Brookset Contact](https://brookset.com/contact)), careers@brookset.com (recruiting, [Brookset Careers](https://brookset.com/careers/go-to-market))"
+  },
+  "tags": [
+    "Fintech",
+    "Analytics",
+    "Trading"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-21T16:14:28.381Z",
+  "evalScores": {
+    "agi": {
+      "score": 15,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 36,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 30,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 15,
+    "HG": 36,
+    "EXIT": 30
+  },
+  "consolidatedAvg": 25.33,
+  "consolidatedRank": 33,
+  "traction": {
+    "tractionRank": 30,
+    "tractionScore": 9,
+    "tractionReason": "Snow-removal hedging use case described, no disclosed customers or transactions"
+  },
+  "paths": {
+    "memo": "winter2027/memos/brookset.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/brookset.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/brookset.md",
+      "exit": "winter2027/evals/exit/brookset.md"
+    }
+  }
+}

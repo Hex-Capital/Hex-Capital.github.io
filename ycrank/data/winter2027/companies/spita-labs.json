@@ -47,9 +47,9 @@
   "consolidatedAvg": 33.22,
   "consolidatedRank": 18,
   "traction": {
-    "tractionRank": 26,
-    "tractionScore": 13,
-    "tractionReason": "Starter cards listed in stock; January availability planned, sales undisclosed"
+    "tractionRank": 27,
+    "tractionScore": 16,
+    "tractionReason": "Starter cards listed, no disclosed orders or deployments"
   },
   "paths": {
     "memo": "winter2027/memos/spita-labs.md",

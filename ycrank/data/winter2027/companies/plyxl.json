@@ -47,9 +47,9 @@
   "consolidatedAvg": 32.44,
   "consolidatedRank": 19,
   "traction": {
-    "tractionRank": 24,
-    "tractionScore": 17,
-    "tractionReason": "Current ERP pricing published; customers, pilots, and usage undisclosed"
+    "tractionRank": 25,
+    "tractionScore": 21,
+    "tractionReason": "Current ERP pricing published, no disclosed customers or pilots"
   },
   "paths": {
     "memo": "winter2027/memos/plyxl.md",

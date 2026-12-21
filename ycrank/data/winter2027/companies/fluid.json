@@ -46,8 +46,8 @@
   "consolidatedRank": 1,
   "traction": {
     "tractionRank": 16,
-    "tractionScore": 51,
-    "tractionReason": "Current runtime ran 2,000+ Python jobs; paid compute available"
+    "tractionScore": 47,
+    "tractionReason": "2,000+ Python jobs on current runtime, revenue undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/fluid.md",

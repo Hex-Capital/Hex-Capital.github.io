@@ -270,9 +270,9 @@
                 <span>Traction</span><span class="mobile-sort-direction" aria-hidden="true" x-show="sortCol === 'tractionRank'">↑</span>
               </button>
             </template>
-            <button type="button" @click="sortMobileBy('revenue')" :aria-pressed="sortCol === 'revenue'"
-              aria-label="Sort by Slide ARR, high to low">
-              <span>Slide ARR</span><span class="mobile-sort-direction" aria-hidden="true" x-show="sortCol === 'revenue'">↓</span>
+            <button type="button" @click="sortMobileBy(mobileRevenueColumn)" :aria-pressed="sortCol === mobileRevenueColumn"
+              :aria-label="mobileRevenueColumn === 'revenue' ? 'Sort by Slide ARR, high to low' : 'Sort by memo date, newest first'">
+              <span x-text="mobileRevenueLabel"></span><span class="mobile-sort-direction" aria-hidden="true" x-show="sortCol === mobileRevenueColumn">↓</span>
             </button>
           </div>
 
@@ -294,10 +294,10 @@
                   <template x-if="hasMobileTraction">
                     <span class="mobile-company-number" x-text="row.tractionRank == null ? '–' : '#' + row.tractionRank"></span>
                   </template>
-                  <span class="mobile-company-number mobile-company-arr" x-text="row.revenue == null ? '' : formatRevenue(row.revenue)"></span>
+                  <span class="mobile-company-number mobile-company-arr" x-text="mobileRevenueColumn === 'memoDate' ? formatMemoDate(row.memoDate) : (row.revenue == null ? '' : formatRevenue(row.revenue))"></span>
                 </div>
                 <span class="sr-only" :id="'mobile-company-scores-' + row.slug"
-                  x-text="[...mobileEvaluators.map(thesis => thesis.fullName + ': ' + (row.scores?.[thesis.abbr] ?? 'Unavailable')), hasMobileTraction && 'Traction rank: ' + (row.tractionRank ?? 'Unavailable'), row.revenue != null && 'Slide ARR: ' + formatRevenue(row.revenue)].filter(Boolean).join('. ')"></span>
+                  x-text="[...mobileEvaluators.map(thesis => thesis.fullName + ': ' + (row.scores?.[thesis.abbr] ?? 'Unavailable')), hasMobileTraction && 'Traction rank: ' + (row.tractionRank ?? 'Unavailable'), mobileRevenueColumn === 'memoDate' ? 'Memo date: ' + (row.memoDate ? formatMemoDate(row.memoDate) : 'Unavailable') : row.revenue != null && 'Slide ARR: ' + formatRevenue(row.revenue)].filter(Boolean).join('. ')"></span>
                 <p class="mobile-company-description" x-show="row.oneLiner" x-text="row.oneLiner"></p>
 
                 <template x-if="expandedCompanySlug === row.slug">

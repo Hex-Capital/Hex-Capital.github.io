@@ -464,7 +464,8 @@ function app() {
     // --- Dashboard ---
 
     get sortCol() {
-      return this.mobileLayout ? this.mobileSort : this.desktopSort;
+      if (!this.mobileLayout) return this.desktopSort;
+      return ['revenue', 'memoDate'].includes(this.mobileSort) ? this.mobileRevenueColumn : this.mobileSort;
     },
 
     get sortDir() {
@@ -477,6 +478,14 @@ function app() {
 
     get hasMobileTraction() {
       return this.manifest?.table.some(row => row.tractionRank != null) ?? false;
+    },
+
+    get mobileRevenueColumn() {
+      return this.manifest?.table.some(row => row.revenue != null) ? 'revenue' : 'memoDate';
+    },
+
+    get mobileRevenueLabel() {
+      return this.mobileRevenueColumn === 'revenue' ? 'Slide ARR' : 'Memo Date';
     },
 
     sortMobileBy(col) {

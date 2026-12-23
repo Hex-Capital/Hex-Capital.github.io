@@ -46,10 +46,10 @@
     "EXIT": 29
   },
   "consolidatedAvg": 26,
-  "consolidatedRank": 32,
+  "consolidatedRank": 34,
   "traction": {
-    "tractionRank": 33,
-    "tractionScore": 3,
+    "tractionRank": 36,
+    "tractionScore": 0,
     "tractionReason": "No disclosed optical ground station deployments, customers, or revenue"
   },
   "paths": {

@@ -46,9 +46,9 @@
   "consolidatedAvg": 34.67,
   "consolidatedRank": 15,
   "traction": {
-    "tractionRank": 18,
-    "tractionScore": 43,
-    "tractionReason": "Live private beta with body shops, paid uptake undisclosed"
+    "tractionRank": 19,
+    "tractionScore": 46,
+    "tractionReason": "Private beta with auto body shops, paying count undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/rote.md",

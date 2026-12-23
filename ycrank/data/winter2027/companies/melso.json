@@ -46,9 +46,9 @@
   "consolidatedAvg": 33.56,
   "consolidatedRank": 16,
   "traction": {
-    "tractionRank": 9,
-    "tractionScore": 65,
-    "tractionReason": "1,000+ businesses use accounting tools, paid share undisclosed"
+    "tractionRank": 12,
+    "tractionScore": 59,
+    "tractionReason": "1,000+ businesses using accounting tools, paying share undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/melso.md",

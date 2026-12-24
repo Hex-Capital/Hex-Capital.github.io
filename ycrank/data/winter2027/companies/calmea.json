@@ -45,11 +45,11 @@
     "EXIT": 34
   },
   "consolidatedAvg": 27.11,
-  "consolidatedRank": 33,
+  "consolidatedRank": 34,
   "traction": {
     "tractionRank": 23,
-    "tractionScore": 34,
-    "tractionReason": "Engaged manufacturers for planned OEM pilots, reported pre-revenue"
+    "tractionScore": 33,
+    "tractionReason": "Manufacturers engaged for planned OEM pilots, explicitly pre-revenue"
   },
   "paths": {
     "memo": "winter2027/memos/calmea.md",

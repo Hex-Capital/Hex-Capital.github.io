@@ -46,9 +46,9 @@
   "consolidatedAvg": 35.11,
   "consolidatedRank": 13,
   "traction": {
-    "tractionRank": 24,
-    "tractionScore": 28,
-    "tractionReason": "Pilot evaluations and kit preorders open, no disclosed buyers"
+    "tractionRank": 25,
+    "tractionScore": 27,
+    "tractionReason": "Kit preorders and pilot evaluations open, uptake undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/sculpta.md",

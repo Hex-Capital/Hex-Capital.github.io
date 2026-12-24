@@ -45,10 +45,10 @@
     "EXIT": 30
   },
   "consolidatedAvg": 25.11,
-  "consolidatedRank": 36,
+  "consolidatedRank": 37,
   "traction": {
-    "tractionRank": 35,
-    "tractionScore": 1,
+    "tractionRank": 37,
+    "tractionScore": 4,
     "tractionReason": "No disclosed wearable users, pilots, or revenue"
   },
   "paths": {

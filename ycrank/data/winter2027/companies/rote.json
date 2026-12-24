@@ -46,9 +46,9 @@
   "consolidatedAvg": 34.67,
   "consolidatedRank": 15,
   "traction": {
-    "tractionRank": 19,
-    "tractionScore": 46,
-    "tractionReason": "Private beta with auto body shops, paying count undisclosed"
+    "tractionRank": 17,
+    "tractionScore": 49,
+    "tractionReason": "Auto body shops used private beta for insurance disputes"
   },
   "paths": {
     "memo": "winter2027/memos/rote.md",

@@ -1,0 +1,60 @@
+{
+  "slug": "mayter",
+  "name": "Mayter",
+  "oneLiner": "Robot-powered mechanic shops",
+  "metadata": {
+    "website": "https://Mayter.AI",
+    "yc_page": "https://www.ycombinator.com/companies/mayter",
+    "batch": "Winter 2027",
+    "industry": "Industrials / Industrials -> Automotive",
+    "team_size": "2",
+    "founder_count": "2",
+    "location": "San Francisco, CA, USA",
+    "tags": "Robotics, Automotive",
+    "yc_partner": "Vivian Midha Shen",
+    "emails": "swayam@mayter.ai — Swayam Shrimali, CTO and published contact for service, fleets, partnerships, and privacy ([Mayter Contact](https://mayter.ai/contact))"
+  },
+  "tags": [
+    "Robotics",
+    "Automotive"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-24T11:07:50.714Z",
+  "evalScores": {
+    "agi": {
+      "score": 34,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 38,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 32,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 34,
+    "HG": 38,
+    "EXIT": 32
+  },
+  "consolidatedAvg": 30.89,
+  "consolidatedRank": 26,
+  "traction": {
+    "tractionRank": 19,
+    "tractionScore": 45,
+    "tractionReason": "San Francisco shop handles customer vehicles, payments undisclosed"
+  },
+  "paths": {
+    "memo": "winter2027/memos/mayter.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/mayter.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/mayter.md",
+      "exit": "winter2027/evals/exit/mayter.md"
+    }
+  }
+}

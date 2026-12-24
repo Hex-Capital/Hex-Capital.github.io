@@ -47,9 +47,9 @@
   "consolidatedAvg": 31.44,
   "consolidatedRank": 22,
   "traction": {
-    "tractionRank": 29,
-    "tractionScore": 10,
-    "tractionReason": "Subscription terms published, no disclosed customers or revenue"
+    "tractionRank": 32,
+    "tractionScore": 9,
+    "tractionReason": "Subscription terms published, no disclosed customers or pilots"
   },
   "paths": {
     "memo": "winter2027/memos/sesa.md",

@@ -45,11 +45,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 27.56,
-  "consolidatedRank": 31,
+  "consolidatedRank": 32,
   "traction": {
     "tractionRank": 33,
-    "tractionScore": 3,
-    "tractionReason": "No disclosed customers or pilots for its maintenance robots"
+    "tractionScore": 8,
+    "tractionReason": "75 LinkedIn followers, no disclosed maintenance deployments"
   },
   "paths": {
     "memo": "winter2027/memos/nuum-robotics.md",

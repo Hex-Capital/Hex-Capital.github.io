@@ -48,8 +48,8 @@
   "consolidatedRank": 20,
   "traction": {
     "tractionRank": 28,
-    "tractionScore": 12,
-    "tractionReason": "ERP pricing published, no disclosed ERP customers or pilots"
+    "tractionScore": 16,
+    "tractionReason": "Published ERP pricing, no disclosed ERP customers or pilots"
   },
   "paths": {
     "memo": "winter2027/memos/plyxl.md",

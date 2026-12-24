@@ -46,8 +46,8 @@
   "consolidatedRank": 12,
   "traction": {
     "tractionRank": 8,
-    "tractionScore": 68,
-    "tractionReason": "Current workstation batch 73% sold, capacity undisclosed"
+    "tractionScore": 69,
+    "tractionReason": "Workstation batch sold out, next batch 73% sold, named business buyers"
   },
   "paths": {
     "memo": "winter2027/memos/lucebox.md",

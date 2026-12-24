@@ -46,9 +46,9 @@
   "consolidatedAvg": 31,
   "consolidatedRank": 25,
   "traction": {
-    "tractionRank": 10,
-    "tractionScore": 62,
-    "tractionReason": "Reports moving freight nationwide under a per-shipment brokerage model"
+    "tractionRank": 11,
+    "tractionScore": 64,
+    "tractionReason": "Moving freight nationwide, with reported Fortune 500 shipper signings"
   },
   "paths": {
     "memo": "winter2027/memos/linklane.md",

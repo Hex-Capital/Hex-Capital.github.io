@@ -45,9 +45,9 @@
   "consolidatedAvg": 31.78,
   "consolidatedRank": 21,
   "traction": {
-    "tractionRank": 21,
-    "tractionScore": 41,
-    "tractionReason": "Early-partner preview, refundable reservations with no disclosed count"
+    "tractionRank": 24,
+    "tractionScore": 31,
+    "tractionReason": "Early-partner preview and refundable reservations, reservation count undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/hiro-industries.md",

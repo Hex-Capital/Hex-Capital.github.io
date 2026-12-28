@@ -44,11 +44,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 32.89,
-  "consolidatedRank": 19,
+  "consolidatedRank": 21,
   "traction": {
     "tractionRank": 9,
-    "tractionScore": 67,
-    "tractionReason": "Multiple paying intelligence and risk advisory customers, revenue undisclosed"
+    "tractionScore": 65,
+    "tractionReason": "Paying corporate intelligence and risk advisory customers, revenue undisclosed."
   },
   "paths": {
     "memo": "winter2027/memos/satorus-group.md",

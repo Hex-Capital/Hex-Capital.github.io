@@ -44,9 +44,9 @@
   "consolidatedAvg": 38.78,
   "consolidatedRank": 9,
   "traction": {
-    "tractionRank": 22,
+    "tractionRank": 24,
     "tractionScore": 36,
-    "tractionReason": "Named developer testimonial after public signup, revenue undisclosed"
+    "tractionReason": "Public signup and one named user testimonial, paid uptake undisclosed."
   },
   "paths": {
     "memo": "winter2027/memos/tesser.md",

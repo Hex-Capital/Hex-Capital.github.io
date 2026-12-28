@@ -44,11 +44,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 31.44,
-  "consolidatedRank": 23,
+  "consolidatedRank": 25,
   "traction": {
-    "tractionRank": 18,
-    "tractionScore": 47,
-    "tractionReason": "Towel-folding robot piloted at one Hilton-branded property"
+    "tractionRank": 20,
+    "tractionScore": 49,
+    "tractionReason": "One Vibe 01 pilot at a Hilton-branded property, billing planned."
   },
   "paths": {
     "memo": "winter2027/memos/vibe-robotics.md",

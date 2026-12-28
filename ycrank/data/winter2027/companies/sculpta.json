@@ -44,11 +44,11 @@
     "EXIT": 45
   },
   "consolidatedAvg": 35.11,
-  "consolidatedRank": 13,
+  "consolidatedRank": 14,
   "traction": {
-    "tractionRank": 25,
-    "tractionScore": 27,
-    "tractionReason": "Kit preorders and pilot evaluations open, uptake undisclosed"
+    "tractionRank": 27,
+    "tractionScore": 26,
+    "tractionReason": "BOB-seq pilot applications and kit preorders open, bookings undisclosed."
   },
   "paths": {
     "memo": "winter2027/memos/sculpta.md",

@@ -46,9 +46,9 @@
   "consolidatedAvg": 37.33,
   "consolidatedRank": 10,
   "traction": {
-    "tractionRank": 15,
-    "tractionScore": 53,
-    "tractionReason": "One paying annual-plan customer and reported weekly autocomplete beta use"
+    "tractionRank": 16,
+    "tractionScore": 55,
+    "tractionReason": "One disclosed paying annual-plan customer for the autocomplete product."
   },
   "paths": {
     "memo": "winter2027/memos/opsis.md",

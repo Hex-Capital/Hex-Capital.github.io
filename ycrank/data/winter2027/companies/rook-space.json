@@ -46,11 +46,11 @@
     "EXIT": 29
   },
   "consolidatedAvg": 26,
-  "consolidatedRank": 35,
+  "consolidatedRank": 37,
   "traction": {
-    "tractionRank": 36,
-    "tractionScore": 5,
-    "tractionReason": "No disclosed optical ground station customers or pilots"
+    "tractionRank": 38,
+    "tractionScore": 1,
+    "tractionReason": "No disclosed optical ground station deployments or customer commitments."
   },
   "paths": {
     "memo": "winter2027/memos/rook-space.md",

@@ -44,11 +44,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 34.67,
-  "consolidatedRank": 15,
+  "consolidatedRank": 16,
   "traction": {
-    "tractionRank": 17,
-    "tractionScore": 49,
-    "tractionReason": "Auto body shops used private beta for insurance disputes"
+    "tractionRank": 19,
+    "tractionScore": 50,
+    "tractionReason": "Private-beta auto body shops using claims workflows, paid uptake undisclosed."
   },
   "paths": {
     "memo": "winter2027/memos/rote.md",

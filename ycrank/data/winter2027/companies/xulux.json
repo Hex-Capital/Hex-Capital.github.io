@@ -44,11 +44,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 30.33,
-  "consolidatedRank": 28,
+  "consolidatedRank": 30,
   "traction": {
-    "tractionRank": 20,
-    "tractionScore": 43,
-    "tractionReason": "First evaluation package landed in assistant-ui’s public repository"
+    "tractionRank": 22,
+    "tractionScore": 44,
+    "tractionReason": "First evaluation package landed in assistant-ui’s repository, payment undisclosed."
   },
   "paths": {
     "memo": "winter2027/memos/xulux.md",

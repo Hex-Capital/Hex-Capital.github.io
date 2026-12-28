@@ -1,0 +1,62 @@
+{
+  "slug": "cloudfield",
+  "name": "Cloudfield",
+  "oneLiner": "Multiplayer cloud sandboxes for AI coding agents",
+  "metadata": {
+    "website": "https://cloudfield.ai/",
+    "yc_page": "https://www.ycombinator.com/companies/cloudfield",
+    "batch": "Winter 2027",
+    "industry": "B2B / B2B -> Infrastructure",
+    "team_size": "4",
+    "founder_count": "3",
+    "location": "San Francisco, CA, USA",
+    "tags": "Developer Tools, Swarm AI, DevOps, Enterprise Software",
+    "yc_partner": "Jared Friedman",
+    "emails": "hugo@cloudfield.ai — Hugo Huang, security reports ([Cloudfield GitHub docs](https://github.com/3xDevOps/cloudfield/blob/main/docs/failure-handling.md), via search snippet), team@cloudfield.ai — shared support ([Cloudfield GitHub README](https://github.com/3xDevOps/cloudfield)), team@onaether.dev — legacy edge privacy requests ([Cloudfield app privacy policy](https://cloudfield.ai/docs/privacy))"
+  },
+  "tags": [
+    "Developer Tools",
+    "Swarm AI",
+    "DevOps",
+    "Enterprise Software"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-28T11:00:42.872Z",
+  "evalScores": {
+    "agi": {
+      "score": 16,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 58,
+      "maxScore": 100,
+      "tier": "Neutral"
+    },
+    "exit": {
+      "score": 37,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 16,
+    "HG": 58,
+    "EXIT": 37
+  },
+  "consolidatedAvg": 35.22,
+  "consolidatedRank": 13,
+  "traction": {
+    "tractionRank": 26,
+    "tractionScore": 29,
+    "tractionReason": "Shipped self-hosted runtime with 19 GitHub stars and four forks."
+  },
+  "paths": {
+    "memo": "winter2027/memos/cloudfield.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/cloudfield.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/cloudfield.md",
+      "exit": "winter2027/evals/exit/cloudfield.md"
+    }
+  }
+}

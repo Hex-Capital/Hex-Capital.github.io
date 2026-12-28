@@ -45,11 +45,11 @@
     "EXIT": 42
   },
   "consolidatedAvg": 31.44,
-  "consolidatedRank": 22,
+  "consolidatedRank": 24,
   "traction": {
     "tractionRank": 32,
-    "tractionScore": 9,
-    "tractionReason": "Subscription terms published, no disclosed customers or pilots"
+    "tractionScore": 10,
+    "tractionReason": "Published subscription terms, no disclosed customers or product usage."
   },
   "paths": {
     "memo": "winter2027/memos/sesa.md",

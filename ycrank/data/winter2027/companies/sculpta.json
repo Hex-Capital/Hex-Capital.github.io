@@ -46,9 +46,9 @@
   "consolidatedAvg": 35.11,
   "consolidatedRank": 14,
   "traction": {
-    "tractionRank": 27,
-    "tractionScore": 26,
-    "tractionReason": "BOB-seq pilot applications and kit preorders open, bookings undisclosed."
+    "tractionRank": 28,
+    "tractionScore": 24,
+    "tractionReason": "Kit preorders and pilot evaluations open, bookings undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/sculpta.md",

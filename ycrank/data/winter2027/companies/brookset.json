@@ -44,11 +44,11 @@
     "EXIT": 30
   },
   "consolidatedAvg": 25.33,
-  "consolidatedRank": 38,
+  "consolidatedRank": 40,
   "traction": {
-    "tractionRank": 37,
-    "tractionScore": 2,
-    "tractionReason": "Snow-removal hedging use case described, no disclosed customers or contracts."
+    "tractionRank": 38,
+    "tractionScore": 11,
+    "tractionReason": "Snow-removal hedging use case described, customer activity undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/brookset.md",

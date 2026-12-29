@@ -44,11 +44,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 31,
-  "consolidatedRank": 27,
+  "consolidatedRank": 28,
   "traction": {
     "tractionRank": 11,
     "tractionScore": 61,
-    "tractionReason": "Moving freight nationwide, reported signings with unnamed Fortune 500 shippers."
+    "tractionReason": "Reports moving freight nationwide, shipment volumes and brokerage revenue undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/linklane.md",

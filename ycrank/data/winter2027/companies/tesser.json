@@ -44,9 +44,9 @@
   "consolidatedAvg": 38.78,
   "consolidatedRank": 9,
   "traction": {
-    "tractionRank": 24,
-    "tractionScore": 36,
-    "tractionReason": "Public signup and one named user testimonial, paid uptake undisclosed."
+    "tractionRank": 26,
+    "tractionScore": 38,
+    "tractionReason": "Public signup and one user testimonial, paid adoption undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/tesser.md",

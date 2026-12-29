@@ -46,11 +46,11 @@
     "EXIT": 44
   },
   "consolidatedAvg": 30.89,
-  "consolidatedRank": 29,
+  "consolidatedRank": 30,
   "traction": {
     "tractionRank": 10,
     "tractionScore": 63,
-    "tractionReason": "Three insurance placements in one week, commission amounts undisclosed."
+    "tractionReason": "Three insurance placements in one week, commission amounts undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/risklytics.md",

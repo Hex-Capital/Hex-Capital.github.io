@@ -44,11 +44,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 29.78,
-  "consolidatedRank": 31,
+  "consolidatedRank": 32,
   "traction": {
-    "tractionRank": 34,
-    "tractionScore": 6,
-    "tractionReason": "No disclosed customers or active users for the startup OS."
+    "tractionRank": 36,
+    "tractionScore": 13,
+    "tractionReason": "82 LinkedIn followers, startup OS usage undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/luminary.md",

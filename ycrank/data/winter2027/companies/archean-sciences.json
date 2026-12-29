@@ -1,0 +1,61 @@
+{
+  "slug": "archean-sciences",
+  "name": "Archean Sciences",
+  "oneLiner": "Engineered neural tissue for human health and biohybrid computing.",
+  "metadata": {
+    "website": "https://archean.bio/",
+    "yc_page": "https://www.ycombinator.com/companies/archean-sciences",
+    "batch": "Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/archean-sciences))",
+    "industry": "Healthcare / Healthcare -> Industrial Bio",
+    "team_size": "3 ([Y Combinator](https://www.ycombinator.com/companies/archean-sciences))",
+    "founder_count": "2",
+    "location": "Champaign, IL, USA",
+    "tags": "Hardware, Neurotechnology, Synthetic Biology",
+    "yc_partner": "Gustaf Alstromer",
+    "emails": "contact@archean.bio ([Archean Sciences](https://archean.bio/#contact), general inquiries), careers@archean.bio ([Champaign County EDC job board](https://jobs.makeitcu.com/companies/university-of-illinois-research-park-2-d7f805ea-4341-4794-93f6-4a4be0215a9e/jobs/77405039-mechatronics-system-engineer-archean-sciences), recruiting)"
+  },
+  "tags": [
+    "Hardware",
+    "Neurotechnology",
+    "Synthetic Biology"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-29T11:08:28.909Z",
+  "evalScores": {
+    "agi": {
+      "score": 19,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 31,
+      "maxScore": 100,
+      "tier": "Pass"
+    },
+    "exit": {
+      "score": 43,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 19,
+    "HG": 31,
+    "EXIT": 43
+  },
+  "consolidatedAvg": 28.89,
+  "consolidatedRank": 34,
+  "traction": {
+    "tractionRank": 33,
+    "tractionScore": 16,
+    "tractionReason": "Reports over one year of platform uptime, August filing reported zero revenue"
+  },
+  "paths": {
+    "memo": "winter2027/memos/archean-sciences.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/archean-sciences.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/archean-sciences.md",
+      "exit": "winter2027/evals/exit/archean-sciences.md"
+    }
+  }
+}

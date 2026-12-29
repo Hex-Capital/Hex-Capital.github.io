@@ -45,11 +45,11 @@
     "EXIT": 46
   },
   "consolidatedAvg": 33.44,
-  "consolidatedRank": 18,
+  "consolidatedRank": 19,
   "traction": {
-    "tractionRank": 17,
-    "tractionScore": 54,
-    "tractionReason": "U.S. dealership-group deployments, site count and payment status undisclosed."
+    "tractionRank": 15,
+    "tractionScore": 55,
+    "tractionReason": "Reported U.S. dealership-group deployments, site count and payment status undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/torque.md",

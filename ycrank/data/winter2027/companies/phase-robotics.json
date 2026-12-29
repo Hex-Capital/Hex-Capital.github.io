@@ -44,11 +44,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 31.22,
-  "consolidatedRank": 26,
+  "consolidatedRank": 27,
   "traction": {
-    "tractionRank": 28,
-    "tractionScore": 22,
-    "tractionReason": "Phalanx early-access waitlist announced, signup count undisclosed."
+    "tractionRank": 29,
+    "tractionScore": 21,
+    "tractionReason": "Phalanx early-access waitlist announced, signup count undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/phase-robotics.md",

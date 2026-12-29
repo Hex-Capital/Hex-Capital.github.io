@@ -1,0 +1,63 @@
+{
+  "slug": "hexera",
+  "name": "Hexera",
+  "oneLiner": "Automating your simulation preprocessing workflow",
+  "metadata": {
+    "website": "https://hexera.ai",
+    "yc_page": "https://www.ycombinator.com/companies/hexera",
+    "batch": "Winter 2027",
+    "industry": "B2B / B2B -> Engineering, Product and Design",
+    "team_size": "[4](https://www.ycombinator.com/companies/hexera)",
+    "founder_count": "1",
+    "location": "San Francisco, CA, USA",
+    "tags": "Hard Tech, Workflow Automation, Aerospace, AI, Automotive",
+    "yc_partner": "Raphael Schaad",
+    "emails": "pranav.kannepalli@gmail.com (Pranav Kannepalli’s public developer-profile contact, [GitHub](https://github.com/pranavkannepalli)), founders@hexera.ai (shared open-source inquiries, [Hexera on Hugging Face](https://huggingface.co/hexera-org))"
+  },
+  "tags": [
+    "Hard Tech",
+    "Workflow Automation",
+    "Aerospace",
+    "AI",
+    "Automotive"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-29T11:06:38.985Z",
+  "evalScores": {
+    "agi": {
+      "score": 15,
+      "maxScore": 150,
+      "tier": "Strong Pass"
+    },
+    "hypergrowth": {
+      "score": 53,
+      "maxScore": 100,
+      "tier": "Neutral"
+    },
+    "exit": {
+      "score": 39,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 15,
+    "HG": 53,
+    "EXIT": 39
+  },
+  "consolidatedAvg": 34,
+  "consolidatedRank": 17,
+  "traction": {
+    "tractionRank": 23,
+    "tractionScore": 43,
+    "tractionReason": "7,027 monthly open-source model downloads, paid console usage undisclosed"
+  },
+  "paths": {
+    "memo": "winter2027/memos/hexera.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/hexera.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/hexera.md",
+      "exit": "winter2027/evals/exit/hexera.md"
+    }
+  }
+}

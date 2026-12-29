@@ -45,11 +45,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 27.56,
-  "consolidatedRank": 34,
+  "consolidatedRank": 36,
   "traction": {
-    "tractionRank": 36,
-    "tractionScore": 3,
-    "tractionReason": "No disclosed maintenance robot pilots, deployments, or sales."
+    "tractionRank": 39,
+    "tractionScore": 10,
+    "tractionReason": "Maintenance robot customers and pilots undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/nuum-robotics.md",

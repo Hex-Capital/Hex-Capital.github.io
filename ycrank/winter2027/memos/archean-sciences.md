@@ -1,0 +1,88 @@
+﻿# Archean Sciences
+
+> Engineered neural tissue for human health and biohybrid computing.
+
+| Field | Value |
+|-------|-------|
+| Website | https://archean.bio/ |
+| YC Page | https://www.ycombinator.com/companies/archean-sciences |
+| Batch | Winter 2027 ([Y Combinator](https://www.ycombinator.com/companies/archean-sciences)) |
+| Industry | Healthcare / Healthcare -> Industrial Bio |
+| Team Size | 3 ([Y Combinator](https://www.ycombinator.com/companies/archean-sciences)) |
+| Founder Count | 2 |
+| Location | Champaign, IL, USA |
+| Tags | Hardware, Neurotechnology, Synthetic Biology |
+| YC Partner | Gustaf Alstromer ([Y Combinator](https://www.ycombinator.com/companies/archean-sciences)) |
+| Emails | contact@archean.bio ([Archean Sciences](https://archean.bio/#contact), general inquiries), careers@archean.bio ([Champaign County EDC job board](https://jobs.makeitcu.com/companies/university-of-illinois-research-park-2-d7f805ea-4341-4794-93f6-4a4be0215a9e/jobs/77405039-mechatronics-system-engineer-archean-sciences), recruiting) |
+
+## The Idea
+
+- **Problem:** Neurological drug developers use animal studies and cell assays that can miss human responses, and TechNexus reports clinical failure rates above 90% for neurological drug candidates ([TechNexus Venture Collaborative, 2026](https://www.technexus.com/neurons-on-a-chip-how-archean-sciences-is-rethinking-drug-development-and-computing-at-once/)).
+- **Approach:** Archean connects living human neurons on chips to recording and stimulation hardware and uses software to automate experiments, maintain cultures, and measure changes in neural activity ([Archean Sciences](https://archean.bio/), [University of Illinois, Apr 2026](https://mechse.illinois.edu/news/82503)).
+- **Differentiation:** Archean is building one experimental platform for neurological drug research and biohybrid computing, while 28bio sells organoid-based neurotoxicity testing, FinalSpark offers remote organoid experiments, Cortical Labs sells a standalone biological computer, and TBC applies neuron-derived software to AI video ([Archean Sciences](https://archean.bio/), [28bio](https://www.28bio.com/), [FinalSpark](https://finalspark.com/neuroplatform/), [Cortical Labs](https://corticallabs.com/), [AWS, Sep 2026](https://press.aboutamazon.com/aws/2026/9/the-biological-computing-co-partners-with-aws-to-bring-worlds-first-neuron-derived-ai-video-model-to-market)).
+- **Business Model:** [Inferred]: Paid contract studies are a possible initial revenue source given the reported plans to service contracts from a commercial lab in Champaign ([TechNexus Venture Collaborative, 2026](https://www.technexus.com/neurons-on-a-chip-how-archean-sciences-is-rethinking-drug-development-and-computing-at-once/)).
+- **TAM/SAM:** A healthcare-side proxy is the global brain-on-chip model market, estimated at $142 million in 2026 with 18.4% projected CAGR through 2036 ([Market Research Intellect, Oct 2026](https://www.marketresearchintellect.com/product/brain-on-chip-model-market/)).
+- **GTM / Distribution:** TechNexus identified neurological drug development as the initial application and reported that Archean was building out its Champaign lab to begin servicing contracts ([TechNexus Venture Collaborative, 2026](https://www.technexus.com/neurons-on-a-chip-how-archean-sciences-is-rethinking-drug-development-and-computing-at-once/)).
+
+## Defensibility
+
+- **Moat today:** TechNexus reported a patent application covering core technology, and the University of Illinois traced the platform to its NSF-funded Mind in Vitro research ([TechNexus Venture Collaborative, 2026](https://www.technexus.com/neurons-on-a-chip-how-archean-sciences-is-rethinking-drug-development-and-computing-at-once/), [Illinois Institute for Genomic Biology, 2026](https://www.igb.illinois.edu/index.php/article/innovations-take-root-igb)).
+- **Future moat:** [Inferred]: Repeated recordings linked to experimental outcomes could improve assay prediction, with predictive gains from Archean’s reported dataset still unverified publicly ([TechNexus Venture Collaborative, 2026](https://www.technexus.com/neurons-on-a-chip-how-archean-sciences-is-rethinking-drug-development-and-computing-at-once/)).
+- **Market structure:** No structural barrier identified at this stage.
+- **Commoditization risk:** Cortical Labs and FinalSpark already offer access to living-neuron systems, and Gazzola’s university team has published open-source neural interfacing research ([Cortical Labs](https://corticallabs.com/), [FinalSpark](https://finalspark.com/neuroplatform/), [Advanced Science, Dec 2023](https://mattia-lab.com/wp-content/uploads/2024/01/xz_zd_shk_gu_mg_AdvancedScience.pdf)).
+
+## Market & Traction
+
+- **Traction signals:**
+  - $4.3 million pre-seed announced Dec 28 with nvp capital, Forum Ventures, TitletownTech, and Y Combinator among the participants ([Archean Sciences on X via teapawt, Dec 2026](https://www.teapaw.org/ArcheanSciences/status/2137665863385821624)).
+  - $385,000 in SAFE sales to 8 investors as of the August filing, with first sale on May 27 ([SEC Form D, Aug 2026](https://www.sec.gov/Archives/edgar/data/2150107/000215010726000001/xslFormDX01/primary_doc.xml)).
+  - Cozad grand prize of $100,000 from TechNexus, plus $10,000 each from Illinois Ventures and Origin Ventures ([University of Illinois, Apr 2026](https://landuyt.illinois.edu/news/82423)).
+  - First place at Engineering Open House and an Illinois Proof-of-Concept award ([Austin Ellis-Mohr on LinkedIn, Apr 2026](https://www.linkedin.com/feed/update/urn:li:activity:7452750552272130048/), [Illinois Institute for Genomic Biology, 2026](https://www.igb.illinois.edu/index.php/article/innovations-take-root-igb)).
+  - Over one year of continuous platform operation and terabytes of data generated per day, as reported by Archean to its investor ([TechNexus Venture Collaborative, 2026](https://www.technexus.com/neurons-on-a-chip-how-archean-sciences-is-rethinking-drug-development-and-computing-at-once/)).
+  - Up to 98% accuracy on a logic operation in a University of Illinois study co-authored by Ellis-Mohr and advisor Lav Varshney ([Science Advances, Dec 2026](https://www.science.org/doi/10.1126/sciadv.ael0460)).
+  - Coverage of the Cozad win by *The News-Gazette* and IT BOLTWISE, and coverage of SAFE financing by RuntimeWire ([Archean on LinkedIn, Apr 2026](https://www.linkedin.com/company/archean-sciences/), [IT BOLTWISE, Apr 2026](https://www.it-boltwise.de/archean-sciences-fortschritte-in-der-neuronalen-forschung-mit-brain-on-a-chip.html), [RuntimeWire, Aug 2026](https://runtimewire.com/article/archean-sciences-raises-385000-living-neuron-computers)).
+  - 247 LinkedIn followers, 113 X followers, and hardware and software engineering openings ([LinkedIn, Dec 29, 2026](https://www.linkedin.com/company/archean-sciences/), [X via teapawt, Dec 29, 2026](https://www.teapaw.org/ArcheanSciences), [Archean Careers, Dec 29, 2026](https://archean.bio/careers/)).
+- **Competitors:**
+  - **28bio, formerly AxoSim ($19.4M raised across disclosed offerings, revenue unknown):** Focuses on CNS safety and efficacy testing with human brain organoids, with $8.52M sold in its latest equity offering as of October 2026 and no public lead identified ([28bio](https://www.28bio.com/), [13F Info filing history](https://13f.info/form-d/0001769360-28bio-inc), [SEC Form D/A, Oct 2026](https://www.sec.gov/Archives/edgar/data/1769360/000176936026000003/xslFormDX01/primary_doc.xml)).
+  - **Cortical Labs (at least $10M raised, revenue unknown):** Sells the CL1 biological computer for lab and remote use, with an undisclosed March 2026 round led by Horizons Ventures and 3C following its $10M 2023 raise ([Cortical Labs](https://corticallabs.com/), [Cortical Labs, Mar 2026](https://www.corticallabs.com/press/gobi-partners-backs-cortical-labs-to-advance-the-next-frontier-of-biological-intelligence/), [TechCrunch, Apr 2023](https://techcrunch.com/2023/04/19/cortical-labs-raises-10m-for-its-pong-playing-stem-cells-which-eventually-could-power-ai/)).
+  - **The Biological Computing Co. (over $50M raised, revenue unknown):** Distributes neuron-derived AI video software through AWS and raised a further $25M after its Primary-led seed closed in March 2026, with no lead named for the follow-on ([WIRED, Sep 2026](https://www.wired.com/story/ai-models-built-from-rat-brains-are-about-to-become-a-reality/)).
+  - **FinalSpark (bootstrapped as of September 2026, funding amount and revenue unknown):** Offers researchers remote access to living organoids through Neuroplatform and was seeking outside investment in September ([FinalSpark](https://finalspark.com/neuroplatform/), [The Underdog Physician, Sep 2026](https://podcasts.apple.com/dk/podcast/finalsparks-bootstrapped-biocomputing-journey-transparency/id1619692532?i=1000788352292&l=da)).
+- **Why now:** [Inferred]: The FDA’s September 2026 rule clarifying when non-animal methods can be used for preclinical safety testing creates a regulatory opening for validated human-cell assays ([FDA, Sep 2026](https://www.fda.gov/news-events/press-announcements/fda-updates-regulations-advance-innovative-alternatives-animal-testing)).
+
+## Founders & Team
+
+- **Austin Ellis-Mohr (CEO):** Direct company email — No public data found.
+  - Background: Cornell B.S. and University of Illinois Urbana-Champaign Ph.D. in electrical and computer engineering, with research on neuromorphic hardware and biological intelligence ([Illinois DIGI-MAT](https://digi-mat.ncsa.illinois.edu/people/trainees), [Ellis-Mohr’s publications](https://www.austinellismohr.com/works)). Prior startups or exits — No public data found.
+  - Twitter/X: @austinellismohr, 108 followers ([X via teapawt, Dec 2026](https://www.teapaw.org/austinellismohr)).
+  - LinkedIn: Headline unavailable, 675 followers in the indexed profile ([LinkedIn, via search snippet](https://www.linkedin.com/in/austin-ellis-mohr)).
+  - GitHub: No public repos found.
+- **Mattia Gazzola (CSO):** University contact mgazzola@illinois.edu ([Illinois MechSE](https://mechse.illinois.edu/people/profile/mgazzola)). Direct company email — No public data found.
+  - Background: ETH Zurich mechanical engineering Ph.D., Harvard postdoctoral fellow, and Illinois associate professor researching living-neuron interfaces and soft robotics ([Illinois MechSE](https://mechse.illinois.edu/people/profile/mgazzola), [Illinois Coordinated Science Laboratory](https://csl.illinois.edu/events/future-computing-symposium/mind-in-vitro-a-bio-hybrid-perspective-on-computing-and-robotic)). Prior startups or exits — No public data found.
+  - Twitter/X: No public account found.
+  - LinkedIn: Headline unavailable, 224 followers in the indexed profile ([LinkedIn, via search snippet](https://www.linkedin.com/in/mattia-gazzola-82642a84)).
+  - GitHub: @GazzolaLab is the lab account, with 373 stars on PyElastica ([GitHub, Dec 2026](https://github.com/GazzolaLab/PyElastica)).
+- **Co-founder relationship:** Archean’s leadership page identifies Ellis-Mohr and Gazzola as its founders, and their University of Illinois collaboration included a September 2024 DOE workshop paper on computing with living neurons ([Archean Sciences](https://archean.bio/#leadership), [DOE workshop paper](https://zenodo.org/records/15756519)).
+- **Founder-market fit:** Ellis-Mohr’s research on information flow in living neurons and Gazzola’s work on neural interfaces underpin the platform, and Archean lists Lav Varshney and Gene Robinson as advisors ([Ellis-Mohr’s publications](https://www.austinellismohr.com/works), [Illinois Institute for Genomic Biology](https://www.igb.illinois.edu/index.php/article/innovations-take-root-igb), [Archean Sciences](https://archean.bio/#leadership)).
+
+## Key Risks
+
+- **Technical feasibility:** [Inferred]: Scaling from individual logic operations to useful compute workloads remains a performance risk given the scope of the published university demonstration ([Science Advances, Dec 2026](https://www.science.org/doi/10.1126/sciadv.ael0460)).
+- **Clinical translation:** [Inferred]: Drug developers need evidence that Archean’s assay outputs predict human outcomes, the kind of prospective validation described in the FDA’s roadmap ([TechNexus Venture Collaborative, 2026](https://www.technexus.com/neurons-on-a-chip-how-archean-sciences-is-rethinking-drug-development-and-computing-at-once/), [FDA roadmap, Apr 2025](https://www.fda.gov/files/newsroom/published/roadmap_to_reducing_animal_testing_in_preclinical_safety_studies.pdf#page=7)).
+- **Culture reliability:** Archean identifies tissue longevity and reliability as engineering objectives and is hiring for fluid-handling and environmental controls to address them ([Archean Careers, Dec 2026](https://archean.bio/careers/)).
+- **Commercial substitution:** [Inferred]: 28bio’s retrospective seizure-liability study gives neurological drug developers a competing assay with published validation data to evaluate ([28bio Endurance Study](https://www.28bio.com/)).
+
+## Key Facts
+
+| Dimension | Data |
+|-----------|------|
+| TAM | Healthcare proxy: $142M global brain-on-chip model market in 2026, 18.4% projected CAGR through 2036 ([Market Research Intellect, Oct 2026](https://www.marketresearchintellect.com/product/brain-on-chip-model-market/)) |
+| SAM | No public data found |
+| Traction | $4.3M pre-seed ([Archean on X, Dec 2026](https://www.teapaw.org/ArcheanSciences/status/2137665863385821624)), $385K in SAFE sales to 8 investors ([SEC Form D, Aug 2026](https://www.sec.gov/Archives/edgar/data/2150107/000215010726000001/xslFormDX01/primary_doc.xml)), $100K Cozad grand prize plus two $10K awards ([University of Illinois, Apr 2026](https://landuyt.illinois.edu/news/82423)), first place at Engineering Open House and Illinois Proof-of-Concept award ([Ellis-Mohr on LinkedIn, Apr 2026](https://www.linkedin.com/feed/update/urn:li:activity:7452750552272130048/), [Illinois IGB, 2026](https://www.igb.illinois.edu/index.php/article/innovations-take-root-igb)), over one year of company-reported platform uptime ([TechNexus, 2026](https://www.technexus.com/neurons-on-a-chip-how-archean-sciences-is-rethinking-drug-development-and-computing-at-once/)), coverage in *The News-Gazette* and RuntimeWire ([Archean on LinkedIn, Apr 2026](https://www.linkedin.com/company/archean-sciences/), [RuntimeWire, Aug 2026](https://runtimewire.com/article/archean-sciences-raises-385000-living-neuron-computers)) |
+| Revenue Signal | Reported “No Revenues” in August ([SEC Form D, Aug 2026](https://www.sec.gov/Archives/edgar/data/2150107/000215010726000001/xslFormDX01/primary_doc.xml)) |
+| Founders | Austin Ellis-Mohr (CEO), Cornell B.S. and Illinois Ph.D. ([Illinois DIGI-MAT](https://digi-mat.ncsa.illinois.edu/people/trainees), [Ellis-Mohr](https://www.austinellismohr.com/works)); Mattia Gazzola (CSO), ETH Zurich Ph.D. and Illinois associate professor ([Illinois MechSE](https://mechse.illinois.edu/people/profile/mgazzola)) |
+| Competitors | 28bio ($19.4M raised, revenue unknown, CNS organoid assays; [13F Info](https://13f.info/form-d/0001769360-28bio-inc), [28bio](https://www.28bio.com/)); Cortical Labs (at least $10M raised, revenue unknown, CL1 device; [TechCrunch](https://techcrunch.com/2023/04/19/cortical-labs-raises-10m-for-its-pong-playing-stem-cells-which-eventually-could-power-ai/), [Cortical Labs](https://corticallabs.com/)); TBC (over $50M raised, revenue unknown, neuron-derived AI video; [WIRED](https://www.wired.com/story/ai-models-built-from-rat-brains-are-about-to-become-a-reality/)); FinalSpark (bootstrapped as of Sep 2026, funding amount and revenue unknown, remote organoid access; [The Underdog Physician](https://podcasts.apple.com/dk/podcast/finalsparks-bootstrapped-biocomputing-journey-transparency/id1619692532?i=1000788352292&l=da), [FinalSpark](https://finalspark.com/neuroplatform/)) |
+| Moat Signals | Reported core-technology patent application and university research lineage ([TechNexus, 2026](https://www.technexus.com/neurons-on-a-chip-how-archean-sciences-is-rethinking-drug-development-and-computing-at-once/), [Illinois IGB, 2026](https://www.igb.illinois.edu/index.php/article/innovations-take-root-igb)) |
+| Risk Factors | Compute scaling ([Science Advances, Dec 2026](https://www.science.org/doi/10.1126/sciadv.ael0460)), clinical predictivity ([FDA roadmap, Apr 2025](https://www.fda.gov/files/newsroom/published/roadmap_to_reducing_animal_testing_in_preclinical_safety_studies.pdf#page=7)), tissue longevity ([Archean Careers, Dec 2026](https://archean.bio/careers/)) |
+| Founder Reach | Ellis-Mohr: 108 X followers ([X via teapawt, Dec 2026](https://www.teapaw.org/austinellismohr)), 675 LinkedIn followers ([LinkedIn, via search snippet](https://www.linkedin.com/in/austin-ellis-mohr)); Gazzola: 224 LinkedIn followers ([LinkedIn, via search snippet](https://www.linkedin.com/in/mattia-gazzola-82642a84)), 373 stars on his lab’s PyElastica repository ([GitHub, Dec 2026](https://github.com/GazzolaLab/PyElastica)) |
+| Distribution Signals | 247 LinkedIn followers ([LinkedIn, Dec 2026](https://www.linkedin.com/company/archean-sciences/)), 113 X followers ([X via teapawt, Dec 2026](https://www.teapaw.org/ArcheanSciences)), hardware and software engineering openings ([Archean Careers, Dec 2026](https://archean.bio/careers/)) |
+| Emails | contact@archean.bio ([Archean Sciences](https://archean.bio/#contact), general inquiries), careers@archean.bio ([Champaign County EDC job board](https://jobs.makeitcu.com/companies/university-of-illinois-research-park-2-d7f805ea-4341-4794-93f6-4a4be0215a9e/jobs/77405039-mechatronics-system-engineer-archean-sciences), recruiting) |

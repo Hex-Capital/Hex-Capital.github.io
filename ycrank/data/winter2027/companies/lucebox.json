@@ -47,7 +47,7 @@
   "traction": {
     "tractionRank": 7,
     "tractionScore": 72,
-    "tractionReason": "Earlier workstation batch sold out, $5,999 model’s fourth batch 73% sold."
+    "tractionReason": "Earlier workstation batch sold out, latest batch 73% sold"
   },
   "paths": {
     "memo": "winter2027/memos/lucebox.md",

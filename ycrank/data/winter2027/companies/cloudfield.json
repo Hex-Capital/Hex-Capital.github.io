@@ -47,9 +47,9 @@
   "consolidatedAvg": 35.22,
   "consolidatedRank": 13,
   "traction": {
-    "tractionRank": 26,
+    "tractionRank": 27,
     "tractionScore": 29,
-    "tractionReason": "Shipped self-hosted runtime with 19 GitHub stars and four forks."
+    "tractionReason": "Public sandbox runtime with 19 GitHub stars and four forks"
   },
   "paths": {
     "memo": "winter2027/memos/cloudfield.md",

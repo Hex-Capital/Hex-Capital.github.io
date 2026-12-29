@@ -46,9 +46,9 @@
   "consolidatedAvg": 35,
   "consolidatedRank": 15,
   "traction": {
-    "tractionRank": 15,
-    "tractionScore": 56,
-    "tractionReason": "18,000 Dori waitlist signups, 295 companion repository stars."
+    "tractionRank": 17,
+    "tractionScore": 53,
+    "tractionReason": "18,000 signups for Dori’s earlier waitlist, 295 companion repository stars"
   },
   "paths": {
     "memo": "winter2027/memos/sisyphus-labs.md",

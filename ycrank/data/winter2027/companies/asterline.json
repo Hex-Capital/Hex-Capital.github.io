@@ -44,11 +44,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 27.89,
-  "consolidatedRank": 35,
+  "consolidatedRank": 36,
   "traction": {
     "tractionRank": 30,
-    "tractionScore": 19,
-    "tractionReason": "Reports live prediction-market trading, trading revenue and performance undisclosed"
+    "tractionScore": 21,
+    "tractionReason": "Reports live prediction-market trading, with returns and revenue undisclosed."
   },
   "paths": {
     "memo": "winter2027/memos/asterline.md",

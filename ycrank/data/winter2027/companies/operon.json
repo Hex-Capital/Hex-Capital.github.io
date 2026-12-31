@@ -48,7 +48,7 @@
   "traction": {
     "tractionRank": 8,
     "tractionScore": 70,
-    "tractionReason": "About 20 clients across proofs of concept and full contracts"
+    "tractionReason": "About 20 clients across proofs of concept and full contracts."
   },
   "paths": {
     "memo": "winter2027/memos/operon.md",

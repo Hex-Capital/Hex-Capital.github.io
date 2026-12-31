@@ -47,8 +47,8 @@
   "consolidatedRank": 14,
   "traction": {
     "tractionRank": 28,
-    "tractionScore": 24,
-    "tractionReason": "Kit preorders and pilot evaluations open, bookings undisclosed"
+    "tractionScore": 28,
+    "tractionReason": "BOB-seq pilot evaluations and kit preorders open, with bookings undisclosed."
   },
   "paths": {
     "memo": "winter2027/memos/sculpta.md",

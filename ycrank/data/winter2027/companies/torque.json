@@ -47,9 +47,9 @@
   "consolidatedAvg": 33.44,
   "consolidatedRank": 19,
   "traction": {
-    "tractionRank": 15,
+    "tractionRank": 16,
     "tractionScore": 55,
-    "tractionReason": "Reported U.S. dealership-group deployments, site count and payment status undisclosed"
+    "tractionReason": "U.S. dealership-group deployments, with payment status and site count undisclosed."
   },
   "paths": {
     "memo": "winter2027/memos/torque.md",

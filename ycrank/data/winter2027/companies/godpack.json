@@ -45,8 +45,8 @@
   "consolidatedRank": 8,
   "traction": {
     "tractionRank": 3,
-    "tractionScore": 89,
-    "tractionReason": "$2.5M+ in customer pack spending, 240,000+ packs purchased"
+    "tractionScore": 91,
+    "tractionReason": "240,000+ pack purchases, $2.5M+ in customer spending."
   },
   "paths": {
     "memo": "winter2027/memos/godpack.md",

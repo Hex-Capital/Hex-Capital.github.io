@@ -1,0 +1,61 @@
+{
+  "slug": "paradigm-machines",
+  "name": "Paradigm Machines",
+  "oneLiner": "Foundation models of human instinct.",
+  "metadata": {
+    "website": "https://www.paradigmmachines.ai/",
+    "yc_page": "https://www.ycombinator.com/companies/paradigm-machines",
+    "batch": "Winter 2027",
+    "industry": "B2B / B2B -> Engineering, Product and Design",
+    "team_size": "2",
+    "founder_count": "2",
+    "location": "San Francisco, CA, USA",
+    "tags": "Deep Learning, Design, Design Tools",
+    "yc_partner": "Harshita Arora",
+    "emails": "ryan@paradigmmachines.ai ([Orion Hosted terms, Dec 2026](https://app.paradigmmachines.ai/terms))"
+  },
+  "tags": [
+    "Deep Learning",
+    "Design",
+    "Design Tools"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2026-12-31T11:05:18.590Z",
+  "evalScores": {
+    "agi": {
+      "score": 21,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 48,
+      "maxScore": 100,
+      "tier": "Neutral"
+    },
+    "exit": {
+      "score": 34,
+      "maxScore": 100,
+      "tier": "Pass"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 21,
+    "HG": 48,
+    "EXIT": 34
+  },
+  "consolidatedAvg": 32,
+  "consolidatedRank": 24,
+  "traction": {
+    "tractionRank": 36,
+    "tractionScore": 9,
+    "tractionReason": "No disclosed users or revenue for the current video-ad product."
+  },
+  "paths": {
+    "memo": "winter2027/memos/paradigm-machines.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/paradigm-machines.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/paradigm-machines.md",
+      "exit": "winter2027/evals/exit/paradigm-machines.md"
+    }
+  }
+}

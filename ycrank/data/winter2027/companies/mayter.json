@@ -43,11 +43,11 @@
     "EXIT": 32
   },
   "consolidatedAvg": 30.89,
-  "consolidatedRank": 29,
+  "consolidatedRank": 30,
   "traction": {
     "tractionRank": 20,
     "tractionScore": 49,
-    "tractionReason": "San Francisco shop handling customer vehicles, volume and payments undisclosed"
+    "tractionReason": "San Francisco shop handles customer vehicles, with payment status undisclosed."
   },
   "paths": {
     "memo": "winter2027/memos/mayter.md",

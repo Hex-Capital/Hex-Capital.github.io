@@ -44,11 +44,11 @@
     "EXIT": 43
   },
   "consolidatedAvg": 28.89,
-  "consolidatedRank": 34,
+  "consolidatedRank": 35,
   "traction": {
-    "tractionRank": 33,
-    "tractionScore": 16,
-    "tractionReason": "Reports over one year of platform uptime, August filing reported zero revenue"
+    "tractionRank": 38,
+    "tractionScore": 5,
+    "tractionReason": "Reported no revenue in August, with no disclosed customers."
   },
   "paths": {
     "memo": "winter2027/memos/archean-sciences.md",

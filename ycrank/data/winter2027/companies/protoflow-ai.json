@@ -46,9 +46,9 @@
   "consolidatedAvg": 39.89,
   "consolidatedRank": 7,
   "traction": {
-    "tractionRank": 14,
+    "tractionRank": 15,
     "tractionScore": 57,
-    "tractionReason": "800 daily users, 20,000+ downloads, current subscriber count undisclosed"
+    "tractionReason": "800 daily users and engineers at 500+ companies using ProtoFlow."
   },
   "paths": {
     "memo": "winter2027/memos/protoflow-ai.md",

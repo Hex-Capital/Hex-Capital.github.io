@@ -49,7 +49,7 @@
   "traction": {
     "tractionRank": 32,
     "tractionScore": 17,
-    "tractionReason": "Current ERP pricing published, customer deployments and pilots undisclosed"
+    "tractionReason": "Published ERP pricing, with no disclosed customers, pilots, or usage."
   },
   "paths": {
     "memo": "winter2027/memos/plyxl.md",

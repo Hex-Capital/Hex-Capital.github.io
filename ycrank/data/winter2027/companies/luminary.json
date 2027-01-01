@@ -44,11 +44,11 @@
     "EXIT": 36
   },
   "consolidatedAvg": 29.78,
-  "consolidatedRank": 33,
+  "consolidatedRank": 34,
   "traction": {
-    "tractionRank": 33,
-    "tractionScore": 15,
-    "tractionReason": "82 LinkedIn followers, with no disclosed customers or usage."
+    "tractionRank": 37,
+    "tractionScore": 9,
+    "tractionReason": "Small public following, no disclosed current-product users or revenue"
   },
   "paths": {
     "memo": "winter2027/memos/luminary.md",

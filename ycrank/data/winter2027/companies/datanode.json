@@ -44,11 +44,11 @@
     "EXIT": 33
   },
   "consolidatedAvg": 27.44,
-  "consolidatedRank": 38,
+  "consolidatedRank": 39,
   "traction": {
-    "tractionRank": 34,
-    "tractionScore": 13,
-    "tractionReason": "Commodity-model website relaunched, with no disclosed customers or usage."
+    "tractionRank": 36,
+    "tractionScore": 10,
+    "tractionReason": "Commodity-model pivot and website relaunch, no disclosed customers"
   },
   "paths": {
     "memo": "winter2027/memos/datanode.md",

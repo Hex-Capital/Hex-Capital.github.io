@@ -44,11 +44,11 @@
     "EXIT": 34
   },
   "consolidatedAvg": 32,
-  "consolidatedRank": 24,
+  "consolidatedRank": 25,
   "traction": {
-    "tractionRank": 36,
-    "tractionScore": 9,
-    "tractionReason": "No disclosed users or revenue for the current video-ad product."
+    "tractionRank": 38,
+    "tractionScore": 8,
+    "tractionReason": "No disclosed adoption or revenue for the current video-ad product"
   },
   "paths": {
     "memo": "winter2027/memos/paradigm-machines.md",

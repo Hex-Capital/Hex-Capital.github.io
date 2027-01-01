@@ -46,11 +46,11 @@
     "EXIT": 39
   },
   "consolidatedAvg": 34,
-  "consolidatedRank": 17,
+  "consolidatedRank": 18,
   "traction": {
     "tractionRank": 19,
-    "tractionScore": 51,
-    "tractionReason": "Open-source simulation model recorded 7,027 downloads in one month."
+    "tractionScore": 53,
+    "tractionReason": "7,027 monthly downloads of its open-source simulation model"
   },
   "paths": {
     "memo": "winter2027/memos/hexera.md",

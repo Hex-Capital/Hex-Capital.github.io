@@ -45,11 +45,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 27.56,
-  "consolidatedRank": 37,
+  "consolidatedRank": 38,
   "traction": {
-    "tractionRank": 37,
+    "tractionRank": 39,
     "tractionScore": 7,
-    "tractionReason": "No disclosed customer deployments, pilots, or revenue."
+    "tractionReason": "No disclosed maintenance deployments, customers, or revenue"
   },
   "paths": {
     "memo": "winter2027/memos/nuum-robotics.md",

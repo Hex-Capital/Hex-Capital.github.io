@@ -1,0 +1,61 @@
+{
+  "slug": "loandock",
+  "name": "Loandock",
+  "oneLiner": "Loandock is an AI mortgage processor",
+  "metadata": {
+    "website": "https://loandock.com/",
+    "yc_page": "https://www.ycombinator.com/companies/loandock",
+    "batch": "Winter 2027 ([YC directory](https://www.ycombinator.com/companies/loandock))",
+    "industry": "Fintech / Fintech -> Credit and Lending",
+    "team_size": "3 ([YC directory](https://www.ycombinator.com/companies/loandock))",
+    "founder_count": "1",
+    "location": "Miami, FL, USA",
+    "tags": "AIOps, Fintech, SaaS",
+    "yc_partner": "Brad Flora",
+    "emails": "arnav@loandock.com (Arnav Jha), dhruv@loandock.com (Dhruv Sekhawat) ([MLO Engine](https://www.mloengine.com/pricing)), info@loandock.com (general inquiries) ([Loandock About](https://www.loandock.com/about)), support@loandock.com (support and deletion requests), privacy@loandock.com (privacy opt-outs) ([Loandock Privacy Policy](https://www.loandock.com/privacy))"
+  },
+  "tags": [
+    "AIOps",
+    "Fintech",
+    "SaaS"
+  ],
+  "slideImage": null,
+  "memoGeneratedAt": "2027-01-01T11:04:23.083Z",
+  "evalScores": {
+    "agi": {
+      "score": 24,
+      "maxScore": 150,
+      "tier": "Pass"
+    },
+    "hypergrowth": {
+      "score": 51,
+      "maxScore": 100,
+      "tier": "Neutral"
+    },
+    "exit": {
+      "score": 47,
+      "maxScore": 100,
+      "tier": "Neutral"
+    }
+  },
+  "consolidatedScores": {
+    "AGI": 24,
+    "HG": 51,
+    "EXIT": 47
+  },
+  "consolidatedAvg": 38,
+  "consolidatedRank": 10,
+  "traction": {
+    "tractionRank": 6,
+    "tractionScore": 74,
+    "tractionReason": "$174K realized ARR on $400K contracted ARR for Clara"
+  },
+  "paths": {
+    "memo": "winter2027/memos/loandock.md",
+    "evals": {
+      "agi": "winter2027/evals/agi/loandock.md",
+      "hypergrowth": "winter2027/evals/hypergrowth/loandock.md",
+      "exit": "winter2027/evals/exit/loandock.md"
+    }
+  }
+}

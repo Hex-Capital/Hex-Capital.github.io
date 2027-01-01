@@ -45,11 +45,11 @@
     "EXIT": 30
   },
   "consolidatedAvg": 25.11,
-  "consolidatedRank": 42,
+  "consolidatedRank": 43,
   "traction": {
     "tractionRank": 42,
-    "tractionScore": 0,
-    "tractionReason": "No disclosed wearable launch, users, or revenue."
+    "tractionScore": 3,
+    "tractionReason": "No disclosed wearable launch, customer usage, or revenue"
   },
   "paths": {
     "memo": "winter2027/memos/before-health.md",

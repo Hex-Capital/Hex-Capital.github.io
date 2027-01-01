@@ -43,11 +43,11 @@
     "EXIT": 37
   },
   "consolidatedAvg": 29.33,
-  "consolidatedRank": 34,
+  "consolidatedRank": 35,
   "traction": {
-    "tractionRank": 39,
-    "tractionScore": 4,
-    "tractionReason": "No disclosed drone-data customers, commercial deployments, or revenue."
+    "tractionRank": 40,
+    "tractionScore": 6,
+    "tractionReason": "No disclosed drone-data customers, deployments, or revenue"
   },
   "paths": {
     "memo": "winter2027/memos/colony.md",

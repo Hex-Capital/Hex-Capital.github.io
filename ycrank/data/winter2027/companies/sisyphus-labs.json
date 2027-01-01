@@ -44,11 +44,11 @@
     "EXIT": 41
   },
   "consolidatedAvg": 35,
-  "consolidatedRank": 15,
+  "consolidatedRank": 16,
   "traction": {
-    "tractionRank": 14,
-    "tractionScore": 58,
-    "tractionReason": "OmO reached 5.6M+ downloads and 71.5K stars, revenue undisclosed."
+    "tractionRank": 26,
+    "tractionScore": 37,
+    "tractionReason": "Dori companion repository had 295 stars, paid adoption undisclosed"
   },
   "paths": {
     "memo": "winter2027/memos/sisyphus-labs.md",

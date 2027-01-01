@@ -44,11 +44,11 @@
     "EXIT": 30
   },
   "consolidatedAvg": 25.33,
-  "consolidatedRank": 41,
+  "consolidatedRank": 42,
   "traction": {
-    "tractionRank": 40,
-    "tractionScore": 3,
-    "tractionReason": "Published a hedging use case, with no disclosed customer activity."
+    "tractionRank": 41,
+    "tractionScore": 4,
+    "tractionReason": "Published hedging use case, no disclosed customers or revenue"
   },
   "paths": {
     "memo": "winter2027/memos/brookset.md",

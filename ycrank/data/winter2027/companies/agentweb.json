@@ -45,9 +45,9 @@
   "consolidatedAvg": 41.44,
   "consolidatedRank": 6,
   "traction": {
-    "tractionRank": 6,
-    "tractionScore": 74,
-    "tractionReason": "Founder-reported five-figure ARR and 510,000+ agent runs."
+    "tractionRank": 7,
+    "tractionScore": 72,
+    "tractionReason": "Five-figure reported ARR and 510,000+ agent runs"
   },
   "paths": {
     "memo": "winter2027/memos/agentweb.md",
